@@ -99,10 +99,10 @@
     }, 3800);
   };
   const falta = () => llave() ? "" : '<div class="caja am"><h3>Falta conectar la app</h3><p class="peq">Puedes mirar, pero para crear o cambiar algo hay que conectarla una vez.</p><a class="bot" href="#ajustes">Conectar</a></div>', malo = () => error ? '<div class="caja" role="alert"><p>'.concat(esc(error), '</p><button data-a="recargar">Volver a cargar</button></div>') : "", col = (n) => /^#[0-9a-f]{6}$/i.test(n.color) ? n.color : "#FF8236", cara = (n, c) => n.foto ? '<img class="'.concat(c, '" src="').concat(esc(n.foto), '" alt="">') : '<span class="'.concat(c, ' letra" style="background:').concat(col(n), '" aria-hidden="true">').concat(esc((n.nombre || "?").replace(/[^\wáéíóúñ]/gi, "").charAt(0).toUpperCase()), "</span>"), vozDe = (n) => (VOCES.find((v) => v[0] === String(n.voz)) || VOCES[0])[1].split(":")[0].split(",")[0], apag = () => llave() && !ocupado ? "" : "disabled";
-  const ANIM = [["plana", "Dibujo plano y colorido"], ["mundo", "Pueblo 3D con personajes 2D"]], TXT = [["aspecto", "Aspecto de los dibujos"], ["tono", "Tono"], ["inicio", "C\xF3mo empieza"], ["estructura", "Qu\xE9 pasa en el v\xEDdeo"], ["final", "C\xF3mo acaba"], ["musica", "M\xFAsica y sonido"], ["evitar", "Qu\xE9 evitar"]];
-  const PARTES = [["historia", "Historia", "c\xF3mo empieza, qu\xE9 pasa, c\xF3mo acaba y tono", 1], ["animacion", "Animaci\xF3n", "estilo, personajes, colores y escenarios", 1], ["voz", "Voz y m\xFAsica", "", 0], ["ideas", "Ideas", "cambia las pendientes por 6 nuevas", 1], ["identidad", "Nombre, descripci\xF3n y color", "", 0]], CAMPOS = ["nombre", "lema", "color", "foto", "voz", "segundos", "animacion", "base"].concat(TXT.map((k) => k[0]));
+  const ANIM = [["plana", "Dibujo plano y colorido"], ["mundo", "Pueblo 3D con personajes 2D"]], TXT = [["aspecto", "Aspecto de los dibujos"], ["musica", "M\xFAsica y sonido"]], CUENTO = [["inicio", "C\xF3mo empieza", 3], ["estructura", "Qu\xE9 pasa, paso a paso", 6], ["giros", "C\xF3mo son los giros", 4], ["final", "C\xF3mo acaba", 3], ["tono", "Tono", 3], ["gustos", "Qu\xE9 ideas te gustan y cu\xE1les no", 4], ["evitar", "Qu\xE9 no quieres ver nunca", 4]], NARRA = ["Una voz que lo cuenta desde fuera", "El protagonista, en primera persona", "Te lo cuenta a ti: \xABEst\xE1s en\u2026\xBB", "Un vecino o testigo", "Los propios personajes, hablando entre ellos"], RITMO = ["Muy r\xE1pido: algo nuevo cada 2 segundos", "Medio: r\xE1pido, con alguna pausa", "Lento, para crear tensi\xF3n"], NUM = ["Sin giros", "Un giro al final", "Dos giros: a la mitad y al final", "Tres o m\xE1s, uno cada pocos segundos"], GIROS = ["La pista estaba a la vista desde el principio", "El lugar no es lo que parec\xEDa", "El culpable es quien menos esperas", "Quien lo cuenta ment\xEDa", "La soluci\xF3n lo empeora todo", "El castigo se vuelve contra quien mandaba", "El final enlaza con el principio"];
+  const PARTES = [["historia", "Historia", "c\xF3mo empieza, qu\xE9 pasa, c\xF3mo acaba y tono", 1], ["animacion", "Animaci\xF3n", "estilo, personajes, colores y escenarios", 1], ["voz", "Voz y m\xFAsica", "", 0], ["ideas", "Ideas", "cambia las pendientes por 6 nuevas", 1], ["identidad", "Nombre, descripci\xF3n y color", "", 0]], CAMPOS = ["nombre", "lema", "color", "foto", "voz", "segundos", "animacion", "base", "historia"].concat(TXT.concat(CUENTO).map((k) => k[0]));
   const rehaciendo = (id) => enCurso("rehacer").find((p) => p.nicho === id && min(p) < 75), avisoR = (n) => rehaciendo(n.id) ? '<div class="caja" role="status"><h3><span class="est run">Rehaci\xE9ndose</span></h3><p class="peq">Claude est\xE1 rehaciendo este nicho. Los v\xEDdeos ya hechos no cambian.</p></div>' : n.aviso ? '<div class="caja" role="alert"><p>'.concat(esc(n.aviso), "</p></div>") : "";
-  const cabN = (n, t) => '<p><a href="#nichos">Nichos</a></p><header class="cabn" style="--c:'.concat(col(n), '">').concat(cara(n, "foto"), "<div><h1>").concat(esc(n.nombre), '</h1><p class="peq">').concat(esc(n.lema), "</p></div></header>").concat(t ? '<div class="tabs" role="navigation" aria-label="Apartados del nicho">'.concat([["videos", "V\xEDdeos"], ["ideas", "Ideas"], ["ajustes", "Ajustes"]].map((k) => '<a href="#n/'.concat(esc(n.id), "/").concat(k[0], '" ').concat(t === k[0] ? 'aria-current="page"' : "", ">").concat(k[1], "</a>")).join(""), "</div>").concat(avisoR(n)) : "");
+  const cabN = (n, t) => '<p><a href="#nichos">Nichos</a></p><header class="cabn" style="--c:'.concat(col(n), '">').concat(cara(n, "foto"), "<div><h1>").concat(esc(n.nombre), '</h1><p class="peq">').concat(esc(n.lema), "</p></div></header>").concat(t ? '<div class="tabs" role="navigation" aria-label="Apartados del nicho">'.concat([["videos", "V\xEDdeos"], ["ideas", "Ideas"], ["historia", "Historia"], ["ajustes", "Ajustes"]].map((k) => '<a href="#n/'.concat(esc(n.id), "/").concat(k[0], '" ').concat(t === k[0] ? 'aria-current="page"' : "", ">").concat(k[1], "</a>")).join(""), "</div>").concat(avisoR(n)) : "");
   const nuevo = (n) => rehaciendo(n.id) ? "" : '<a class="bot pri ancho" href="#n/'.concat(esc(n.id), '/crear">Nuevo v\xEDdeo</a>');
   const sin = () => "<h1>Nicho</h1>".concat(malo(), '<p>Este nicho no est\xE1 en la lista.</p><a class="bot" href="#nichos">Ver nichos</a>');
   const opV = (id, v) => '<select id="'.concat(id, '" name="voz">').concat(VOCES.map((x) => '<option value="'.concat(x[0], '" ').concat(String(v) === x[0] ? "selected" : "", ">").concat(x[1], "</option>")).join(""), "</select>"), opS = (id, v) => '<select id="'.concat(id, '" name="segundos">').concat([30, 45, 60, 75, 90].map((x) => '<option value="'.concat(x, '" ').concat(String(v || 45) === String(x) ? "selected" : "", ">").concat(x, " segundos</option>")).join(""), "</select>");
@@ -130,12 +130,17 @@
     },
     ideas(n) {
       const c = enCurso("ideas").some((p) => p.nicho === n.id), L = D.ideas.filter((i) => i.nicho === n.id);
-      return cabN(n, "ideas") + malo() + falta() + "<p>".concat(c ? '<span class="est run">Claude est\xE1 pensando ideas nuevas</span>' : '<button data-a="masideas" data-v="'.concat(esc(n.id), '" ').concat(apag(), ">Pedir ideas nuevas</button>"), "</p>").concat(L.map((i) => '<article class="idea"><h3>'.concat(esc(i.titulo), '</h3><p class="peq">').concat(esc(i.resumen), '</p><div class="cab"><button data-a="usar" data-v="').concat(esc(i.id), '">Hacer este v\xEDdeo</button><button class="txt" data-a="quitaridea" data-v="').concat(esc(i.id), '" ').concat(apag(), ">Quitar</button></div></article>")).join("") || "<p>No quedan ideas. Pide nuevas o apunta la tuya.</p>", '\n<h2>Apuntar una idea m\xEDa</h2><form data-f="idea" data-v="').concat(esc(n.id), '"><label for="i-t">T\xEDtulo</label><input id="i-t" name="titulo" required maxlength="120"><label for="i-r">Qu\xE9 pasa en el v\xEDdeo</label><textarea id="i-r" name="resumen" maxlength="1500"></textarea><button style="margin-top:12px" ').concat(apag(), ">Guardar idea</button></form>");
+      return cabN(n, "ideas") + malo() + falta() + "<p>".concat(c ? '<span class="est run">Claude est\xE1 pensando ideas nuevas</span>' : '<a class="peq" href="#n/'.concat(esc(n.id), '/historia">\xBFNo te gustan? Cambia c\xF3mo se cuentan las historias</a></p><p><button data-a="masideas" data-v="').concat(esc(n.id), '" ').concat(apag(), ">Pedir ideas nuevas</button>"), "</p>").concat(L.map((i) => '<article class="idea"><h3>'.concat(esc(i.titulo), '</h3><p class="peq">').concat(esc(i.resumen), '</p><div class="cab"><button data-a="usar" data-v="').concat(esc(i.id), '">Hacer este v\xEDdeo</button><button class="txt" data-a="quitaridea" data-v="').concat(esc(i.id), '" ').concat(apag(), ">Quitar</button></div></article>")).join("") || "<p>No quedan ideas. Pide nuevas o apunta la tuya.</p>", '\n<h2>Apuntar una idea m\xEDa</h2><form data-f="idea" data-v="').concat(esc(n.id), '"><label for="i-t">T\xEDtulo</label><input id="i-t" name="titulo" required maxlength="120"><label for="i-r">Qu\xE9 pasa en el v\xEDdeo</label><textarea id="i-r" name="resumen" maxlength="1500"></textarea><button style="margin-top:12px" ').concat(apag(), ">Guardar idea</button></form>");
     },
     ajustes(n) {
       if (rehaciendo(n.id)) return cabN(n, "ajustes") + malo() + "<p>Podr\xE1s cambiar los ajustes cuando termine.</p>";
       const an = n.anterior;
       return cabN(n, "ajustes") + malo() + falta() + '<div class="caja"><h3>\xBFNo te convence?</h3><p class="peq">Claude puede darle otra historia, otra animaci\xF3n o ideas nuevas.</p><a class="bot" href="#n/'.concat(esc(n.id), '/rehacer">Rehacer nicho</a>').concat(an ? '<br><button class="txt" data-a="volver" data-v="'.concat(esc(n.id), '" ').concat(apag(), ">Volver a como estaba antes</button>") : "", "</div>") + '<p class="peq">Todos los v\xEDdeos de este nicho seguir\xE1n estos ajustes, para que se parezcan entre s\xED.</p><form data-f="nichoed" data-v="'.concat(esc(n.id), '"><h2>Identidad</h2><label for="e-n">Nombre</label><input id="e-n" name="nombre" value="').concat(esc(n.nombre), '" required maxlength="50"><label for="e-l">Descripci\xF3n corta</label><input id="e-l" name="lema" value="').concat(esc(n.lema), '" maxlength="140"><div class="dos"><div><label for="e-c">Color</label><input id="e-c" name="color" type="color" value="').concat(col(n), '"></div><div><label for="e-f">Foto</label><input id="e-f" name="foto" type="file" accept="image/*"></div></div>\n<h2>Voz y animaci\xF3n</h2><label for="e-v">Voz</label>').concat(opV("e-v", n.voz), '<label for="e-a">Estilo de animaci\xF3n</label><select id="e-a" name="animacion">').concat(ANIM.map((a) => '<option value="'.concat(a[0], '" ').concat(n.animacion === a[0] ? "selected" : "", ">").concat(a[1], "</option>")).join(""), '</select><label for="e-s">Duraci\xF3n habitual</label>').concat(opS("e-s", n.segundos), "\n<h2>Estilo</h2>").concat(TXT.map((k) => '<label for="e-'.concat(k[0], '">').concat(k[1], '</label><textarea id="e-').concat(k[0], '" name="').concat(k[0], '" rows="3" maxlength="1500">').concat(esc(n[k[0]]), "</textarea>")).join(""), '\n<h2>Cuentas</h2><p class="peq">Solo el nombre de usuario. Nunca escribas aqu\xED contrase\xF1as.</p>').concat(REDES.map((k) => '<label for="c-'.concat(k[0], '">').concat(k[1], '</label><input id="c-').concat(k[0], '" name="c-').concat(k[0], '" value="').concat(esc((n.cuentas || {})[k[0]]), '" placeholder="@usuario" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60">')).join(""), '\n<button class="pri ancho" style="margin-top:22px" ').concat(apag(), ">").concat(ocupado ? "Guardando\u2026" : "Guardar ajustes", "</button></form>").concat(D.videos.some((v) => v.nicho === n.id) ? "" : '<p style="margin-top:14px"><button class="txt" data-a="borrarnicho" data-v="'.concat(esc(n.id), '" ').concat(apag(), ">Borrar este nicho</button></p>"));
+    },
+    historia(n) {
+      if (rehaciendo(n.id)) return cabN(n, "historia") + malo() + "<p>Podr\xE1s cambiar la historia cuando termine.</p>";
+      const h = n.historia || {}, c = enCurso("ideas").some((p) => p.nicho === n.id), sel = (k, t, L) => '<label for="h-'.concat(k, '">').concat(t, '</label><select id="h-').concat(k, '" name="').concat(k, '"><option value="">Seg\xFAn el texto de abajo</option>').concat(L.map((x) => "<option ".concat(h[k] === x ? "selected" : "", ">").concat(x, "</option>")).join(""), "</select>"), area = (k) => '<label for="h-'.concat(k[0], '">').concat(k[1], '</label><textarea id="h-').concat(k[0], '" name="').concat(k[0], '" rows="').concat(k[2], '" maxlength="2500">').concat(esc(n[k[0]]), "</textarea>"), q = (k) => area(CUENTO.find((x) => x[0] === k));
+      return cabN(n, "historia") + malo() + falta() + '<p class="peq">Las ideas y los v\xEDdeos nuevos de este nicho se contar\xE1n as\xED.</p><form data-f="historia" data-v="'.concat(esc(n.id), '"><h2>C\xF3mo se cuenta</h2>').concat(sel("narrador", "Qui\xE9n lo cuenta", NARRA)).concat(sel("ritmo", "Ritmo", RITMO)).concat(q("tono"), "<h2>La historia</h2>").concat(q("inicio")).concat(q("estructura")).concat(q("final"), "<h2>Los giros</h2>").concat(sel("numero", "Cu\xE1ntos", NUM), "<fieldset><legend>Tipos que te gustan</legend>").concat(GIROS.map((x, i) => '<label class="chk"><input type="checkbox" name="g-'.concat(i, '" ').concat((h.tipos || []).indexOf(x) >= 0 ? "checked" : "", "><span>").concat(x, "</span></label>")).join(""), "</fieldset>").concat(q("giros"), "<h2>Las ideas</h2>").concat(q("gustos")).concat(q("evitar"), '\n<button class="pri ancho" style="margin-top:22px" name="con" value="ideas" ').concat(c ? "disabled" : apag(), ">").concat(ocupado ? "Guardando\u2026" : c ? "Claude est\xE1 pensando ideas" : "Guardar y cambiar las ideas", '</button><p class="peq sua">Claude cambia las ideas pendientes por 6 nuevas. Las que hayas apuntado t\xFA se quedan.</p><button class="ancho" ').concat(apag(), ">Solo guardar</button></form>");
     },
     rehacer(n) {
       if (rehaciendo(n.id)) return cabN(n, "ajustes");
@@ -396,6 +401,34 @@
         di(foto ? "Guardado. La foto tarda un par de minutos en verse." : "Ajustes guardados.");
       });
     },
+    historia: (f, b) => {
+      const id = f.dataset.v, g = (k) => f.elements[k].value.trim(), x = { historia: { narrador: g("narrador"), ritmo: g("ritmo"), numero: g("numero"), tipos: GIROS.filter((t, i) => f.elements["g-" + i].checked) } }, otras = !!b && b.value === "ideas";
+      CUENTO.forEach((k) => {
+        x[k[0]] = g(k[0]);
+      });
+      const antes = JSON.parse(JSON.stringify(nicho(id)));
+      Object.assign(nicho(id), x);
+      con(async () => {
+        await editar("nichos.json", "Historia de " + antes.nombre, (d) => {
+          const n = d.nichos.find((y) => y.id === id);
+          if (!n) return;
+          if (otras) {
+            const a = {};
+            CAMPOS.forEach((k) => {
+              if (n[k] != null) a[k] = n[k];
+            });
+            n.anterior = { fecha: (/* @__PURE__ */ new Date()).toISOString(), partes: ["historia", "ideas"], datos: a, ideas: d.ideas.filter((i) => i.nicho === id) };
+          }
+          Object.assign(n, x);
+        });
+        if (otras) await pedir({ tipo: "ideas", nicho: id, titulo: antes.nombre, sustituir: true });
+        await cargar();
+        if (otras) {
+          location.hash = "n/" + id + "/ideas";
+          di("Guardado. Las ideas nuevas aparecer\xE1n aqu\xED.");
+        } else di("Historia guardada.");
+      });
+    },
     idea: (f) => {
       const n = f.dataset.v, t = f.elements.titulo.value.trim(), x = f.elements.resumen.value.trim();
       con(async () => {
@@ -472,13 +505,15 @@
       });
     }
   };
+  let pulsado = null;
   document.addEventListener("click", (e) => {
+    pulsado = e.target.closest("button");
     const b = e.target.closest("[data-a]");
     if (b) A[b.dataset.a](b.dataset.v);
   });
   document.addEventListener("submit", (e) => {
     e.preventDefault();
-    F[e.target.dataset.f](e.target);
+    F[e.target.dataset.f](e.target, e.submitter || pulsado);
   });
   document.addEventListener("change", (e) => {
     if (e.target.dataset.c === "buffer") LS.set("buffer", e.target.checked ? "1" : "");
@@ -490,7 +525,7 @@
     pintar();
     scrollTo(0, 0);
   });
-  const quieto = () => !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "") && ["nichos", "n"].indexOf(ruta()[0]) >= 0 && !$("form[data-f=crear],form[data-f=nichoed],form[data-f=rehacer]");
+  const quieto = () => !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "") && ["nichos", "n"].indexOf(ruta()[0]) >= 0 && !$("form[data-f=crear],form[data-f=nichoed],form[data-f=rehacer],form[data-f=historia]");
   setInterval(async () => {
     if (document.hidden || !llave() || ocupado || !quieto()) return;
     await cargar();
