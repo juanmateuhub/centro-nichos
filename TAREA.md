@@ -8,6 +8,7 @@ Al acabar cualquier encargo, bien o mal, añade su `pedido` a la lista `hechos` 
 
 ## tipo «crear»
 1. Lee el nicho (`nicho`) en `datos/nichos.json`. Sus ajustes mandan y hacen que todos sus vídeos se parezcan: `animacion` (plana = dibujo plano; mundo = pueblo 3D con personajes 2D), `aspecto`, `tono`, `inicio`, `estructura`, `final`, `musica` y `evitar`. Lo que diga `indicaciones` vale solo para este vídeo.
+   Si el nicho trae `base`: con «nuevo», su aspecto se acaba de rehacer, así que NO copies personajes, colores, marcador ni escenarios de sus vídeos anteriores; usa `taller/nichos/<nicho>/` solo como ejemplo técnico y dibuja el estilo que describe `aspecto`. Antes de guardar en el paso 3, mueve lo que había a `taller/nichos/<nicho>-anterior/` (sustituye). Con «anterior», parte de `taller/nichos/<nicho>-anterior/` si existe. En los dos casos, al entregar el vídeo quita el campo `base` del nicho.
 2. Lanza ya `bash taller/preparar.sh` en segundo plano mientras escribes el guion (unas 2,5 palabras por segundo de `segundos`), partiendo de `tema` e `indicaciones`. Si trae `version_de`, parte de ese vídeo de `datos/videos.json` y aplica los cambios pedidos. Los datos reales se comprueban en la web y llevan fuente.
 3. Copia `taller/` a una carpeta fuera del repositorio y sigue `GUIA.md`, con la voz `voz`. UNA revisión de fotogramas, una corrección, render y entrega: el dueño quiere rapidez y no repasos repetidos. Al acabar, guarda `escenas.js`, `sonido.py` y `guion.json` en `taller/nichos/<nicho>/` (sustituye los anteriores): serán el punto de partida del siguiente. No subas nada más del trabajo.
 4. Deja `videos/<id>.mp4` (menos de 25 MB; si pesa más, `ffmpeg -crf 23 -maxrate 6M -bufsize 10M`) y `videos/<id>.jpg` (portada, 360 px de ancho).
@@ -22,6 +23,16 @@ Añade 6 ideas al principio de `ideas` en `datos/nichos.json`: `{"id","nicho","t
 
 ## tipo «nicho»
 Añade a `nichos` `{"id","nombre","lema","color":"#RRGGBB","foto":"","voz":"10|11|12","segundos":45,"animacion":"plana|mundo","tono","inicio","estructura","final","aspecto","musica","evitar","cuentas":{}}` a partir de `tema`, con todos los campos escritos, y 6 ideas suyas. Nombre original; no copies personajes, tramas ni marcas de otras cuentas.
+
+## tipo «rehacer»
+El dueño quiere darle otro enfoque a un nicho que ya existe (`nicho`). `tema` dice cómo lo quiere; si está vacío, propón un enfoque claramente distinto del actual y con más gancho. Cambia SOLO lo que diga `partes`, en `datos/nichos.json`:
+- `historia`: reescribe `tono`, `inicio`, `estructura`, `final` y `evitar`.
+- `animacion`: reescribe `aspecto` (personajes, colores, escenarios y recursos propios, con detalle suficiente para dibujarlos siempre igual), elige `animacion` (plana o mundo) y pon `"base":"nuevo"`.
+- `voz`: elige `voz` y reescribe `musica`.
+- `ideas`: quita las ideas pendientes de ese nicho y añade 6 nuevas al principio, según los ajustes que queden.
+- `identidad`: cambia `nombre`, `lema` y `color`.
+Lo que no esté en `partes` se queda igual, pero lo nuevo tiene que encajar con ello. No toques `id`, `cuentas`, `foto`, `segundos` (salvo que `tema` lo pida), `anterior` (es la copia para deshacer), los vídeos hechos ni los otros nichos. No hagas ningún vídeo. Todo original: sin personajes, tramas ni marcas de otras cuentas.
+Si no puedes hacerlo, no cambies nada y escribe en el nicho `"aviso"` con el motivo, breve y sin tecnicismos.
 
 ## tipo «publicar»
 El dueño ha pulsado «Publicar» y ha confirmado las redes y los textos: publica exactamente ese vídeo, con esos `textos`, solo en esas redes.

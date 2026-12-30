@@ -11,7 +11,7 @@ Produce un vídeo vertical (1080x1920, 30 fps, 30-60 s) con voz, subtítulos por
 
 1. `bash preparar.sh` (una vez).
 2. Escribe `guion.json` a partir del guion: una línea por idea, números en letra, y `voz` según el número con que empieza la voz elegida (1 si no hay). `python3 voz.py guion.json` imprime lo que se entiende de cada línea (cerca de 1.0 = clara) y el índice de cada palabra. Si una línea sale mal, cámbiale la redacción y repite.
-3. Lee entero `escenas.ejemplo.js` y `motor.js`. Parte de `nichos/<nicho>/escenas.js` (el último vídeo del nicho): conserva su aspecto y copia tal cual todas las piezas que sirvan. Si el nicho no tiene, usa las de `nichos/animales/`. Escribe un `escenas.js` NUEVO para este tema. Define:
+3. Lee entero `escenas.ejemplo.js` y `motor.js`. Parte de `nichos/<nicho>/escenas.js` (el último vídeo del nicho): conserva su aspecto y copia tal cual todas las piezas que sirvan. Si el nicho no tiene, o trae `"base":"nuevo"`, usa las de `nichos/animales/` o las suyas solo como ejemplo técnico: los personajes, colores y marcador salen de su `aspecto`. Escribe un `escenas.js` NUEVO para este tema. Define:
    - `S`: lista de `[inicio, t => svg]`, una escena por línea o por golpe. Usa `A(i)`, `B(i)` (inicio/fin de línea) y `WT(i,k)` (palabra k) para que cada cosa ocurra cuando se dice.
    - `C`: por línea, índices de palabra donde empieza cada subtítulo (2-4 palabras cada uno).
    - `SRC`: `[desde, hasta, 'Fuente: …']` si hay datos reales; `[]` si no.
