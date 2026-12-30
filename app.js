@@ -20,7 +20,8 @@
     return m && p ? m[1] + "/" + p : "juanmateuhub/centro-nichos";
   };
   const repo = () => LS.get("repo") || auto(), llave = () => LS.get("llave");
-  let D = { nichos: [], ideas: [], videos: [], hechos: [] }, pedidos = [], sel = "", form = {}, error = "", ocupado = false, ultimo = "";
+  let D = { nichos: [], ideas: [], videos: [], hechos: [] }, pedidos = [], sel = "", form = {}, error = "", ocupado = false, ultimo = "", cambiar = false;
+  const inicio = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
   async function gh(ruta2, o = {}) {
     const r = await fetch("https://api.github.com/repos/" + repo() + ruta2, { method: o.method || "GET", cache: "no-store", headers: Object.assign({ Authorization: "Bearer " + llave(), Accept: o.raw ? "application/vnd.github.raw+json" : "application/vnd.github+json" }, o.body ? { "Content-Type": "application/json" } : {}), body: o.body ? JSON.stringify(o.body) : void 0 });
     if (!r.ok) {
@@ -130,8 +131,8 @@
       return "<h1>Ideas</h1>".concat(malo()).concat(fnichos()).concat(llave() ? '<p style="margin-top:16px">'.concat(c.length ? '<span class="est run">Claude est\xE1 pensando ideas nuevas</span>' : '<button data-a="masideas" '.concat(ocupado ? "disabled" : "", ">Pedir ideas nuevas</button>"), "</p>") : "").concat(I.map((i) => '<div class="idea"><h3>'.concat(esc(i.titulo), '</h3><p class="peq">').concat(esc(i.resumen), '</p><button data-a="usar" data-v="').concat(esc(i.id), '">Usar esta idea</button></div>')).join("") || "<p>No quedan ideas en este nicho. Pide nuevas.</p>", '\n<h2>Otro nicho</h2><form data-f="nicho"><label for="n-t">\xBFDe qu\xE9 ir\xEDa?</label><textarea id="n-t" name="tema" required maxlength="1500" placeholder="Tema, estilo y alguna cuenta que te guste"></textarea><button style="margin-top:10px" ').concat(llave() && !ocupado ? "" : "disabled", ">Crear nicho</button></form>");
     },
     ajustes() {
-      const c = llave();
-      return "<h1>Ajustes</h1>".concat(malo(), '<div class="caja"><h3>').concat(c && !error ? "Conectada" : "Conectar la app", '</h3><p class="peq">La llave se guarda solo en este m\xF3vil y \xFAnicamente sirve para este repositorio.</p><ol class="peq"><li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: llave nueva</a>.</li><li>Nombre: <code>centro-nichos</code>. Caducidad: la que prefieras.</li><li>En \xABRepository access\xBB elige \xABOnly select repositories\xBB y marca <code>').concat(esc(repo().split("/")[1]), '</code>.</li><li>En \xABPermissions\xBB a\xF1ade \xABContents\xBB con \xABRead and write\xBB.</li><li>Genera la llave, c\xF3piala y p\xE9gala aqu\xED.</li></ol>\n<form data-f="llave"><label for="a-l">Llave de GitHub</label><input id="a-l" name="llave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" ').concat(c ? 'placeholder="Guardada"' : "required", '><label for="a-r">Repositorio</label><input id="a-r" name="repo" value="').concat(esc(repo()), '" autocapitalize="off" spellcheck="false" required><button class="pri ancho" style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">").concat(ocupado ? "Comprobando\u2026" : "Guardar y comprobar", "</button></form>").concat(c ? '<button class="txt" data-a="olvidar">Quitar la llave de este m\xF3vil</button>' : "", '</div>\n<h2>Publicar solo</h2><p class="peq">Para que Claude publique, conecta tus redes en Buffer y Buffer en los conectores de tu cuenta de Claude. Despu\xE9s marca esta casilla.</p><label class="chk"><input type="checkbox" data-c="buffer" ').concat(LS.get("buffer") ? "checked" : "", ">Ya he conectado Buffer</label>\n").concat(c && D.nichos.length ? '<h2>Cuentas de cada nicho</h2><p class="peq">Solo el nombre de usuario, para que cada v\xEDdeo salga en su cuenta. Nunca escribas aqu\xED contrase\xF1as.</p>'.concat(D.nichos.map((n) => '<form class="caja" data-f="cuentas" data-v="'.concat(esc(n.id), '"><h3>').concat(esc(n.nombre), "</h3>").concat(REDES.map((k) => '<label for="c-'.concat(esc(n.id), "-").concat(k[0], '">').concat(k[1], '</label><input id="c-').concat(esc(n.id), "-").concat(k[0], '" name="').concat(k[0], '" value="').concat(esc((n.cuentas || {})[k[0]]), '" placeholder="@usuario" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60">')).join(""), '<button style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">Guardar cuentas</button></form>")).join("")) : "", '\n<h2>Ponerla en la pantalla de inicio</h2><p class="peq">En Safari, pulsa Compartir y despu\xE9s \xABA\xF1adir a pantalla de inicio\xBB. Si la a\xF1ades despu\xE9s de guardar la llave, puede que tengas que pegarla otra vez.</p>');
+      const c = llave(), bien = c && !error && !cambiar;
+      return "<h1>Ajustes</h1>".concat(malo()).concat(bien ? '<div class="caja" style="background:#B4E04E"><h3>Conectada</h3><p class="peq">La llave est\xE1 guardada aqu\xED. No tienes que hacer nada m\xE1s.</p>'.concat(inicio ? "" : '<p class="peq">\xBFVas a usar la app desde el icono de inicio? El iPhone guarda sus datos aparte: copia la llave, abre la app desde el icono y p\xE9gala en Ajustes.</p><p><button data-a="copiallave">Copiar la llave</button></p>', '<button class="txt" data-a="cambiar">Cambiar la llave</button></div>') : '<div class="caja"><h3>Conectar la app</h3>'.concat(inicio ? '<p class="peq">\xBFYa la conectaste en Safari? \xC1brela all\xED, entra en Ajustes, pulsa \xABCopiar la llave\xBB y p\xE9gala abajo. No hace falta crear otra.</p>' : '<p class="peq">Si vas a usarla desde el icono de inicio, con\xE9ctala all\xED: el iPhone guarda sus datos aparte.</p>', '<p class="peq">La llave se guarda solo en este m\xF3vil y \xFAnicamente sirve para este repositorio.</p><ol class="peq"><li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: llave nueva</a>.</li><li>Nombre: <code>centro-nichos</code>. Caducidad: la que prefieras.</li><li>En \xABRepository access\xBB elige \xABOnly select repositories\xBB y marca <code>').concat(esc(repo().split("/")[1]), '</code>.</li><li>En \xABPermissions\xBB a\xF1ade \xABContents\xBB con \xABRead and write\xBB.</li><li>Genera la llave, c\xF3piala y p\xE9gala aqu\xED.</li></ol>\n<form data-f="llave"><label for="a-l">Llave de GitHub</label><input id="a-l" name="llave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" ').concat(c ? 'placeholder="Guardada"' : "required", '><label for="a-r">Repositorio</label><input id="a-r" name="repo" value="').concat(esc(repo()), '" autocapitalize="off" spellcheck="false" required><button class="pri ancho" style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">").concat(ocupado ? "Comprobando\u2026" : "Guardar y comprobar", "</button></form>").concat(c ? '<button class="txt" data-a="olvidar">Quitar la llave de este m\xF3vil</button>' : "", "</div>"), '\n<h2>Publicar solo</h2><p class="peq">Para que Claude publique, conecta tus redes en Buffer y Buffer en los conectores de tu cuenta de Claude. Despu\xE9s marca esta casilla.</p><label class="chk"><input type="checkbox" data-c="buffer" ').concat(LS.get("buffer") ? "checked" : "", ">Ya he conectado Buffer</label>\n").concat(c && D.nichos.length ? '<h2>Cuentas de cada nicho</h2><p class="peq">Solo el nombre de usuario, para que cada v\xEDdeo salga en su cuenta. Nunca escribas aqu\xED contrase\xF1as.</p>'.concat(D.nichos.map((n) => '<form class="caja" data-f="cuentas" data-v="'.concat(esc(n.id), '"><h3>').concat(esc(n.nombre), "</h3>").concat(REDES.map((k) => '<label for="c-'.concat(esc(n.id), "-").concat(k[0], '">').concat(k[1], '</label><input id="c-').concat(esc(n.id), "-").concat(k[0], '" name="').concat(k[0], '" value="').concat(esc((n.cuentas || {})[k[0]]), '" placeholder="@usuario" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60">')).join(""), '<button style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">Guardar cuentas</button></form>")).join("")) : "", '\n<h2>Ponerla en la pantalla de inicio</h2><p class="peq">En Safari, pulsa Compartir y despu\xE9s \xABA\xF1adir a pantalla de inicio\xBB. Despu\xE9s abre la app desde el icono y con\xE9ctala all\xED.</p>');
     },
     v(id) {
       const v = D.videos.find((x) => x.id === id);
@@ -253,7 +254,27 @@
         di("Borrado.");
       });
     },
+    cambiar() {
+      cambiar = true;
+      pintar();
+    },
+    copiallave() {
+      const t = document.createElement("textarea");
+      t.value = llave();
+      t.style.cssText = "position:fixed;top:0;opacity:0";
+      document.body.appendChild(t);
+      t.focus();
+      t.setSelectionRange(0, 99999);
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (e) {
+      }
+      t.remove();
+      di(ok ? "Copiada. P\xE9gala en la app del icono." : "No se ha podido copiar.");
+    },
     olvidar() {
+      cambiar = false;
       LS.set("llave", "");
       pedidos = [];
       di("Llave quitada.");
@@ -300,6 +321,7 @@
         LS.set("repo", r);
         await cargar();
         if (!error) {
+          cambiar = false;
           di("Conectada.");
           location.hash = "crear";
         }
