@@ -43,9 +43,73 @@
     "instagram": "",
     "youtube": ""
    }
+  },
+  {
+   "id": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "nombre": "La Última Función",
+   "lema": "Ocho concursantes encerrados en un teatro. En cada capítulo, el público decide en los comentarios qué pasa después.",
+   "color": "#b3202c",
+   "foto": "",
+   "voz": "12",
+   "segundos": 90,
+   "animacion": "mundo",
+   "tono": "Thriller psicológico: tenso, íntimo y serio, con frases cortas. El miedo nace de la desconfianza, los secretos y las decisiones, no de la violencia. Español de España.",
+   "inicio": "El capítulo 1 empieza con ocho desconocidos que despiertan en el escenario de un teatro cerrado. Desde el 2, la primera frase dice lo que votó el público («Habéis elegido…») y se ve enseguida la consecuencia. Si no se indica qué opción ganó, se elige la que dé mejor historia y se cuenta como «El teatro ha elegido…», sin inventar votos ni cifras. El conflicto se entiende en 3 segundos.",
+   "estructura": "Serie por capítulos, y cada uno se entiende solo. 1) Resultado de la elección anterior. 2) El Apuntador, una voz que sale de la concha del escenario, anuncia la prueba de esa noche con una regla muy simple. 3) Los concursantes discuten y dos chocan. 4) Alguien hace trampa o esconde algo, y hay una pista visible. 5) Giro: la prueba no medía lo que parecía y sale a la luz un secreto. 6) Dilema final. Reparto fijo: Vera, enfermera; Bruno, camionero; Inés, estudiante; Tomás, relojero jubilado; Carla, abogada; Nico, mago de fiestas; Olga, cocinera; Hugo, vigilante nocturno. Quien pierde cae por la trampilla y nadie sabe adónde va; no vuelve a salir salvo que la historia lo explique. Hilo de fondo: los ocho estuvieron en ese teatro la noche en que cerró y cada uno calla una parte. Antes de escribir, leer los guiones anteriores del nicho para respetar quién sigue y qué se sabe.",
+   "final": "Se corta en el momento de más tensión, con una elección entre dos opciones claras, A y B, las dos con un precio. Las dos se ven en pantalla y la voz pide votar en comentarios: «Escribe A o B. Lo que decidáis pasará en el próximo capítulo». Nunca se resuelve en el mismo vídeo. El comentario fijado repite las dos opciones.",
+   "aspecto": "Personajes 2D de contorno grueso en un teatro antiguo 3D: telón granate, butacas vacías, focos cálidos sobre fondo casi negro, polvo en el aire. Cada capítulo ocurre en otra zona: escenario, camerinos, foso, palcos, almacén de decorados, sala de máquinas. Los ocho llevan siempre la misma ropa y su color: Vera, amarillo y pelo largo; Bruno, verde y barba; Inés, celeste y coletas; Tomás, marrón y gafas; Carla, blanco y moño; Nico, morado y pelo de punta; Olga, naranja y rizos; Hugo, gris y calvo. Arriba, «Capítulo N» y ocho bombillas: se apaga una por cada concursante que cae.",
+   "musica": "Piano grave y cuerdas tensas, tictac en las pruebas, crujidos de madera y ecos de sala vacía. Silencio total antes del giro y un golpe de foco al mostrar las opciones A y B.",
+   "evitar": "Sangre, heridas, tortura, armas, muertes en pantalla y autolesiones. Personajes, máscaras, muñecos, trampas, frases o tramas de Saw o de otras películas, series y concursos conocidos. Personas reales. Sustos gratuitos, «era un sueño» y «estaban todos muertos». Resultados de votación inventados. Elecciones con una respuesta obvia.",
+   "cuentas": {
+    "tiktok": "",
+    "instagram": "",
+    "youtube": ""
+   }
   }
  ],
  "ideas": [
+  {
+   "id": "uf1",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "Capítulo 1: Ocho desconocidos y una sola salida",
+   "resumen": "Ocho desconocidos despiertan en el escenario de un teatro cerrado. Las butacas están vacías, pero alguien aplaude. Una voz, el Apuntador, les da la única regla: cada noche habrá una función, y el público decidirá cómo sigue. La primera prueba es fácil: decir por qué creen que están allí. Todos juran que nunca han pisado ese teatro, y con cada mentira se apaga un foco. Vera encuentra en el suelo un programa de hace diez años con las ocho caras. Se abre la trampilla, y solo una persona puede bajar a mirar.",
+   "debate": "¿Quién baja por la trampilla? A: Vera, que encontró el programa. B: Hugo, que insiste demasiado en ir."
+  },
+  {
+   "id": "uf2",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "La silla que sobra",
+   "resumen": "En el escenario hay una silla por concursante y una más. La regla: cuando suene el timbre, nadie puede estar de pie. Todos se sientan y respiran tranquilos, hasta que ven que la silla sobrante se ha movido. Bruno acusa a Nico de hacer un truco; Nico enseña las manos, y las tiene atadas. Debajo de cada asiento hay un nombre, pero ninguno está en su sitio. Tomás reconoce el nombre de la silla vacía y se calla. Inés lo ha visto callar.",
+   "debate": "¿Qué hace Inés? A: lo delata delante de todos. B: guarda el secreto y le pide algo a cambio."
+  },
+  {
+   "id": "uf3",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "El camerino de los espejos",
+   "resumen": "Cada concursante entra solo en un camerino y tiene un minuto para escribir en el espejo el nombre de quien menos se fía. Al salir, todos dicen que han escrito uno distinto. El Apuntador enciende las luces, y en todos los espejos pone lo mismo: Carla. Ella no se defiende: pregunta quién ha entrado dos veces. Olga nota que la letra es igual en todos. Alguien borró los nombres de verdad, y el único espejo sin tocar tiene un nombre que nadie esperaba: el de quien lo escribió.",
+   "debate": "¿Qué hacen con el espejo sin tocar? A: leer el nombre en voz alta. B: romperlo y no saberlo nunca."
+  },
+  {
+   "id": "uf4",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "Nadie puede decir la verdad",
+   "resumen": "Durante una hora, quien diga una verdad cae por la trampilla. Al principio hasta tiene gracia: Olga dice que odia cocinar, Bruno que mide un metro. Pero Carla empieza a hacer preguntas, y las mentiras dibujan lo que cada uno esconde. Cuando le pregunta a Hugo si trabajaba allí la noche del cierre, él responde que sí. La trampilla no se abre. Entonces, era mentira. Pero lleva unas llaves del teatro en el bolsillo, así que alguien se las ha puesto.",
+   "debate": "¿A quién registran? A: a Nico, que sabe esconder cosas. B: a Vera, que estaba al lado de Hugo."
+  },
+  {
+   "id": "uf5",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "Una llamada de treinta segundos",
+   "resumen": "En el foso de la orquesta hay un teléfono antiguo que funciona. Solo permite una llamada, de treinta segundos. Todos quieren llamar a su casa, y discuten hasta que Tomás propone echarlo a suertes. Gana Inés. Marca el número de su madre, y el teléfono suena dentro del teatro, en un palco a oscuras. Alguien descuelga y respira. Una voz le dice: «No confíes en quien te ha dejado ganar». Inés mira los papelitos del sorteo: en todos pone su nombre.",
+   "debate": "¿Qué hace Inés? A: sube al palco a ver quién ha descolgado. B: se enfrenta a Tomás por el sorteo."
+  },
+  {
+   "id": "uf6",
+   "nicho": "nicho-de-historias-largas-de-miedo-thril-o6ry",
+   "titulo": "El que ya ganó una vez",
+   "resumen": "En el almacén de decorados aparece una vitrina con un trofeo y una foto tapada. El Apuntador lo confirma: esta función ya se hizo antes, y uno de ellos la ganó. Si lo descubren antes de que caiga el telón, no cae nadie. Todos se acusan, y Nico confiesa demasiado rápido. Olga ve que miente: no sabe dónde está la salida. En cambio, Vera lleva toda la noche esquivando las tablas que crujen. Ganar no era salir, dice ella. El premio era volver.",
+   "debate": "¿Qué hacen con Vera? A: la siguen, porque conoce el camino. B: la dejan atrás, porque ya mintió una vez."
+  },
   {
    "id": "t53",
    "nicho": "torcidilla",
