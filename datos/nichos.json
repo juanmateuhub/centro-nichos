@@ -43,9 +43,73 @@
     "instagram": "",
     "youtube": ""
    }
+  },
+  {
+   "id": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "nombre": "Sala Equivocada",
+   "lema": "Un sitio que conoces, pero algo no encaja. Resuelve el enigma y elige: ¿A o B?",
+   "color": "#5b8f7b",
+   "foto": "",
+   "voz": "12",
+   "segundos": 60,
+   "animacion": "plana",
+   "tono": "Terror psicológico: tétrico, íntimo y contenido. Se cuenta en segunda persona y en presente («Estás en…»), con frases cortas y secas. Da miedo lo que casi es normal. Debajo de cada historia hay un tema adulto que cualquiera entiende: la culpa, el olvido, el duelo, las mentiras o las vidas que no elegiste. Español de España.",
+   "inicio": "Empieza siempre dentro de la sala, sin presentaciones: «Estás en…» un lugar que todos conocen, y en la misma frase o en la siguiente el detalle imposible. Máximo 12 palabras hasta que algo inquieta. La pista del giro ya se ve en ese primer plano.",
+   "estructura": "Cada episodio es una sala nueva y se entiende solo. 1) La sala familiar y lo que no encaja. 2) La única regla para salir, escrita en un objeto de la propia sala (un tique, una pizarra, un botón). 3) El protagonista lo intenta y ocurren dos cosas extrañas, cada una peor que la anterior. 4) El enigma: algo que el espectador puede resolver mirando el dibujo. 5) Falsa salida: parece que lo consigue, pero la sala responde. 6) Giro: la sala no es un sitio cualquiera, tiene que ver con algo que el protagonista hizo, perdió u olvidó, y la pista del principio encaja. 7) La elección. Cada 8-10 segundos aparece una pregunta nueva o cambia algo, para que nadie se vaya antes del final.",
+   "final": "Se detiene en el momento de más tensión con dos salidas, A y B, dibujadas a la vez en pantalla partida. Las dos tienen un precio claro y ninguna es la correcta. La voz las dice en una frase cada una y termina con «¿A o B?». No se cuenta qué pasa después. Último segundo: un detalle de la sala se mueve sin que nadie lo comente. El comentario fijado repite las dos opciones.",
+   "aspecto": "Animación 2D de líneas muy finas (trazo de 2-4 px), como dibujada a tinta, con un temblor leve y constante. Fondos casi vacíos, en perspectiva algo torcida, con techos demasiado bajos o pasillos demasiado largos. Paleta apagada: verde enfermizo #5B8F7B, hueso #D9D4C3, gris azulado #2B3438 y negro #0E1214. Un único color vivo, rojo óxido #C2452D, reservado para la pista y la elección. Protagonista fijo: figura delgada de cuerpo alargado, chubasquero hueso con capucha bajada, pelo negro corto y revuelto, ojos de dos puntos y ojeras de una línea, sin boca salvo cuando se asusta; no se dice su nombre ni su edad. Los demás salen de espaldas, a contraluz o con la cara en blanco. Sombras de rayado fino, una luz que parpadea y grano suave. Movimientos lentos y, de pronto, uno rápido. Recurso propio: arriba, un rótulo pequeño «SALA» con un número distinto en cada episodio, que cambia una cifra justo en el giro. Las opciones A y B, en dos marcos de puerta rojos. Subtítulos grandes y claros, siempre legibles sobre el fondo oscuro.",
+   "musica": "Casi sin melodía: zumbido de fluorescente, un tono grave que sube muy despacio y sonidos cotidianos fuera de lugar (un grifo, un timbre, una tele en otra habitación). Tres notas de piano desafinado cada vez que aparece una pista. Silencio total un segundo antes del giro. En la elección, un latido lento.",
+   "evitar": "Sangre, heridas, violencia, armas, muertes en pantalla y autolesiones. Sustos de grito o imágenes repentinas. Las salas amarillas con moqueta, los niveles numerados, las criaturas y cualquier elemento de otras series, juegos o vídeos conocidos de backrooms. Personajes, marcas o personas reales. Finales de «era un sueño» o «estaba muerto». Repetir sala, regla o tipo de giro. Explicar demasiado. Elecciones con una respuesta obvia.",
+   "cuentas": {
+    "tiktok": "",
+    "instagram": "",
+    "youtube": ""
+   }
   }
  ],
  "ideas": [
+  {
+   "id": "se1",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El supermercado donde se paga con recuerdos",
+   "resumen": "Estás en un supermercado abierto de madrugada, y las etiquetas no llevan precio. En la leche pone «el olor de tu abuela»; en el pan, «tu primer verano». La única salida es la caja, y nadie sale sin pagar. Coges lo más barato, un chicle: «una tarde cualquiera». La cajera, de cara en blanco, te da el tique, y es larguísimo: ya has comprado aquí seis veces. PISTA: desde el primer plano, en tu carro hay un abrigo rojo que no es tuyo. GIRO: en la última línea del tique pone «tu hermana». Tú no tienes hermana. Abajo, en rojo: «Se admiten devoluciones hasta hoy».",
+   "debate": "A: pagas el chicle y sales, sin saber quién era. B: devuelves la compra y la recuerdas, pero te quedas dentro. ¿A o B?"
+  },
+  {
+   "id": "se2",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "La sala de espera donde nadie sale",
+   "resumen": "Estás en una sala de espera con el número 48 en la mano. La pantalla marca el 47 y no hay puerta de salida, solo la de la consulta. La regla está en la pared: «Espere su turno». Miras los números de los demás: todos tienen el 48. Uno se levanta, entra, y su silla aparece vacía y con polvo, como si llevara años así. PISTA: en la papelera hay un tique roto desde el principio. Lo recompones y es el 47. GIRO: detrás está tu letra: «Ya has entrado. Pediste olvidarlo. No preguntes qué era». La pantalla cambia al 48 y la puerta se abre.",
+   "debate": "A: entras y recuperas lo que pediste olvidar. B: rompes el tique y sales sin saberlo nunca. ¿A o B?"
+  },
+  {
+   "id": "se3",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El salón de tu madre, con dos madres",
+   "resumen": "Estás en el salón de tu infancia, pero no tiene puertas. Suena el teléfono. Es tu madre: «No vayas a la cocina. Esa no soy yo». Y desde la cocina, la misma voz: «A cenar, que se enfría». Haces una pregunta que solo ella sabría contestar, y las dos responden bien, a la vez. PISTA: el teléfono parpadea desde el primer plano con «1 mensaje sin oír». Vuelves a preguntar por el teléfono, y repite la misma frase, con la misma pausa. GIRO: no es una llamada, es un mensaje de hace años, de la noche en que viste su nombre en la pantalla y no lo cogiste. En la cocina, la voz pregunta: «¿Esta vez te quedas?».",
+   "debate": "A: vas a la cocina y cenas con quien sea que te llama. B: escuchas el mensaje hasta el final, y la voz de la cocina se apaga para siempre. ¿A o B?"
+  },
+  {
+   "id": "se4",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El ascensor que baja a tus cumpleaños",
+   "resumen": "Estás en un ascensor, y los botones no son pisos: son edades. En el siete hay una cocina, una tarta y todo el mundo cantando. En el veinte, la misma cocina y la mitad de la gente. La regla está en la placa: «Solo puede bajarse una vez». Subes más, y cada vez hay menos sillas, hasta una tarta con una sola vela y dos platos. Alguien te espera de espaldas. PISTA: desde el primer plano, el botón del siete está gastado y los demás, nuevos. GIRO: ya lo has elegido muchas veces. Siempre vuelves al siete, y por eso en los pisos de arriba falta gente: nunca llegaste a conocerla.",
+   "debate": "A: te bajas en el siete, donde aún están todos. B: te bajas con quien te espera, sin saber quién es ni cuánto queda. ¿A o B?"
+  },
+  {
+   "id": "se5",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El examen que sabe lo que hiciste",
+   "resumen": "Estás en tu aula del colegio, de noche, con un examen delante. Pregunta uno: qué has desayunado. Pregunta dos: a quién mentiste ayer. Con cada respuesta sincera, la puerta se abre un dedo; con cada mentira, desaparece un pupitre. Contestas la verdad y casi puedes salir. Falta la última: «¿Quién se sienta detrás de ti?». No hay que girarse, lo pone en la pizarra. PISTA: en la ventana se refleja, desde el primer plano, alguien con la mano levantada. GIRO: es quien cargó con la culpa de algo que hiciste tú. Lleva desde entonces castigado en esta sala, esperando que alguien le dé la palabra. El examen ya tiene escrito su nombre. Falta la firma.",
+   "debate": "A: firmas con tu nombre: sale él y ocupas su sitio. B: dejas el suyo y sales tú, otra vez. ¿A o B?"
+  },
+  {
+   "id": "se6",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El hotel donde tu llave abre todas las puertas",
+   "resumen": "Estás en un pasillo de hotel, y tu llave abre todas las habitaciones. En la primera, alguien toca el piano que tú dejaste. En la segunda hay una maleta para el viaje que no hiciste. En la tercera, una niña te enseña un dibujo y pregunta por qué has tardado tanto. La regla cuelga del pomo: «Para salir, deje una puerta cerrada para siempre». Cierras la del piano y aparece la salida. PISTA: desde el primer plano, tu llave no lleva número, y hay una puerta sin cerradura. GIRO: detrás de esa puerta está tu casa de verdad. En tu sofá hay alguien con tu chubasquero, y no te echa de menos. Tú también eres una vida que alguien no eligió.",
+   "debate": "A: te quedas con la niña, que sí te esperaba. B: llamas a tu casa y reclamas tu sitio, aunque uno de los dos sobre. ¿A o B?"
+  },
   {
    "id": "t53",
    "nicho": "torcidilla",
