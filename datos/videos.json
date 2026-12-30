@@ -1,6 +1,29 @@
 {
  "videos": [
   {
+   "id": "casa-encantada-bwvt",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "La casa encantada",
+   "estado": "listo",
+   "fecha": "2026-12-30T18:48:52.000Z",
+   "segundos": 61,
+   "voz": "12",
+   "guion": "Cada noche, alguien cambia algo de tu casa.\nVives aquí con tu madre y tu hermano pequeño.\nDesde la gran nevada, nadie llama a la puerta.\nPrimero cambió una lámpara. Luego, el sofá. Luego, tu cama.\nTu hermano oye pasos. Dice que son fantasmas.\nY una noche, los ves. Una familia sin cara, en tu salón.\nQuieres echarlos. Golpeas las paredes. Apagas las luces.\nY funciona. Salen corriendo.\nPero vuelven con obreros. Para que no quede nada de la casa vieja.\nLos has asustado tú. Y por eso la cambian entera.\nTiran las paredes. Arrancan el suelo.\nY detrás de la vieja estufa, aparece una foto.\nSois vosotros tres. La última familia que vivió aquí.\nLa noche de la nevada, os dormisteis junto a la estufa.\nY ninguno despertó.\nLos fantasmas sois vosotros.\nPor eso nadie llamaba. Ellos no tenían cara. Tú no tenías vida.\nY de tu casa ya no queda ni una puerta.\nEs la paradoja del barco de Teseo.\nSi cambias todas las piezas, ¿sigue siendo el mismo barco?\nY vosotros seguís aquí, esperando a que alguien llame.\nSi no queda nada de ella, ¿sigue siendo tu casa? ¿Sí, o no?",
+   "textos": {
+    "tiktok": "Cada noche, alguien cambia algo de tu casa. Tu hermano dice que son fantasmas 🕯️ ¿Sigue siendo tu casa, sí o no? #misterio #paradoja #casaencantada #historias #animacion",
+    "instagram": "Vives con tu madre y tu hermano pequeño en una casa donde, cada noche, cambia algo: una lámpara, el sofá, tu cama. Desde la gran nevada nadie llama a la puerta. Y hay pasos. 🕯️\n\nQuédate hasta el final y contesta con una sola palabra: ¿sigue siendo tu casa, sí o no?\n\n#misterio #paradoja #casaencantada #terrorpsicologico #historias #animacion #reels #salaequivocada",
+    "youtube": "La casa encantada: cada noche, alguien cambia algo 🕯️\n\nTu hermano oye pasos y dice que son fantasmas. Quédate hasta el final: ¿sigue siendo tu casa, sí o no? #Shorts #misterio #paradoja #animacion"
+   },
+   "fijado": "Yo digo que SÍ: una casa no son sus puertas ni sus paredes, es lo que has vivido dentro. Si cambiar las piezas bastara, dejaría de ser tuya cada vez que la pintas. ¿Quién me lleva la contraria?",
+   "fuentes": [
+    {
+     "claim": "Paradoja del barco de Teseo (contada por Plutarco): si se cambian todas las piezas de un barco, ¿sigue siendo el mismo?",
+     "url": "https://www.articulo14.es/cultura/la-pregunta-de-la-filosofia-griega-que-nadie-se-hace-y-sirve-para-comprender-la-vida-20250606.html"
+    }
+   ],
+   "publicado": {}
+  },
+  {
    "id": "el-nino-de-la-estacion-d7my",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
    "titulo": "El niño de la estación",
@@ -259,6 +282,7 @@
   "myad5dm2",
   "myadahse",
   "myafgijp",
-  "myagd7my"
+  "myagd7my",
+  "myahbwvt"
  ]
 }
