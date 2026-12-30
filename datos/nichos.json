@@ -49,130 +49,158 @@
   {
    "id": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
    "nombre": "Sala Equivocada",
-   "lema": "Entras en un sitio normal. Lo que descubres dentro no te lo esperas.",
+   "lema": "Paradojas que dan miedo, contadas como si te estuvieran pasando a ti.",
    "color": "#5b8f7b",
    "foto": "",
    "voz": "12",
    "segundos": 60,
    "animacion": "plana",
-   "tono": "Inquietante, íntimo y serio. Se cuenta en segunda persona y en presente («Estás en…»), con frases cortas y claras, como quien cuenta algo que le ha pasado de verdad. Da miedo lo que casi es normal. Español de España.",
-   "inicio": "Empieza dentro de un lugar que todos conocen y, en la primera o segunda frase, pasa algo que no debería pasar. Tiene que dejar una pregunta que obligue a quedarse: quién es, por qué te conocen, qué hay ahí.",
-   "estructura": "Manda la historia: una sola situación, contada en orden, donde cada cosa pasa a causa de la anterior. 1) Estás en un sitio normal y pasa algo raro. 2) Haces lo que haría cualquiera: preguntar, llamar, intentar irte. 3) Cada respuesta lo empeora y da más ganas de saber qué ocurre. 4) Cuando crees entenderlo, llega el giro y lo cambia todo. 5) Se explica en una o dos frases sencillas, para que nadie se pierda. 6) Una última consecuencia que deja mal cuerpo. Pocos personajes, un solo misterio y ninguna regla complicada. Es otra historia y otro lugar en cada vídeo.",
-   "final": "La historia se cierra: se sabe qué pasaba. Después, una última frase o imagen inquietante que cambia cómo te quedas, sin explicarla más. Sin opciones A y B, salvo que la historia lo pida sola. El comentario fijado lanza una pregunta que salga de la historia, del tipo «¿tú qué habrías hecho?».",
-   "aspecto": "Animación 2D de líneas muy finas (trazo de 2-4 px), como dibujada a tinta, con un temblor leve y constante. Fondos casi vacíos, en perspectiva algo torcida, con techos demasiado bajos o pasillos demasiado largos. Paleta apagada: verde enfermizo #5B8F7B, hueso #D9D4C3, gris azulado #2B3438 y negro #0E1214. Un único color vivo, rojo óxido #C2452D, reservado para lo más importante de cada escena. Protagonista fijo: figura delgada de cuerpo alargado, chubasquero hueso con capucha bajada, pelo negro corto y revuelto, ojos de dos puntos y ojeras de una línea, sin boca salvo cuando se asusta; no se dice su nombre ni su edad. Los demás salen de espaldas, a contraluz o con la cara en blanco. Sombras de rayado fino, una luz que parpadea y grano suave. Movimientos lentos y, de pronto, uno rápido. Recurso propio: arriba, un rótulo pequeño «SALA» con un número distinto en cada episodio, que cambia una cifra justo en el giro. Subtítulos grandes y claros, siempre legibles sobre el fondo oscuro.",
+   "tono": "De miedo, inquietante, íntimo y serio. Se cuenta en segunda persona y en presente («Estás en…»), con frases cortas y claras, como algo que le ha pasado a alguien de verdad. Nunca suena a clase: la paradoja se vive, no se explica con palabras difíciles. Español de España.",
+   "inicio": "La primera frase ya es imposible o amenazante, y se entiende en 3 segundos: algo que no puede ser verdad y lo es («Encuentras una nota con tu letra. Tú no la has escrito»). Nunca empieza con «Hoy os cuento la paradoja de…».",
+   "estructura": "Cada vídeo cuenta UNA paradoja real y conocida, convertida en una historia de miedo con un protagonista, un lugar y algo que perder. 1) Pasa algo imposible. 2) El protagonista intenta entenderlo o escapar, con lógica, como haría cualquiera. 3) Primer giro: su solución es justo lo que lo atrapa. 4) Cada paso empeora las cosas y se entiende por qué. 5) Segundo giro: se ve la paradoja completa, y todo lo anterior cobra sentido. 6) En una frase sencilla queda claro por qué no tiene salida, y aparece en pantalla su nombre real. 7) La última consecuencia y la pregunta. La historia manda sobre la teoría: quien no sepa nada de paradojas tiene que entenderla y sentirla igual. Se comprueba en la web que la paradoja está bien contada; si la historia la adapta, no se contradice con la original.",
+   "final": "La historia se cierra, pero la paradoja no: acaba con una pregunta corta y directa que divide al público en dos bandos, los dos con buenas razones y ninguno con la respuesta correcta. Tiene que poder contestarse con una palabra y dar ganas de discutir con quien opina lo contrario. La voz no toma partido. El comentario fijado defiende con un buen argumento uno de los bandos, para que el otro conteste, y termina retando a llevarle la contraria. Sin insultos y sin temas de política, religión o colectivos.",
+   "aspecto": "Animación 2D de líneas muy finas (trazo de 2-4 px), como dibujada a tinta, con un temblor leve y constante. Fondos casi vacíos, en perspectiva algo torcida, con techos demasiado bajos o pasillos demasiado largos. Paleta apagada: verde enfermizo #5B8F7B, hueso #D9D4C3, gris azulado #2B3438 y negro #0E1214. Un único color vivo, rojo óxido #C2452D, reservado para lo más importante de cada escena. Protagonista fijo: figura delgada de cuerpo alargado, chubasquero hueso con capucha bajada, pelo negro corto y revuelto, ojos de dos puntos y ojeras de una línea, sin boca salvo cuando se asusta; no se dice su nombre ni su edad. Los demás salen de espaldas, a contraluz o con la cara en blanco. Sombras de rayado fino, una luz que parpadea y grano suave. Movimientos lentos y, de pronto, uno rápido. Recurso propio: arriba, un rótulo pequeño «SALA» con un número distinto en cada episodio, que cambia una cifra justo en el giro. Cuando la paradoja se completa, su nombre real aparece escrito a mano en rojo óxido. Subtítulos grandes y claros, siempre legibles sobre el fondo oscuro.",
    "musica": "Casi sin melodía: zumbido de fluorescente, un tono grave que sube muy despacio y sonidos cotidianos fuera de lugar (un grifo, un timbre, una tele en otra habitación). Tres notas de piano desafinado cada vez que algo empeora. Silencio total un segundo antes del giro. En la última frase, un latido lento.",
-   "evitar": "Enigmas y acertijos. Sangre, heridas, violencia, armas, muertes en pantalla y autolesiones. Sustos de grito o imágenes repentinas. Finales de «era un sueño» o «estabas muerto». Repetir lugar o tipo de giro. Dejar la historia sin explicar.",
+   "evitar": "Explicar como un profesor. Paradojas inventadas o mal contadas. Acertijos con solución. Sangre, heridas, violencia, armas, muertes en pantalla y autolesiones. Sustos de grito o imágenes repentinas. Finales de «era un sueño» o «estabas muerto». Repetir paradoja, lugar o tipo de giro. Dejar la historia sin explicar.",
    "cuentas": {
     "tiktok": "",
     "instagram": "",
     "youtube": ""
    },
-   "giros": "Un gran giro inesperado hacia el final. Puede ser muy loco, pero se entiende a la primera y explica todo lo raro que ha pasado. No hace falta dejar pistas ni que el espectador pueda adivinarlo: lo importante es que sorprenda y tenga sentido. Si una persona no puede contarlo en una frase, es demasiado complicado.",
+   "giros": "Dos giros. El primero, a la mitad: lo que hace para salvarse es lo que provoca el problema. El segundo, al final: la paradoja se cierra y cambia el sentido de toda la historia. Pueden ser muy locos, pero se cuentan en una frase, son consecuencia de lo que ha pasado y no hay que adivinar nada.",
    "anterior": {
-    "fecha": "2026-12-30T17:44:09.995532Z",
+    "fecha": "2026-12-30T18:10:36.190051Z",
     "partes": [
      "historia",
      "ideas"
     ],
     "datos": {
      "nombre": "Sala Equivocada",
-     "lema": "Un sitio que conoces, pero algo no encaja. Resuelve el enigma y elige: ¿A o B?",
+     "lema": "Entras en un sitio normal. Lo que descubres dentro no te lo esperas.",
      "color": "#5b8f7b",
      "foto": "",
      "voz": "12",
      "segundos": 60,
      "animacion": "plana",
-     "aspecto": "Animación 2D de líneas muy finas (trazo de 2-4 px), como dibujada a tinta, con un temblor leve y constante. Fondos casi vacíos, en perspectiva algo torcida, con techos demasiado bajos o pasillos demasiado largos. Paleta apagada: verde enfermizo #5B8F7B, hueso #D9D4C3, gris azulado #2B3438 y negro #0E1214. Un único color vivo, rojo óxido #C2452D, reservado para la pista y la elección. Protagonista fijo: figura delgada de cuerpo alargado, chubasquero hueso con capucha bajada, pelo negro corto y revuelto, ojos de dos puntos y ojeras de una línea, sin boca salvo cuando se asusta; no se dice su nombre ni su edad. Los demás salen de espaldas, a contraluz o con la cara en blanco. Sombras de rayado fino, una luz que parpadea y grano suave. Movimientos lentos y, de pronto, uno rápido. Recurso propio: arriba, un rótulo pequeño «SALA» con un número distinto en cada episodio, que cambia una cifra justo en el giro. Las opciones A y B, en dos marcos de puerta rojos. Subtítulos grandes y claros, siempre legibles sobre el fondo oscuro.",
-     "musica": "Casi sin melodía: zumbido de fluorescente, un tono grave que sube muy despacio y sonidos cotidianos fuera de lugar (un grifo, un timbre, una tele en otra habitación). Tres notas de piano desafinado cada vez que aparece una pista. Silencio total un segundo antes del giro. En la elección, un latido lento.",
-     "inicio": "Empieza siempre dentro de la sala, sin presentaciones: «Estás en…» un lugar que todos conocen, y en la misma frase o en la siguiente el detalle imposible. Máximo 12 palabras hasta que algo inquieta. La pista del giro ya se ve en ese primer plano.",
-     "estructura": "Cada episodio es una sala nueva y se entiende solo. 1) La sala familiar y lo que no encaja. 2) La única regla para salir, escrita en un objeto de la propia sala (un tique, una pizarra, un botón). 3) El protagonista lo intenta y ocurren dos cosas extrañas, cada una peor que la anterior. 4) El enigma: algo que el espectador puede resolver mirando el dibujo. 5) Falsa salida: parece que lo consigue, pero la sala responde. 6) Giro: la sala no es un sitio cualquiera, tiene que ver con algo que el protagonista hizo, perdió u olvidó, y la pista del principio encaja. 7) La elección. Cada 8-10 segundos aparece una pregunta nueva o cambia algo, para que nadie se vaya antes del final.",
-     "giros": "Primero, una falsa salida: parece que lo consigue, pero la sala responde. Después, el giro de verdad: la sala tiene que ver con algo que el protagonista hizo, perdió u olvidó, y encaja la pista del primer plano.",
-     "final": "Se detiene en el momento de más tensión con dos salidas, A y B, dibujadas a la vez en pantalla partida. Las dos tienen un precio claro y ninguna es la correcta. La voz las dice en una frase cada una y termina con «¿A o B?». No se cuenta qué pasa después. Último segundo: un detalle de la sala se mueve sin que nadie lo comente. El comentario fijado repite las dos opciones.",
-     "tono": "Terror psicológico: tétrico, íntimo y contenido. Se cuenta en segunda persona y en presente («Estás en…»), con frases cortas y secas. Da miedo lo que casi es normal. Debajo de cada historia hay un tema adulto que cualquiera entiende: la culpa, el olvido, el duelo, las mentiras o las vidas que no elegiste. Español de España.",
-     "evitar": "Sangre, heridas, violencia, armas, muertes en pantalla y autolesiones. Sustos de grito o imágenes repentinas. Finales de «era un sueño» o «estaba muerto». Repetir sala, regla o tipo de giro. Explicar demasiado. Elecciones con una respuesta obvia."
+     "historia": {
+      "narrador": "Te lo cuenta a ti: «Estás en…»",
+      "ritmo": "",
+      "numero": "Dos giros: a la mitad y al final",
+      "tipos": []
+     },
+     "aspecto": "Animación 2D de líneas muy finas (trazo de 2-4 px), como dibujada a tinta, con un temblor leve y constante. Fondos casi vacíos, en perspectiva algo torcida, con techos demasiado bajos o pasillos demasiado largos. Paleta apagada: verde enfermizo #5B8F7B, hueso #D9D4C3, gris azulado #2B3438 y negro #0E1214. Un único color vivo, rojo óxido #C2452D, reservado para lo más importante de cada escena. Protagonista fijo: figura delgada de cuerpo alargado, chubasquero hueso con capucha bajada, pelo negro corto y revuelto, ojos de dos puntos y ojeras de una línea, sin boca salvo cuando se asusta; no se dice su nombre ni su edad. Los demás salen de espaldas, a contraluz o con la cara en blanco. Sombras de rayado fino, una luz que parpadea y grano suave. Movimientos lentos y, de pronto, uno rápido. Recurso propio: arriba, un rótulo pequeño «SALA» con un número distinto en cada episodio, que cambia una cifra justo en el giro. Subtítulos grandes y claros, siempre legibles sobre el fondo oscuro.",
+     "musica": "Casi sin melodía: zumbido de fluorescente, un tono grave que sube muy despacio y sonidos cotidianos fuera de lugar (un grifo, un timbre, una tele en otra habitación). Tres notas de piano desafinado cada vez que algo empeora. Silencio total un segundo antes del giro. En la última frase, un latido lento.",
+     "inicio": "Empieza dentro de un lugar que todos conocen y, en la primera o segunda frase, pasa algo que no debería pasar. Tiene que dejar una pregunta que obligue a quedarse: quién es, por qué te conocen, qué hay ahí.",
+     "estructura": "Manda la historia: una sola situación, contada en orden, donde cada cosa pasa a causa de la anterior. 1) Estás en un sitio normal y pasa algo raro. 2) Haces lo que haría cualquiera: preguntar, llamar, intentar irte. 3) Cada respuesta lo empeora y da más ganas de saber qué ocurre. 4) Cuando crees entenderlo, llega el giro y lo cambia todo. 5) Se explica en una o dos frases sencillas, para que nadie se pierda. 6) Una última consecuencia que deja mal cuerpo. Pocos personajes, un solo misterio y ninguna regla complicada. Es otra historia y otro lugar en cada vídeo.",
+     "giros": "Un gran giro inesperado hacia el final. Puede ser muy loco, pero se entiende a la primera y explica todo lo raro que ha pasado. No hace falta dejar pistas ni que el espectador pueda adivinarlo: lo importante es que sorprenda y tenga sentido. Si una persona no puede contarlo en una frase, es demasiado complicado.",
+     "final": "La historia se cierra: se sabe qué pasaba. Después, una última frase o imagen inquietante que cambia cómo te quedas, sin explicarla más. Sin opciones A y B, salvo que la historia lo pida sola. El comentario fijado lanza una pregunta que salga de la historia, del tipo «¿tú qué habrías hecho?».",
+     "tono": "Inquietante, íntimo y serio. Se cuenta en segunda persona y en presente («Estás en…»), con frases cortas y claras, como quien cuenta algo que le ha pasado de verdad. Da miedo lo que casi es normal. Español de España.",
+     "gustos": "Sí: historias con sentido, que enganchen por querer saber qué pasa, con un giro inesperado aunque sea muy loco. No: enigmas que resolver, pistas escondidas en el dibujo, reglas para salir de la sala, finales que no se entienden ni metáforas que haya que descifrar.",
+     "evitar": "Enigmas y acertijos. Sangre, heridas, violencia, armas, muertes en pantalla y autolesiones. Sustos de grito o imágenes repentinas. Finales de «era un sueño» o «estabas muerto». Repetir lugar o tipo de giro. Dejar la historia sin explicar."
     },
     "ideas": [
      {
-      "id": "se2",
+      "id": "sq1",
       "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-      "titulo": "La sala de espera donde nadie sale",
-      "resumen": "Estás en una sala de espera con el número 48 en la mano. La pantalla marca el 47 y no hay puerta de salida, solo la de la consulta. La regla está en la pared: «Espere su turno». Miras los números de los demás: todos tienen el 48. Uno se levanta, entra, y su silla aparece vacía y con polvo, como si llevara años así. PISTA: en la papelera hay un tique roto desde el principio. Lo recompones y es el 47. GIRO: detrás está tu letra: «Ya has entrado. Pediste olvidarlo. No preguntes qué era». La pantalla cambia al 48 y la puerta se abre.",
-      "debate": "A: entras y recuperas lo que pediste olvidar. B: rompes el tique y sales sin saberlo nunca. ¿A o B?"
+      "titulo": "El sexto piso de un edificio de cinco",
+      "resumen": "Vives en un edificio de cinco pisos. Una noche, en el ascensor hay un botón más: el seis. Subes. La puerta está abierta y dentro está tu casa, con tu misma familia, cenando. Han puesto un plato para ti. Tu madre se echa a llorar: «Has tardado veinte años». Bajas corriendo y se lo cuentas a tu madre, la de siempre. Ella no se sorprende. Cierra la puerta con llave y te lo dice: una noche, de pequeño, su hijo subió a jugar al ascensor, y quien bajó fuiste tú. Se dio cuenta esa misma noche. No dijo nada porque tú sí le dabas un beso antes de dormir. Entonces suena el ascensor. Viene del seis.",
+      "debate": "¿Tú con quién te quedarías: con los de arriba o con los de abajo?"
      },
      {
-      "id": "se3",
+      "id": "sq2",
       "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-      "titulo": "El salón de tu madre, con dos madres",
-      "resumen": "Estás en el salón de tu infancia, pero no tiene puertas. Suena el teléfono. Es tu madre: «No vayas a la cocina. Esa no soy yo». Y desde la cocina, la misma voz: «A cenar, que se enfría». Haces una pregunta que solo ella sabría contestar, y las dos responden bien, a la vez. PISTA: el teléfono parpadea desde el primer plano con «1 mensaje sin oír». Vuelves a preguntar por el teléfono, y repite la misma frase, con la misma pausa. GIRO: no es una llamada, es un mensaje de hace años, de la noche en que viste su nombre en la pantalla y no lo cogiste. En la cocina, la voz pregunta: «¿Esta vez te quedas?».",
-      "debate": "A: vas a la cocina y cenas con quien sea que te llama. B: escuchas el mensaje hasta el final, y la voz de la cocina se apaga para siempre. ¿A o B?"
+      "titulo": "La cena de antiguos alumnos",
+      "resumen": "Estás en la cena de antiguos alumnos de tu clase. Tú los reconoces a todos, pero nadie se acuerda de ti. Les cuentas secretos que solo sabía cada uno, y empiezan a asustarse. Sacan la foto de la clase y no estás. Entonces llega la maestra, ya muy mayor, te mira y se le cae el vaso. Ella sí sabe quién eres. No eras un alumno: eras el amigo imaginario que se inventó toda la clase. Ellos crecieron y te olvidaron. Lo que nadie sabía es que tú también seguiste creciendo. Todos se van sin mirarte. Solo queda la hija pequeña de uno de ellos, que se acerca y te pregunta: «¿Quieres jugar?».",
+      "debate": "¿Tuviste un amigo imaginario? ¿Cómo se llamaba?"
      },
      {
-      "id": "se4",
+      "id": "sq3",
       "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-      "titulo": "El ascensor que baja a tus cumpleaños",
-      "resumen": "Estás en un ascensor, y los botones no son pisos: son edades. En el siete hay una cocina, una tarta y todo el mundo cantando. En el veinte, la misma cocina y la mitad de la gente. La regla está en la placa: «Solo puede bajarse una vez». Subes más, y cada vez hay menos sillas, hasta una tarta con una sola vela y dos platos. Alguien te espera de espaldas. PISTA: desde el primer plano, el botón del siete está gastado y los demás, nuevos. GIRO: ya lo has elegido muchas veces. Siempre vuelves al siete, y por eso en los pisos de arriba falta gente: nunca llegaste a conocerla.",
-      "debate": "A: te bajas en el siete, donde aún están todos. B: te bajas con quien te espera, sin saber quién es ni cuánto queda. ¿A o B?"
+      "titulo": "La cámara número cuatro",
+      "resumen": "Es tu primera noche de vigilante en un edificio vacío. Tienes cuatro pantallas. En la cuarta hay un cuarto que no sale en el plano, y dentro, un vigilante que mira pantallas, como tú. Levantas la mano y él no la levanta. Se acerca a la cámara y te mira. Llamas a la central y ves que el que contesta es él. Te pide que te calmes y que te sientes. Intentas salir y la puerta no tiene pomo por dentro. Entonces te lo cuenta: el vigilante es él. A ti te dan un uniforme y unas pantallas cada noche porque es lo único que te mantiene tranquilo. Le preguntas qué eres. Se lo piensa, y apaga la cámara.",
+      "debate": "¿Tú querrías saber la respuesta, o seguirías con tu turno?"
      },
      {
-      "id": "se5",
+      "id": "sq4",
       "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-      "titulo": "El examen que sabe lo que hiciste",
-      "resumen": "Estás en tu aula del colegio, de noche, con un examen delante. Pregunta uno: qué has desayunado. Pregunta dos: a quién mentiste ayer. Con cada respuesta sincera, la puerta se abre un dedo; con cada mentira, desaparece un pupitre. Contestas la verdad y casi puedes salir. Falta la última: «¿Quién se sienta detrás de ti?». No hay que girarse, lo pone en la pizarra. PISTA: en la ventana se refleja, desde el primer plano, alguien con la mano levantada. GIRO: es quien cargó con la culpa de algo que hiciste tú. Lleva desde entonces castigado en esta sala, esperando que alguien le dé la palabra. El examen ya tiene escrito su nombre. Falta la firma.",
-      "debate": "A: firmas con tu nombre: sale él y ocupas su sitio. B: dejas el suyo y sales tú, otra vez. ¿A o B?"
+      "titulo": "El piso más barato de la ciudad",
+      "resumen": "Vas a ver un piso precioso y baratísimo. La dueña solo pone una condición: cada noche, a las nueve, hay que dejar un plato de cena en el pasillo. Te mudas. Por la mañana, el plato siempre está vacío y fregado. Una noche no lo pones, por probar. A la mañana siguiente, la puerta de la calle ya no está: en su lugar hay pared. Llamas a la dueña. Está en la playa y se oye que llora de alegría. No era la dueña, era la inquilina de antes. El piso solo deja salir a alguien cuando entra otro. Ella esperó nueve años a que alguien contestara al anuncio. Esa noche haces fotos bonitas del salón y escribes: «Piso muy barato. Una sola condición».",
+      "debate": "¿Tú pondrías el anuncio?"
      },
      {
-      "id": "se6",
+      "id": "sq6",
       "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-      "titulo": "El hotel donde tu llave abre todas las puertas",
-      "resumen": "Estás en un pasillo de hotel, y tu llave abre todas las habitaciones. En la primera, alguien toca el piano que tú dejaste. En la segunda hay una maleta para el viaje que no hiciste. En la tercera, una niña te enseña un dibujo y pregunta por qué has tardado tanto. La regla cuelga del pomo: «Para salir, deje una puerta cerrada para siempre». Cierras la del piano y aparece la salida. PISTA: desde el primer plano, tu llave no lleva número, y hay una puerta sin cerradura. GIRO: detrás de esa puerta está tu casa de verdad. En tu sofá hay alguien con tu chubasquero, y no te echa de menos. Tú también eres una vida que alguien no eligió.",
-      "debate": "A: te quedas con la niña, que sí te esperaba. B: llamas a tu casa y reclamas tu sitio, aunque uno de los dos sobre. ¿A o B?"
+      "titulo": "El cine donde la película eres tú",
+      "resumen": "Entras en un cine para no mojarte. En la pantalla sales tú, entrando en un cine. La sala está llena y nadie habla. Ves tu infancia, tu primer trabajo, tu desayuno de hoy. La gente se ríe donde tú lloraste. Preguntas al de al lado qué es esto, y te chista sin mirarte: lleva viéndolo desde que naciste. Entonces se encienden las luces y todos se levantan, aburridos. El acomodador te lo explica: últimamente no te pasa nada, y esta era la última sesión. Si nadie mira, se apaga. Le suplicas. Él se lo piensa, vuelve a bajar las luces y dice: «Entonces tendrá que pasarle algo». Fuera, alguien empieza a gritar tu nombre. Y la sala se vuelve a llenar.",
+      "debate": "¿Qué parte de tu vida llenaría la sala?"
      }
     ]
    },
-   "gustos": "Sí: historias con sentido, que enganchen por querer saber qué pasa, con un giro inesperado aunque sea muy loco. No: enigmas que resolver, pistas escondidas en el dibujo, reglas para salir de la sala, finales que no se entienden ni metáforas que haya que descifrar.",
+   "gustos": "Sí: paradojas reales que se entienden en un minuto, historias con sentido que enganchan, giros inesperados aunque sean muy locos y preguntas que la gente discuta. No: enigmas que resolver, pistas escondidas en el dibujo, lecciones de filosofía o de matemáticas, trabalenguas, ni preguntas en las que casi todo el mundo contestaría lo mismo.",
    "historia": {
     "narrador": "Te lo cuenta a ti: «Estás en…»",
     "ritmo": "",
-    "numero": "Un giro al final",
+    "numero": "Dos giros: a la mitad y al final",
     "tipos": []
    }
   }
  ],
  "ideas": [
   {
-   "id": "sq1",
+   "id": "sp1",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-   "titulo": "El sexto piso de un edificio de cinco",
-   "resumen": "Vives en un edificio de cinco pisos. Una noche, en el ascensor hay un botón más: el seis. Subes. La puerta está abierta y dentro está tu casa, con tu misma familia, cenando. Han puesto un plato para ti. Tu madre se echa a llorar: «Has tardado veinte años». Bajas corriendo y se lo cuentas a tu madre, la de siempre. Ella no se sorprende. Cierra la puerta con llave y te lo dice: una noche, de pequeño, su hijo subió a jugar al ascensor, y quien bajó fuiste tú. Se dio cuenta esa misma noche. No dijo nada porque tú sí le dabas un beso antes de dormir. Entonces suena el ascensor. Viene del seis.",
-   "debate": "¿Tú con quién te quedarías: con los de arriba o con los de abajo?"
+   "titulo": "Las dos cajas",
+   "resumen": "Estás en una mesa, frente a una mujer que nunca se equivoca. Hay dos cajas. La de cristal tiene mil euros. La cerrada tiene un millón, o nada. Puedes llevarte las dos o solo la cerrada. Pero ella adivinó anoche lo que ibas a hacer: si te vio cogiendo solo la cerrada, metió el millón; si te vio cogiendo las dos, la dejó vacía. Piensas que el dinero ya está dentro o ya no está, así que coges las dos. En la cerrada no hay dinero, hay una hoja. Está escrito todo lo que has dicho desde que entraste, hasta tus dudas. Primer giro: tu razonamiento perfecto ya venía en la hoja. Sigues leyendo y también está lo que piensas ahora. Segundo giro: la última línea dice «Entonces levanta la vista y le pregunta a quien le está mirando». Y levantas la vista. Paradoja de Newcomb.",
+   "debate": "¿Coges solo la caja cerrada o las dos?"
   },
   {
-   "id": "sq2",
+   "id": "sp2",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-   "titulo": "La cena de antiguos alumnos",
-   "resumen": "Estás en la cena de antiguos alumnos de tu clase. Tú los reconoces a todos, pero nadie se acuerda de ti. Les cuentas secretos que solo sabía cada uno, y empiezan a asustarse. Sacan la foto de la clase y no estás. Entonces llega la maestra, ya muy mayor, te mira y se le cae el vaso. Ella sí sabe quién eres. No eras un alumno: eras el amigo imaginario que se inventó toda la clase. Ellos crecieron y te olvidaron. Lo que nadie sabía es que tú también seguiste creciendo. Todos se van sin mirarte. Solo queda la hija pequeña de uno de ellos, que se acerca y te pregunta: «¿Quieres jugar?».",
-   "debate": "¿Tuviste un amigo imaginario? ¿Cómo se llamaba?"
+   "titulo": "La nota que nadie escribió",
+   "resumen": "Encuentras una nota en tu buzón, con tu letra: «Esta noche, a las 3:07, no abras la puerta». Tú no la has escrito. A las 3:07 llaman. No abres. Golpean, suplican, y al rato se callan. Por la mañana no hay nadie. Descubres que lo que echas en ese buzón llega el día antes, así que copias la nota, palabra por palabra, y la envías para salvarte. Primer giro: la nota solo existe porque la copiaste, y la copiaste porque existía. Nadie la pensó nunca. Entonces, ¿de dónde sale? Bajas a sacarla, pero la puerta del portal se cierra detrás de ti, y el reloj de la calle marca las 3:06. Segundo giro: subes corriendo a avisarte de que no hagas caso a la nota. Llamas. Al otro lado te oyes respirar. Y no abres. Paradoja de la información sin origen.",
+   "debate": "¿Quién escribió la nota: tú o nadie?"
   },
   {
-   "id": "sq3",
+   "id": "sp3",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-   "titulo": "La cámara número cuatro",
-   "resumen": "Es tu primera noche de vigilante en un edificio vacío. Tienes cuatro pantallas. En la cuarta hay un cuarto que no sale en el plano, y dentro, un vigilante que mira pantallas, como tú. Levantas la mano y él no la levanta. Se acerca a la cámara y te mira. Llamas a la central y ves que el que contesta es él. Te pide que te calmes y que te sientes. Intentas salir y la puerta no tiene pomo por dentro. Entonces te lo cuenta: el vigilante es él. A ti te dan un uniforme y unas pantallas cada noche porque es lo único que te mantiene tranquilo. Le preguntas qué eres. Se lo piensa, y apaga la cámara.",
-   "debate": "¿Tú querrías saber la respuesta, o seguirías con tu turno?"
+   "titulo": "El niño de la estación",
+   "resumen": "Tu hermano pequeño desapareció en una estación hace veinte años. Un desconocido con chubasquero lo asustó, echó a correr y nadie volvió a verlo. Hoy puedes volver a ese día, una sola vez. Llegas antes que el desconocido y buscas por todos los andenes. No está. Ves a tu hermano solo, junto a la máquina de chicles, y lo llamas por su nombre. Te mira: un adulto que no conoce sabe cómo se llama. Echa a correr. Primer giro: el desconocido eras tú. Corres detrás para arreglarlo y eso lo asusta más, hasta que se sube a un tren. Segundo giro: vuelves y decides no viajar nunca, para que no pase. Pero en tu mesa está el retrato robot que dibujaste de niño, con tu cara de ahora. Ya fuiste. Paradoja de la predestinación.",
+   "debate": "Si sabes que tu viaje fue la causa, ¿es culpa tuya, sí o no?"
   },
   {
-   "id": "sq4",
+   "id": "sp4",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-   "titulo": "El piso más barato de la ciudad",
-   "resumen": "Vas a ver un piso precioso y baratísimo. La dueña solo pone una condición: cada noche, a las nueve, hay que dejar un plato de cena en el pasillo. Te mudas. Por la mañana, el plato siempre está vacío y fregado. Una noche no lo pones, por probar. A la mañana siguiente, la puerta de la calle ya no está: en su lugar hay pared. Llamas a la dueña. Está en la playa y se oye que llora de alegría. No era la dueña, era la inquilina de antes. El piso solo deja salir a alguien cuando entra otro. Ella esperó nueve años a que alguien contestara al anuncio. Esa noche haces fotos bonitas del salón y escribes: «Piso muy barato. Una sola condición».",
-   "debate": "¿Tú pondrías el anuncio?"
+   "titulo": "La visita que no te esperas",
+   "resumen": "Recibes una carta: «Iremos a buscarte esta semana, a las doce de la noche, el día que no te lo esperes». Haces cuentas. El domingo no puede ser: si llega el domingo, ya lo sabrías. Entonces el sábado tampoco, porque sería el último día posible. Ni el viernes. Ni el jueves. Los vas tachando todos: la visita es imposible. Quitas la silla de la puerta y duermes tranquilo por primera vez. El miércoles, a las doce, llaman. Primer giro: no te lo esperabas. La carta decía la verdad. Miras tus cuentas y no encuentras el fallo. Segundo giro: detrás de la puerta te dan las gracias. Solo pueden entrar en casa de quien ha dejado de esperarlos, y nadie deja de hacerlo hasta que se demuestra a sí mismo que no vendrán. Mientras tenías miedo, estabas a salvo. Paradoja del examen sorpresa.",
+   "debate": "¿Estaban bien hechas las cuentas, sí o no?"
   },
   {
-   "id": "sq6",
+   "id": "sp5",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
-   "titulo": "El cine donde la película eres tú",
-   "resumen": "Entras en un cine para no mojarte. En la pantalla sales tú, entrando en un cine. La sala está llena y nadie habla. Ves tu infancia, tu primer trabajo, tu desayuno de hoy. La gente se ríe donde tú lloraste. Preguntas al de al lado qué es esto, y te chista sin mirarte: lleva viéndolo desde que naciste. Entonces se encienden las luces y todos se levantan, aburridos. El acomodador te lo explica: últimamente no te pasa nada, y esta era la última sesión. Si nadie mira, se apaga. Le suplicas. Él se lo piensa, vuelve a bajar las luces y dice: «Entonces tendrá que pasarle algo». Fuera, alguien empieza a gritar tu nombre. Y la sala se vuelve a llenar.",
-   "debate": "¿Qué parte de tu vida llenaría la sala?"
+   "titulo": "La cabina que te lleva al trabajo",
+   "resumen": "Cada mañana entras en una cabina en Madrid y sales en Tokio. Te copia entero, te monta allí y borra lo que queda aquí. No duele, todo el mundo la usa. Hoy la luz parpadea y sigues en Madrid. Avisas al técnico, y te enseña la pantalla: has llegado bien a Tokio. Estás allí, saludando a tus compañeros, con tus recuerdos y tu chubasquero. Primer giro: hoy no ha fallado el viaje, ha fallado el borrado. El técnico, muy amable, te pide que vuelvas a entrar, que es solo un momento. Le dices que tú eres el de verdad. Segundo giro: mira tu ficha. Has viajado 412 veces. El de verdad entró el primer día, y tú naciste ayer por la tarde, en la cabina de vuelta. Desde Tokio, él te mira por la pantalla y asiente: «Que entre». Paradoja del teletransporte.",
+   "debate": "¿El que sale en Tokio eres tú, sí o no?"
+  },
+  {
+   "id": "sp6",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El aviso que llegó del espacio",
+   "resumen": "Trabajas de noche escuchando el espacio. Con tantos planetas, alguien tendría que contestar, y en sesenta años no se ha oído nada. Hoy llega el primer mensaje: «Callaos. Os van a oír». Despiertas a todo el mundo. Apagan antenas, ciudades enteras se quedan a oscuras. Una persona propone preguntar quién nos avisa, y tú envías la pregunta. Primer giro: contestan en un segundo. Quien avisaba no estaba lejos. Buscas la señal en los archivos y aparece dirigida a miles de mundos, siempre con las mismas palabras, y siempre alguien contesta. Después, ese mundo deja de emitir. Segundo giro: el aviso no era un aviso. Era el cebo. Por eso el cielo está en silencio: todos fueron educados y preguntaron. En la pantalla aparece otra frase: «Gracias. Ya os vemos». Paradoja de Fermi.",
+   "debate": "Si recibiéramos un mensaje, ¿contestamos o nos callamos?"
+  },
+  {
+   "id": "sp7",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El recambio",
+   "resumen": "Una empresa te cambia lo que se te gasta: una articulación, un diente, un recuerdo que empieza a fallar. Cada pieza nueva es idéntica, y tú te sientes igual que siempre. Hoy toca la número cien, la última que quedaba de cuando naciste. Al firmar preguntas qué hacen con lo viejo. «Lo guardamos», te dicen. Primer giro: no lo tiran, lo arreglan. Llevan años montándolo todo otra vez, en el mismo orden. Vuelves a casa y hay luz. Alguien ha abierto con una llave más gastada que la tuya, y tu perro está tumbado a sus pies. Segundo giro: él no es una copia. Está hecho con todo lo que tú eras. La copia, pieza a pieza, has sido tú. Te mira con pena y te pregunta si te queda mucho para irte. El barco de Teseo.",
+   "debate": "¿Quién se queda con la casa: el de las piezas originales o el que ha vivido la vida?"
+  },
+  {
+   "id": "sp8",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El pasillo donde siempre cabe uno más",
+   "resumen": "Alquilas la habitación número uno de una residencia infinita. El cartel dice «Completo». Esa noche llega alguien, y por megafonía piden un favor: que todo el mundo pase a la habitación siguiente. Tú vas a la dos, el de la dos a la tres, y el nuevo duerme en tu cama. Siempre hay sitio, porque siempre hay una puerta más. A la noche siguiente llega otro. Y otro. Primer giro: la única salida está junto a la número uno, y cada noche estás una puerta más lejos. Decides correr de vuelta, pero llegan más deprisa de lo que tú caminas. Segundo giro: preguntas a tu vecino cuánto lleva aquí. Entró en la número uno, hace novecientos años. Delante de él hay gente que ya no recuerda que hubiera una salida. Por megafonía avisan: esta noche llega un autobús infinito. El hotel infinito de Hilbert.",
+   "debate": "¿Puede un sitio estar lleno y tener hueco, sí o no?"
   },
   {
    "id": "t53",
