@@ -24,9 +24,9 @@
   },
   {
    "id": "torcidilla",
-   "nombre": "Bajo Mi Pueblo",
+   "nombre": "En Mi Pueblo",
    "lema": "Una norma absurda, un misterio y una respuesta que encaja: «En mi pueblo nadie…».",
-   "color": "#17A398",
+   "color": "#17a398",
    "foto": "n-torcidilla.jpg",
    "voz": "10",
    "animacion": "mundo",
@@ -37,7 +37,12 @@
    "final": "Castigo irónico para quien mandaba o un detalle inquietante, y corte seco que enlace con el principio.",
    "aspecto": "Personajes 2D de contorno grueso en un pueblo 3D. Escenario, hora y luz distintos en cada vídeo. Las tres pistas se ven desde el primer plano.",
    "musica": "Misteriosa y juguetona, y que forme parte de la historia si se puede. Silencio antes de la revelación.",
-   "evitar": "Personajes que se repitan, ojos que vigilan, dobles, «era un sueño», «estaban muertos», gigantes o dragones dormidos bajo el pueblo. Tampoco temas ya hechos por SoyGelo: pisar el suelo, usar las manos, decir el nombre, llevar sombrero, decir que no, parpadear, reír, dibujar, correr, respirar, mirar arriba, tener mascota, decir te quiero, dormir dentro, abrir a tu madre, crecer al mentir, casas que crecen, lunes que no existen, álbum de cromos, libro de colorear."
+   "evitar": "Personajes que se repitan, ojos que vigilan, dobles, «era un sueño», «estaban muertos», gigantes o dragones dormidos bajo el pueblo. Tampoco temas ya hechos por SoyGelo: pisar el suelo, usar las manos, decir el nombre, llevar sombrero, decir que no, parpadear, reír, dibujar, correr, respirar, mirar arriba, tener mascota, decir te quiero, dormir dentro, abrir a tu madre, crecer al mentir, casas que crecen, lunes que no existen, álbum de cromos, libro de colorear.",
+   "cuentas": {
+    "tiktok": "",
+    "instagram": "",
+    "youtube": ""
+   }
   }
  ],
  "ideas": [
