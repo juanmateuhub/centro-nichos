@@ -24,8 +24,8 @@ Añade 6 ideas al principio de `ideas` en `datos/nichos.json`: `{"id","nicho","t
 Añade a `nichos` `{"id","nombre","lema","estilo","color":"#RRGGBB","foto":"","voz":"10|11|12"}` a partir de `tema`, con reglas de estilo completas, y 6 ideas suyas. Nombre original; nada de copiar personajes, tramas ni marcas de otras cuentas.
 
 ## tipo «publicar»
-El dueño ha pulsado «Publicar ahora» y ha confirmado las redes y los textos: publica exactamente ese vídeo, con esos `textos`, solo en esas redes.
+El dueño ha pulsado «Publicar» y ha confirmado las redes y los textos: publica exactamente ese vídeo, con esos `textos`, solo en esas redes.
 1. Si `publicado.<red>.estado` ya es «ok», no lo repitas.
-2. Usa el conector de Buffer. Elige la cuenta que corresponda al nicho por su nombre; si hay duda, no publiques en esa red y anótalo como error. Vídeo: `https://<dueño>.github.io/<repositorio>/videos/<id>.mp4`. Publica ya, en público. En YouTube la primera línea es el título.
+2. Usa el conector de Buffer. Elige la cuenta que coincida con `cuentas.<red>` del nicho en `datos/nichos.json`; si está vacía o no coincide con ninguna conectada, no publiques en esa red y anótalo como error. Vídeo: `https://<dueño>.github.io/<repositorio>/videos/<id>.mp4`. Si `cuando` está vacío, publica ya; si trae una fecha ISO, prográmalo para esa hora y anota `"estado":"programado"`. Siempre en público. En YouTube la primera línea es el título.
 3. Comprueba el resultado y escribe `publicado.<red>` = `{"estado":"ok","url":"…"}` o `{"estado":"error","motivo":"…"}`. Si no sabes si ha salido, pon error «Puede que se haya publicado: compruébalo antes de repetir».
 4. Si no hay conector de Buffer, el motivo es «Conecta Buffer en tu cuenta de Claude». No uses contraseñas ni otra vía.
