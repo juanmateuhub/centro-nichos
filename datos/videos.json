@@ -1,6 +1,24 @@
 {
  "videos": [
   {
+   "id": "en-mi-pueblo-vivimos-encima-de-un-dragon-4isi",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo vivimos encima de un dragón",
+   "estado": "listo",
+   "fecha": "2026-12-30T14:42:33.000Z",
+   "segundos": 71,
+   "voz": "10",
+   "guion": "En mi pueblo vivimos encima de un dragón.\nNo usamos calefacción. El suelo siempre está caliente.\nLas casas van atadas a las escamas.\nY cuando respira, se caen los platos.\nMi abuela ya los compra de madera.\nSolo hay una norma: no cavar.\nAquí, hasta los geranios van en maceta.\nDicen que, si lo despiertas, salimos todos volando.\nPero yo quería verle el corazón.\nUna noche encontré una escama suelta. Y bajé.\nDentro olía a chimenea apagada.\nCostillas como torres. Y aquel latido, cada vez más fuerte.\nHasta que lo vi. Enorme. Gris.\nY parado.\nEl dragón llevaba trescientos años muerto.\nAlguien lo había grabado en un hueso: no se lo contéis a nadie.\nPero el suelo seguía caliente.\nY los latidos seguían sonando. Más abajo.\nEntonces entendí lo del humo.\nNunca salió de su boca. Salía de los pozos.\nAcerqué el farol a las escamas. Estaban llenas de arañazos.\nPor dentro.\nSiempre nos contaron que dormía sobre un tesoro.\nNo dormía. Y no era un tesoro.\nSe tumbó encima de algo, para taparlo.\nY ya se está deshaciendo.\nPor eso los platos se caen cada vez más.\nSubí corriendo. Todos cenaban, tan tranquilos.\nTembló el suelo, y se cayó un plato.\nMi madre sonrió. Mira, hijo, ya respira.\n¿Tú lo contarías, o dejarías que siguieran tranquilos?",
+   "textos": {
+    "tiktok": "Aquí solo hay una norma: no cavar 🐉 Mira bien el humo desde el principio. #misterio #historias #animacion #enmipueblo",
+    "instagram": "El suelo siempre está caliente, las casas van atadas y, cuando respira, se caen los platos. 🐉\n\nSolo hay una norma: no cavar. Mira bien el humo desde el primer segundo. ¿Cuándo lo adivinaste?\n\n#misterio #historias #animacion #reels #enmipueblo #dragones",
+    "youtube": "En mi pueblo vivimos encima de un dragón 🐉\n\nSolo hay una norma: no cavar. Mira bien el humo desde el principio. #Shorts #misterio #historias"
+   },
+   "fijado": "¿Tú lo contarías o dejarías que siguieran tranquilos? Yo, de momento, ya he hecho la maleta.",
+   "fuentes": [],
+   "publicado": {}
+  },
+  {
    "id": "y-si-los-perros-hablaran-pero-solo-dijer-i5le",
    "nicho": "animales",
    "titulo": "¿Y si los perros hablaran, pero solo dijeran la verdad?",
@@ -157,6 +175,7 @@
   }
  ],
  "hechos": [
-  "mya2i5le"
+  "mya2i5le",
+  "mya84isi"
  ]
 }
