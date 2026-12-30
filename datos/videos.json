@@ -1,6 +1,24 @@
 {
  "videos": [
   {
+   "id": "una-noche-de-hotel-gijp",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "Una noche de hotel",
+   "estado": "listo",
+   "fecha": "2026-12-30T17:56:54.000Z",
+   "segundos": 56,
+   "voz": "12",
+   "guion": "Estás en un hotel. Solo vas a dormir una noche.\nAbres el armario. Y tu ropa ya está colgada.\nEn la mesilla hay fotos tuyas. Y tú no las has traído.\nBajas a recepción. Tiene que ser un error.\nNingún error, te dicen. Lleva aquí once años.\nTe enseñan el libro. Todas las firmas son tuyas.\nLlamas a tu casa, para que vengan a buscarte.\nY contesta alguien con tu voz.\nHoy has tardado más que ayer.\n¿Quién eres?, le preguntas.\nSoy tú, te dice. El que salió de ahí.\nHace once años dormiste aquí una noche.\nY por la mañana, os despertasteis dos.\nDos iguales. Y una sola vida para los dos.\nSe la quedó él. Tu casa, tu familia, tus cumpleaños.\nY cada mes paga tu habitación, para que no vuelvas.\nPor eso, cada noche, el hotel te borra el día.\nMañana volverás a llegar. Y volverás a llamar.\nLa recepcionista te quita el teléfono, con cariño.\n¿Lo borramos, como siempre?\nEstás en un hotel. Solo vas a dormir una noche.",
+   "textos": {
+    "tiktok": "Solo ibas a dormir una noche. Pero tu ropa ya está en el armario 🗝️ ¿Tú qué harías? #misterio #terrorpsicologico #historias #animacion",
+    "instagram": "Llegas a un hotel para dormir una sola noche. Tu ropa ya está colgada en el armario. En la mesilla hay fotos tuyas. Y en recepción te conocen demasiado bien. 🗝️\n\nQuédate hasta que contesten al teléfono. ¿Tú qué habrías hecho?\n\n#misterio #terrorpsicologico #historias #animacion #suspense #reels #salaequivocada",
+    "youtube": "Una noche de hotel: tu ropa ya estaba en el armario 🗝️\n\nSolo ibas a dormir una noche, pero en recepción ya te conocen. ¿Tú qué habrías hecho? #Shorts #misterio #terrorpsicologico #animacion"
+   },
+   "fijado": "¿Quién es el de verdad: el que se fue o el que se quedó? Yo, por si acaso, esta noche duermo en casa.",
+   "fuentes": [],
+   "publicado": {}
+  },
+  {
    "id": "el-supermercado-donde-se-paga-con-recuer-ahse",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
    "titulo": "El supermercado donde se paga con recuerdos",
@@ -216,6 +234,7 @@
   "myab2he2",
   "myaco6ry",
   "myad5dm2",
-  "myadahse"
+  "myadahse",
+  "myafgijp"
  ]
 }
