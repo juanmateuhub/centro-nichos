@@ -1,0 +1,143 @@
+{
+ "nichos": [
+  {
+   "id": "animales",
+   "nombre": "¿Y si… animales?",
+   "lema": "Animales vivos o extintos en situaciones imposibles.",
+   "estilo": "Tono divertido, con ciencia real. Estructura: pregunta imposible, consecuencia graciosa, dato real que sorprende, final exagerado y pregunta al público. Animación plana, colorida y profesional.",
+   "color": "#FF8236",
+   "foto": "n-animales.jpg",
+   "voz": "10"
+  },
+  {
+   "id": "torcidilla",
+   "nombre": "Bajo Mi Pueblo",
+   "lema": "Una norma absurda, un misterio y una respuesta que encaja: «En mi pueblo nadie…».",
+   "estilo": "MOTOR: mundo 3D con personajes 2D.\n\nINICIO OBLIGATORIO: la primera frase empieza SIEMPRE por «En mi pueblo…» y plantea una norma imposible sobre algo que todo el mundo hace a diario (mejor si es «En mi pueblo nadie…»). Máximo 10 palabras. Se entiende en 2 segundos y ya se ve en pantalla en el segundo 0. Sin saludos.\n\nCLAVE DEL MISTERIO: la norma parece absurda, pero tiene toda la lógica cuando se descubre dónde está de verdad el pueblo o qué es en realidad. Primero se inventa la revelación y después la norma y las pistas. Las tres pistas deben ser justas: al volver a ver el vídeo, todo encaja.\n\nESTRUCTURA, de 70 a 90 segundos: 1) 0-3 s: la norma. 2) Hasta 12 s: tres ejemplos muy visuales de cómo se vive así, rápidos y con gracia. 3) Hasta 16 s: qué dicen que pasa si la rompes. 4) Hasta 25 s: llega alguien nuevo, la rompe sin saberlo y a él no le pasa nada; reacción exagerada del pueblo. 5) Hasta 35 s: nota TRES cosas raras y concretas del lugar, sin explicarlas. 6) Hasta 45 s: un vecino la rompe sin querer y desaparece. 7) Hasta 55 s: culpan al nuevo y lo dejan solo frente al peligro. 8) REVELACIÓN: las tres rarezas encajan de golpe, con un cambio de escala o de punto de vista muy visual. 9) Lo resuelve con ingenio usando una de las pistas. 10) Remate: castigo irónico para quien mandaba, o un detalle inquietante, y corte seco que enlace con el principio.\n\nTONO: misterioso y exótico, con humor seco. Inquieta, pero no es terror. Sin sangre ni violencia en pantalla.\n\nPROHIBIDO POR PREDECIBLE: ojos que vigilan, dobles, «estaban muertos», «era un sueño», dragones o gigantes dormidos bajo el pueblo.\n\nPROHIBIDO POR YA HECHO en el canal SoyGelo: pisar el suelo, usar las manos, decir el nombre, llevar sombrero, decir que no, parpadear, reír, dibujar, correr, respirar, mirar arriba, tener mascota, decir te quiero, dormir dentro, abrir a tu madre, crecer al mentir, casas que crecen, lunes que no existen, álbum de cromos, libro de colorear, campo de fútbol de gigantes. No copiar sus tramas, frases ni personajes.\n\nPROTAGONISTAS: distintos en cada vídeo, con otro aspecto y otra ropa. Frases de menos de 12 palabras. Plano nuevo cada 2 segundos. Escenario, hora y luz diferentes en cada historia. En las notas, indica las tres pistas y dónde se ven. La pregunta para debatir va en el comentario fijado, no en el guion.",
+   "color": "#17A398",
+   "foto": "n-torcidilla.jpg",
+   "voz": "10"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "t53",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo nadie coge el último trozo",
+   "resumen": "Neveras llenas de últimas croquetas, cines con una butaca vacía. El nuevo se come la última galleta y al día siguiente no existen las galletas: nadie recuerda la palabra. PISTAS: hay una jaula gigante vacía en el zoo, una calle que se llama «Calle del» y todos dejan un hueco en la cama sin saber para quién. REVELACIÓN: cada vez que alguien coge el último de algo, se acaba en todo el mundo. Ya han perdido cosas enormes sin saberlo. SALIDA: parte la última por la mitad, y la mitad otra vez: así nunca es la última. El alcalde dice la última palabra, y nadie vuelve a oírlo.",
+   "debate": "¿Qué crees que había en la jaula?"
+  },
+  {
+   "id": "t54",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo nadie apaga la luz",
+   "resumen": "Duermen con antifaz y las bombillas se heredan. Si una casa se queda a oscuras, por la mañana hay un hueco. PISTAS: la nieve cae una vez al día y no está fría; ninguna casa tiene parte de atrás; debajo de cada felpudo hay una pegatina con un número. Se funde la bombilla del protagonista. REVELACIÓN: el pueblo está en un escaparate. Las casas que no se encienden las retiran para arreglarlas, y los desaparecidos están en la mesa del taller, a medio pintar. FINAL: lo devuelven a su sitio con luz nueva y una pegatina distinta: VENDIDO.",
+   "debate": "¿Quién crees que lo ha comprado?"
+  },
+  {
+   "id": "t55",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo nadie recoge lo que se le cae",
+   "resumen": "Las calles están llenas de llaves, monedas y un zapato de bebé. Si te agachas a cogerlo, no te vuelves a levantar. PISTAS: al norte hay una pared donde la lluvia resbala en vertical; los sábados suena una musiquita y huele a palomitas; cada desaparición empieza con un ruido de moneda. REVELACIÓN: viven dentro de una máquina de gancho, y el gancho solo coge lo que se mueve en el suelo. SALIDA: se agacha a propósito. Fuera, la feria lleva años cerrada y alguien sigue echando monedas: una mujer con el otro zapato de bebé en la mano.",
+   "debate": "¿A quién estaba intentando sacar?"
+  },
+  {
+   "id": "t56",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo nadie abre su regalo",
+   "resumen": "Te lo dan el día que naces, con tu nombre, y crece contigo. Los hay con cien años sin abrir, apilados en el salón. PISTAS: la caja mide siempre lo mismo que tú; no pesa nada; la del alcalde es pequeñísima y la esconde. Un chico no aguanta y tira del lazo. Está vacía, y dentro hay una nota: «Toma la medida, no la prisa». REVELACIÓN: no hay nada dentro porque el sitio es para ti. SALIDA: la llena de cosas, la convierte en barca y todo el pueblo lo imita. La del alcalde es tan pequeña porque lleva toda la vida mintiendo sobre su estatura.",
+   "debate": "¿Tú habrías tirado del lazo?"
+  },
+  {
+   "id": "t41",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo vivimos encima de un dragón",
+   "resumen": "No usamos calefacción, el suelo siempre está caliente. Las casas se atan a las escamas y, cuando respira, se caen los platos. Única norma: no cavar. Un chico baja por una escama suelta para verle el corazón. GIRO OSCURO: está parado, el dragón lleva trescientos años muerto. El calor y los latidos vienen de más abajo. FINAL: ve arañazos en las escamas, por dentro. No dormía sobre un tesoro: se tumbó encima de algo para taparlo, y ya se está deshaciendo. PISTA ESCONDIDA: el humo sale de los pozos, nunca de su boca.",
+   "debate": "¿Lo contarías o dejarías que siguieran tranquilos?"
+  },
+  {
+   "id": "t42",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo, tu espada se convierte en lo primero que corta",
+   "resumen": "Te la dan a los doce, lisa. La del panadero cortó pan y nunca pasa hambre; la de mi abuela cortó el río y llueve cuando quiere; un loco cortó fuego. La del narrador no se ve, y todos creen que no la ha usado. En su casa hay una cama de más y su madre pone siempre un plato extra sin saber por qué. GIRO OSCURO: sí la usó, el primer día, jugando con su hermano. FINAL: la espada corta a las personas de la memoria de todos. Solo él lo recuerda, y su madre sigue poniendo el plato. PISTA ESCONDIDA: dos camas y dos abrigos desde el primer plano.",
+   "debate": "¿Qué cortarías tú primero?"
+  },
+  {
+   "id": "t44",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo tenemos el mar en el cielo",
+   "resumen": "Los barcos pasan por encima de los tejados. A veces baja un anzuelo con algo atado: comida, dinero, un juguete. Quien lo coge sube, y dicen que arriba se vive mejor. Una noche, a un hombre le baja un anzuelo con la voz de su mujer muerta. GIRO OSCURO: corta el hilo, y arriba alguien grita de rabia. No eran regalos, era cebo: nosotros somos los peces. FINAL: al día siguiente no hay anzuelos. Han echado la red. PISTA ESCONDIDA: la sombra de la red ya está sobre las casas en el primer plano.",
+   "debate": "¿Con qué cebo picarías tú?"
+  },
+  {
+   "id": "t45",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo atamos la sombra a la cama antes de dormir",
+   "resumen": "Con doble nudo. Si se suelta, amanece en otra casa y hay que ir a buscarla. La del alcalde ya no quiere volver; la de un vecino apareció sentada a la mesa. Una chica nota que su cuerda está gastada por el lado que no toca. GIRO OSCURO: la marca del nudo la tiene ella en la muñeca. De día, son las sombras las que nos atan a nosotros. FINAL: esa noche no ata la suya. Se despierta tumbada en el suelo, plana, y oye a su madre dar los buenos días a otra. PISTA ESCONDIDA: su sombra se mueve un instante antes que ella desde el primer plano.",
+   "debate": "¿Cómo sabes que tú eres el original?"
+  },
+  {
+   "id": "t46",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo las casas están vivas y hay que darles de comer",
+   "resumen": "Tres kilos de carne al día por la chimenea. Si la cuidas, crece: un balcón, otra planta. Si la olvidas, te quita una habitación. La de una pareja sin hijos amanece con un cuarto nuevo, con cuna y un nombre escrito. Ella está embarazada y no se lo había dicho a nadie. GIRO OSCURO: compara los planos del pueblo: cada familia que desapareció había recibido una habitación más. Las casas no nos dan espacio: engordan el plato. FINAL: intentan irse. La puerta ya no está. PISTA ESCONDIDA: las ventanas parpadean desde el primer plano.",
+   "debate": "¿Aceptarías una casa gratis así?"
+  },
+  {
+   "id": "t47",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo le cantamos a un rey dormido desde hace novecientos años",
+   "resumen": "Por turnos, sin parar ni un segundo. Nacemos aprendiendo la nana. Si despierta, dicen, será el fin. A una chica se le va la voz a las cuatro de la madrugada. El rey abre los ojos, y no está enfadado: está triste. GIRO OSCURO: «Llevo novecientos años soñándoos», le dice. Detrás de ella se apaga una casa, luego otra. No le cantaban para protegerse de él, sino para seguir existiendo. FINAL: ella vuelve a cantar y el rey se duerme, pero solo la recuerda a ella. Canta sola en un pueblo vacío. PISTA ESCONDIDA: la gente del fondo no tiene cara desde el primer plano.",
+   "debate": "¿Lo despertarías para que descansara?"
+  },
+  {
+   "id": "t48",
+   "nicho": "torcidilla",
+   "titulo": "En mi pueblo nacemos con una máscara, y nadie ha visto su propia cara",
+   "resumen": "Crece contigo. No hay espejos, y quitársela está castigado. Ni los casados se han visto. En el centro hay una estatua del fundador, que llegó solo hace trescientos años, con la cara tapada por una tela. Una noche, dos novios deciden quitársela a la vez. GIRO OSCURO: tienen la misma cara. Van casa por casa: todos la tienen. FINAL: arrancan la tela de la estatua y es esa. Nunca ha sido un pueblo: siempre ha sido él, que no quería estar solo. PISTA ESCONDIDA: todos tienen el mismo lunar en la mano izquierda desde el primer plano.",
+   "debate": "¿Te la habrías quitado?"
+  },
+  {
+   "id": "i1",
+   "nicho": "animales",
+   "titulo": "¿Y si tu gato midiera como un león?",
+   "resumen": "Te sigue despertando a las 5 de la mañana, pero ahora pesa 200 kilos. Un día normal en casa que se va complicando.",
+   "debate": "¿Te lo quedarías?"
+  },
+  {
+   "id": "i3",
+   "nicho": "animales",
+   "titulo": "¿Y si el megalodón siguiera vivo?",
+   "resumen": "Empieza en una playa de Benidorm en agosto. Qué comería y qué pasaría con el turismo y los barcos.",
+   "debate": "¿Te bañarías?"
+  },
+  {
+   "id": "i4",
+   "nicho": "animales",
+   "titulo": "¿Y si los perros hablaran, pero solo dijeran la verdad?",
+   "resumen": "El tuyo le cuenta a tu pareja todo lo que haces cuando estás solo.",
+   "debate": "¿Qué contaría el tuyo?"
+  },
+  {
+   "id": "i5",
+   "nicho": "animales",
+   "titulo": "¿Y si las gallinas fueran como un T. rex?",
+   "resumen": "Son parientes suyos. Ahora el granjero vive en el corral y la tortilla da para todo el pueblo.",
+   "debate": "¿Quién va a por el huevo?"
+  },
+  {
+   "id": "i6",
+   "nicho": "animales",
+   "titulo": "¿Y si los neandertales no se hubieran extinguido?",
+   "resumen": "Compartes clase, trabajo y equipo de fútbol con otra especie humana.",
+   "debate": "¿Conviviríamos en paz?"
+  },
+  {
+   "id": "i7",
+   "nicho": "animales",
+   "titulo": "¿Y si desaparecieran todos los mosquitos?",
+   "resumen": "Primero, fiesta mundial. Luego, el giro: algunos polinizan y muchos animales se los comen.",
+   "debate": "¿Pulsarías el botón?"
+  }
+ ]
+}
