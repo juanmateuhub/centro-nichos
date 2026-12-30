@@ -2,13 +2,16 @@
 
 Produce un vídeo vertical (1080x1920, 30 fps, 30-60 s) con voz, subtítulos por palabra, animación plana, música y efectos.
 
-**Rapidez:** haz UNA sola revisión de fotogramas (unos 20, con todas las escenas) y una corrección; después renderiza y entrega. No repitas renders por detalles menores.
+**Rapidez (norma del dueño: lo más rápido posible sin perder mucha calidad):**
+- Reutiliza: parte siempre del último vídeo del nicho y dibuja de cero solo lo que el tema exige.
+- UNA revisión: 12-16 fotogramas en una sola imagen, una tanda de correcciones y a renderizar. Tras el render, un vistazo a `repaso.jpg`; repite solo si algo está roto o ilegible.
+- No vuelvas a transcribir ni a renderizar por detalles, ni leas archivos que no vayas a usar.
 
-**Elige el motor:** si el `style` del nicho dice «MOTOR: mundo 3D con personajes 2D», haz el paso 1 y sigue `mundo/GUIA.md` en lugar de los pasos 2-6. Las reglas finales de subida (ligero.mp4 en `light`, menos de 32 MB) valen para los dos.
+**Elige el motor:** si `animacion` del nicho es «mundo», haz el paso 1 y sigue `mundo/GUIA.md` en lugar de los pasos 2-6. Las reglas finales de subida (ligero.mp4 en `light`, menos de 32 MB) valen para los dos.
 
 1. `bash preparar.sh` (una vez).
 2. Escribe `guion.json` a partir del guion: una línea por idea, números en letra, y `voz` según el número con que empieza la voz elegida (1 si no hay). `python3 voz.py guion.json` imprime lo que se entiende de cada línea (cerca de 1.0 = clara) y el índice de cada palabra. Si una línea sale mal, cámbiale la redacción y repite.
-3. Lee entero `escenas.ejemplo.js` y `motor.js`. Lee también `ejemplos/pulpos.escenas.js`: es el modelo de ritmo y acabado, y puedes copiar tal cual sus piezas (`pul`, `cria`, `perro`, `tent`, `mar`, `clase`, `OB`, `hud`, `kf`, `AUSd`…). Escribe un `escenas.js` NUEVO para este tema. Define:
+3. Lee entero `escenas.ejemplo.js` y `motor.js`. Parte de `nichos/<nicho>/escenas.js` (el último vídeo del nicho): conserva su aspecto y copia tal cual todas las piezas que sirvan. Si el nicho no tiene, usa las de `nichos/animales/`. Escribe un `escenas.js` NUEVO para este tema. Define:
    - `S`: lista de `[inicio, t => svg]`, una escena por línea o por golpe. Usa `A(i)`, `B(i)` (inicio/fin de línea) y `WT(i,k)` (palabra k) para que cada cosa ocurra cuando se dice.
    - `C`: por línea, índices de palabra donde empieza cada subtítulo (2-4 palabras cada uno).
    - `SRC`: `[desde, hasta, 'Fuente: …']` si hay datos reales; `[]` si no.

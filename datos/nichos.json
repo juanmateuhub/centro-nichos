@@ -4,19 +4,35 @@
    "id": "animales",
    "nombre": "¿Y si… animales?",
    "lema": "Animales vivos o extintos en situaciones imposibles.",
-   "estilo": "Tono divertido, con ciencia real. Estructura: pregunta imposible, consecuencia graciosa, dato real que sorprende, final exagerado y pregunta al público. Animación plana, colorida y profesional.",
    "color": "#FF8236",
    "foto": "n-animales.jpg",
-   "voz": "10"
+   "voz": "10",
+   "animacion": "plana",
+   "segundos": 45,
+   "tono": "Divertido, con ciencia real y humor seco. Español de España.",
+   "inicio": "Empieza siempre con «¿Y si…?»: una pregunta imposible sobre un animal, vivo o extinto. Se entiende en 2 segundos.",
+   "estructura": "Pregunta imposible, consecuencia graciosa, dato real que sorprende (con su fuente en pantalla) y consecuencias cada vez más exageradas, contadas por días o por años.",
+   "final": "Pregunta al público con dos bandos para elegir.",
+   "aspecto": "Dibujo plano y colorido: un color fuerte por escena, rayos de fondo, contornos limpios. El mismo chico de sudadera morada y un marcador arriba de humanos contra animales.",
+   "musica": "Alegre y con ritmo, con efectos cómicos en cada acción.",
+   "evitar": "Datos dudosos, personajes o marcas conocidas, sangre."
   },
   {
    "id": "torcidilla",
    "nombre": "Bajo Mi Pueblo",
    "lema": "Una norma absurda, un misterio y una respuesta que encaja: «En mi pueblo nadie…».",
-   "estilo": "MOTOR: mundo 3D con personajes 2D.\n\nINICIO OBLIGATORIO: la primera frase empieza SIEMPRE por «En mi pueblo…» y plantea una norma imposible sobre algo que todo el mundo hace a diario (mejor si es «En mi pueblo nadie…»). Máximo 10 palabras. Se entiende en 2 segundos y ya se ve en pantalla en el segundo 0. Sin saludos.\n\nCLAVE DEL MISTERIO: la norma parece absurda, pero tiene toda la lógica cuando se descubre dónde está de verdad el pueblo o qué es en realidad. Primero se inventa la revelación y después la norma y las pistas. Las tres pistas deben ser justas: al volver a ver el vídeo, todo encaja.\n\nESTRUCTURA, de 70 a 90 segundos: 1) 0-3 s: la norma. 2) Hasta 12 s: tres ejemplos muy visuales de cómo se vive así, rápidos y con gracia. 3) Hasta 16 s: qué dicen que pasa si la rompes. 4) Hasta 25 s: llega alguien nuevo, la rompe sin saberlo y a él no le pasa nada; reacción exagerada del pueblo. 5) Hasta 35 s: nota TRES cosas raras y concretas del lugar, sin explicarlas. 6) Hasta 45 s: un vecino la rompe sin querer y desaparece. 7) Hasta 55 s: culpan al nuevo y lo dejan solo frente al peligro. 8) REVELACIÓN: las tres rarezas encajan de golpe, con un cambio de escala o de punto de vista muy visual. 9) Lo resuelve con ingenio usando una de las pistas. 10) Remate: castigo irónico para quien mandaba, o un detalle inquietante, y corte seco que enlace con el principio.\n\nTONO: misterioso y exótico, con humor seco. Inquieta, pero no es terror. Sin sangre ni violencia en pantalla.\n\nPROHIBIDO POR PREDECIBLE: ojos que vigilan, dobles, «estaban muertos», «era un sueño», dragones o gigantes dormidos bajo el pueblo.\n\nPROHIBIDO POR YA HECHO en el canal SoyGelo: pisar el suelo, usar las manos, decir el nombre, llevar sombrero, decir que no, parpadear, reír, dibujar, correr, respirar, mirar arriba, tener mascota, decir te quiero, dormir dentro, abrir a tu madre, crecer al mentir, casas que crecen, lunes que no existen, álbum de cromos, libro de colorear, campo de fútbol de gigantes. No copiar sus tramas, frases ni personajes.\n\nPROTAGONISTAS: distintos en cada vídeo, con otro aspecto y otra ropa. Frases de menos de 12 palabras. Plano nuevo cada 2 segundos. Escenario, hora y luz diferentes en cada historia. En las notas, indica las tres pistas y dónde se ven. La pregunta para debatir va en el comentario fijado, no en el guion.",
    "color": "#17A398",
    "foto": "n-torcidilla.jpg",
-   "voz": "10"
+   "voz": "10",
+   "animacion": "mundo",
+   "segundos": 75,
+   "tono": "Misterioso y exótico, con humor seco. Inquieta, pero no es terror.",
+   "inicio": "Empieza siempre con «En mi pueblo…» y una norma imposible sobre algo que todo el mundo hace a diario. Máximo 10 palabras.",
+   "estructura": "La norma; tres ejemplos visuales con gracia; qué dicen que pasa si la rompes; llega alguien nuevo y la rompe; nota tres cosas raras; un vecino desaparece; culpan al nuevo; revelación de dónde está de verdad el pueblo, que hace encajar las tres pistas; solución ingeniosa.",
+   "final": "Castigo irónico para quien mandaba o un detalle inquietante, y corte seco que enlace con el principio.",
+   "aspecto": "Personajes 2D de contorno grueso en un pueblo 3D. Escenario, hora y luz distintos en cada vídeo. Las tres pistas se ven desde el primer plano.",
+   "musica": "Misteriosa y juguetona, y que forme parte de la historia si se puede. Silencio antes de la revelación.",
+   "evitar": "Personajes que se repitan, ojos que vigilan, dobles, «era un sueño», «estaban muertos», gigantes o dragones dormidos bajo el pueblo. Tampoco temas ya hechos por SoyGelo: pisar el suelo, usar las manos, decir el nombre, llevar sombrero, decir que no, parpadear, reír, dibujar, correr, respirar, mirar arriba, tener mascota, decir te quiero, dormir dentro, abrir a tu madre, crecer al mentir, casas que crecen, lunes que no existen, álbum de cromos, libro de colorear."
   }
  ],
  "ideas": [
@@ -101,42 +117,42 @@
    "id": "i1",
    "nicho": "animales",
    "titulo": "¿Y si tu gato midiera como un león?",
-   "resumen": "Te sigue despertando a las 5 de la mañana, pero ahora pesa 200 kilos. Un día normal en casa que se va complicando.",
+   "resumen": "Son las cinco de la mañana y tu gato te despierta, como siempre. Solo que ahora pesa 200 kilos y la cama no aguanta. Tira la nevera en vez del vaso, el rascador es el sofá del vecino y el veterinario se esconde. Al final descubres que la casa es suya y que el que vive de prestado eres tú.",
    "debate": "¿Te lo quedarías?"
   },
   {
    "id": "i3",
    "nicho": "animales",
    "titulo": "¿Y si el megalodón siguiera vivo?",
-   "resumen": "Empieza en una playa de Benidorm en agosto. Qué comería y qué pasaría con el turismo y los barcos.",
+   "resumen": "Agosto en Benidorm, playa llena, y una aleta que tapa el sol. Primer día: nadie se baña y los flotadores se venden baratos. Después, los barcos dejan de salir y desaparece el pescado de los restaurantes. Alguien monta excursiones para verlo y se hace de oro. Termina con el pueblo dividido: echarlo o ponerle nombre.",
    "debate": "¿Te bañarías?"
   },
   {
    "id": "i4",
    "nicho": "animales",
    "titulo": "¿Y si los perros hablaran, pero solo dijeran la verdad?",
-   "resumen": "El tuyo le cuenta a tu pareja todo lo que haces cuando estás solo.",
+   "resumen": "Tu perro empieza a hablar durante la cena, y solo sabe decir la verdad. Le cuenta a tu pareja lo que comes a escondidas, a tu jefe por qué llegaste tarde y a tu suegra lo que opinas de ella. Los perros se convierten en testigos en los juicios y entre los políticos nadie quiere uno. Al final te dice lo único que no esperabas.",
    "debate": "¿Qué contaría el tuyo?"
   },
   {
    "id": "i5",
    "nicho": "animales",
    "titulo": "¿Y si las gallinas fueran como un T. rex?",
-   "resumen": "Son parientes suyos. Ahora el granjero vive en el corral y la tortilla da para todo el pueblo.",
+   "resumen": "Una gallina normal, un paso que hace temblar el vaso y un granjero que ya no abre el corral: ahora vive él dentro. Un solo huevo da tortilla para todo el pueblo, pero hay que ir a por él. Dato real: gallinas y T. rex son parientes. Acaba con el pueblo echando a suertes quién va mañana.",
    "debate": "¿Quién va a por el huevo?"
   },
   {
    "id": "i6",
    "nicho": "animales",
    "titulo": "¿Y si los neandertales no se hubieran extinguido?",
-   "resumen": "Compartes clase, trabajo y equipo de fútbol con otra especie humana.",
+   "resumen": "Lunes por la mañana: tu compañero de pupitre es neandertal. Es más fuerte, gana siempre a pulso y en el equipo de fútbol nadie quiere chocar con él. Aparecen los trabajos para unos y para otros, las bodas mixtas y las primeras discusiones. El giro: muchos llevamos ya una pequeña parte de su ADN.",
    "debate": "¿Conviviríamos en paz?"
   },
   {
    "id": "i7",
    "nicho": "animales",
    "titulo": "¿Y si desaparecieran todos los mosquitos?",
-   "resumen": "Primero, fiesta mundial. Luego, el giro: algunos polinizan y muchos animales se los comen.",
+   "resumen": "Pulsas un botón y desaparecen todos los mosquitos. Fiesta mundial, terrazas llenas y ni una picadura. A la semana, los animales que se los comían empiezan a pasar hambre, y algunas plantas se quedan sin quien las polinice. El verano perfecto se complica día a día, y el botón de deshacer está ahí, esperando.",
    "debate": "¿Pulsarías el botón?"
   }
  ]

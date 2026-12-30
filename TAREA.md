@@ -7,9 +7,9 @@ Trabaja y sube los cambios directamente en `main` (sin ramas ni pull requests). 
 Al acabar cualquier encargo, bien o mal, añade su `pedido` a la lista `hechos` de `datos/videos.json`. Sin eso la app lo muestra en marcha para siempre.
 
 ## tipo «crear»
-1. Lee el nicho (`nicho`) en `datos/nichos.json`: su `estilo` manda sobre inicio, estructura y final.
+1. Lee el nicho (`nicho`) en `datos/nichos.json`. Sus ajustes mandan y hacen que todos sus vídeos se parezcan: `animacion` (plana = dibujo plano; mundo = pueblo 3D con personajes 2D), `aspecto`, `tono`, `inicio`, `estructura`, `final`, `musica` y `evitar`. Lo que diga `indicaciones` vale solo para este vídeo.
 2. Lanza ya `bash taller/preparar.sh` en segundo plano mientras escribes el guion (unas 2,5 palabras por segundo de `segundos`), partiendo de `tema` e `indicaciones`. Si trae `version_de`, parte de ese vídeo de `datos/videos.json` y aplica los cambios pedidos. Los datos reales se comprueban en la web y llevan fuente.
-3. Copia `taller/` a una carpeta fuera del repositorio y sigue `GUIA.md`, con la voz `voz`. UNA revisión de fotogramas, una corrección, render y entrega. No subas archivos de trabajo.
+3. Copia `taller/` a una carpeta fuera del repositorio y sigue `GUIA.md`, con la voz `voz`. UNA revisión de fotogramas, una corrección, render y entrega: el dueño quiere rapidez y no repasos repetidos. Al acabar, guarda `escenas.js`, `sonido.py` y `guion.json` en `taller/nichos/<nicho>/` (sustituye los anteriores): serán el punto de partida del siguiente. No subas nada más del trabajo.
 4. Deja `videos/<id>.mp4` (menos de 25 MB; si pesa más, `ffmpeg -crf 23 -maxrate 6M -bufsize 10M`) y `videos/<id>.jpg` (portada, 360 px de ancho).
 5. Añade AL PRINCIPIO de `videos` en `datos/videos.json`:
    `{"id","nicho","titulo","estado":"listo","fecha":"<ISO>","segundos":n,"voz":"10","guion":"…","textos":{"tiktok","instagram","youtube"},"fijado":"…","fuentes":[{"claim","url"}],"publicado":{}}`
@@ -18,10 +18,10 @@ Al acabar cualquier encargo, bien o mal, añade su `pedido` a la lista `hechos` 
 7. Si no puedes terminar, añade la entrada con `"estado":"error"` y `"motivo"` breve, claro y sin tecnicismos.
 
 ## tipo «ideas»
-Añade 6 ideas al principio de `ideas` en `datos/nichos.json`: `{"id","nicho","titulo","resumen","debate"}`. Distintas de las que hay y de los vídeos hechos, según el `estilo` del nicho.
+Añade 6 ideas al principio de `ideas` en `datos/nichos.json`: `{"id","nicho","titulo","resumen","debate"}`. Todas del nicho pedido, según sus ajustes, y distintas de las que hay y de los vídeos hechos. `resumen`: 3-5 frases que cuenten lo que pasa en el vídeo, de principio a fin.
 
 ## tipo «nicho»
-Añade a `nichos` `{"id","nombre","lema","estilo","color":"#RRGGBB","foto":"","voz":"10|11|12"}` a partir de `tema`, con reglas de estilo completas, y 6 ideas suyas. Nombre original; nada de copiar personajes, tramas ni marcas de otras cuentas.
+Añade a `nichos` `{"id","nombre","lema","color":"#RRGGBB","foto":"","voz":"10|11|12","segundos":45,"animacion":"plana|mundo","tono","inicio","estructura","final","aspecto","musica","evitar","cuentas":{}}` a partir de `tema`, con todos los campos escritos, y 6 ideas suyas. Nombre original; no copies personajes, tramas ni marcas de otras cuentas.
 
 ## tipo «publicar»
 El dueño ha pulsado «Publicar» y ha confirmado las redes y los textos: publica exactamente ese vídeo, con esos `textos`, solo en esas redes.

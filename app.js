@@ -20,7 +20,7 @@
     return m && p ? m[1] + "/" + p : "juanmateuhub/centro-nichos";
   };
   const repo = () => LS.get("repo") || auto(), llave = () => LS.get("llave");
-  let D = { nichos: [], ideas: [], videos: [], hechos: [] }, pedidos = [], sel = "", form = {}, error = "", ocupado = false, ultimo = "", cambiar = false;
+  let D = { nichos: [], ideas: [], videos: [], hechos: [] }, pedidos = [], form = {}, error = "", ocupado = false, ultimo = "", cambiar = false;
   const inicio = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
   async function gh(ruta2, o = {}) {
     const r = await fetch("https://api.github.com/repos/" + repo() + ruta2, { method: o.method || "GET", cache: "no-store", headers: Object.assign({ Authorization: "Bearer " + llave(), Accept: o.raw ? "application/vnd.github.raw+json" : "application/vnd.github+json" }, o.body ? { "Content-Type": "application/json" } : {}), body: o.body ? JSON.stringify(o.body) : void 0 });
@@ -98,17 +98,21 @@
       a.className = "";
     }, 3800);
   };
-  const falta = () => llave() ? "" : '<div class="caja am"><h3>Falta conectar la app</h3><p class="peq">Puedes mirar los v\xEDdeos, pero para encargar uno nuevo hay que conectarla una vez.</p><a class="bot" href="#ajustes">Conectar</a></div>', malo = () => error ? '<div class="caja" role="alert"><p>'.concat(esc(error), '</p><button data-a="recargar">Volver a cargar</button></div>') : "";
-  const fnichos = () => '<div class="nichos">'.concat(D.nichos.map((n) => '<button class="nicho" data-a="nicho" data-v="'.concat(esc(n.id), '" aria-pressed="').concat(n.id === sel, '" style="--c:').concat(/^#\w{6}$/.test(n.color) ? n.color : "#FF8236", '">').concat(n.foto ? '<img src="'.concat(esc(n.foto), '" alt="">') : "").concat(esc(n.nombre), "</button>")).join(""), "</div>");
+  const falta = () => llave() ? "" : '<div class="caja am"><h3>Falta conectar la app</h3><p class="peq">Puedes mirar, pero para crear o cambiar algo hay que conectarla una vez.</p><a class="bot" href="#ajustes">Conectar</a></div>', malo = () => error ? '<div class="caja" role="alert"><p>'.concat(esc(error), '</p><button data-a="recargar">Volver a cargar</button></div>') : "", col = (n) => /^#[0-9a-f]{6}$/i.test(n.color) ? n.color : "#FF8236", cara = (n, c) => n.foto ? '<img class="'.concat(c, '" src="').concat(esc(n.foto), '" alt="">') : '<span class="'.concat(c, ' letra" style="background:').concat(col(n), '" aria-hidden="true">').concat(esc((n.nombre || "?").replace(/[^\wáéíóúñ]/gi, "").charAt(0).toUpperCase()), "</span>"), vozDe = (n) => (VOCES.find((v) => v[0] === String(n.voz)) || VOCES[0])[1].split(":")[0].split(",")[0], apag = () => llave() && !ocupado ? "" : "disabled";
+  const ANIM = [["plana", "Dibujo plano y colorido"], ["mundo", "Pueblo 3D con personajes 2D"]], TXT = [["aspecto", "Aspecto de los dibujos"], ["tono", "Tono"], ["inicio", "C\xF3mo empieza"], ["estructura", "Qu\xE9 pasa en el v\xEDdeo"], ["final", "C\xF3mo acaba"], ["musica", "M\xFAsica y sonido"], ["evitar", "Qu\xE9 evitar"]];
+  const cabN = (n, t) => '<p><a href="#nichos">Nichos</a></p><header class="cabn" style="--c:'.concat(col(n), '">').concat(cara(n, "foto"), "<div><h1>").concat(esc(n.nombre), '</h1><p class="peq">').concat(esc(n.lema), "</p></div></header>").concat(t ? '<div class="tabs" role="navigation" aria-label="Apartados del nicho">'.concat([["videos", "V\xEDdeos"], ["ideas", "Ideas"], ["ajustes", "Ajustes"]].map((k) => '<a href="#n/'.concat(esc(n.id), "/").concat(k[0], '" ').concat(t === k[0] ? 'aria-current="page"' : "", ">").concat(k[1], "</a>")).join(""), "</div>") : "");
+  const nuevo = (n) => '<a class="bot pri ancho" href="#n/'.concat(esc(n.id), '/crear">Nuevo v\xEDdeo</a>');
+  const sin = () => "<h1>Nicho</h1>".concat(malo(), '<p>Este nicho no est\xE1 en la lista.</p><a class="bot" href="#nichos">Ver nichos</a>');
+  const opV = (id, v) => '<select id="'.concat(id, '" name="voz">').concat(VOCES.map((x) => '<option value="'.concat(x[0], '" ').concat(String(v) === x[0] ? "selected" : "", ">").concat(x[1], "</option>")).join(""), "</select>"), opS = (id, v) => '<select id="'.concat(id, '" name="segundos">').concat([30, 45, 60, 75, 90].map((x) => '<option value="'.concat(x, '" ').concat(String(v || 45) === String(x) ? "selected" : "", ">").concat(x, " segundos</option>")).join(""), "</select>");
   const estado = (v) => {
     const p = enCurso("publicar").find((x) => x.id === v.id), r = v.publicado || {}, k = Object.keys(r);
     return p ? ["run", "Publicando"] : v.estado === "error" ? ["mal", "No ha salido"] : k.some((x) => r[x].estado === "error") ? ["mal", "Falta alguna red"] : k.some((x) => r[x].estado === "programado") ? ["run", "Programado"] : k.length ? ["ok", "Publicado"] : ["", "Listo para publicar"];
   };
   const filaV = (v) => {
     const e = estado(v);
-    return '<a class="fila" href="#v/'.concat(esc(v.id), '">').concat(v.estado === "error" ? '<span class="mini"></span>' : '<img class="mini" src="videos/'.concat(esc(v.id), '.jpg" alt="" loading="lazy">'), "<div><h3>").concat(esc(v.titulo), '</h3><span class="peq sua">').concat(esc(nicho(v.nicho).nombre)).concat(v.segundos ? " \xB7 " + v.segundos + " s" : "", '</span><br><span class="est ').concat(e[0], '">').concat(e[1], "</span></div></a>");
+    return '<a class="fila" href="#v/'.concat(esc(v.id), '">').concat(v.estado === "error" ? '<span class="mini"></span>' : '<img class="mini" src="videos/'.concat(esc(v.id), '.jpg" alt="" loading="lazy">'), "<div><h3>").concat(esc(v.titulo), '</h3><span class="peq sua">').concat(v.segundos ? v.segundos + " segundos" : "", '</span><br><span class="est ').concat(e[0], '">').concat(e[1], "</span></div></a>");
   };
-  const filaP = (p) => '<div class="fila"><span class="mini" style="background:#FFD23F"></span><div><h3>'.concat(esc(p.titulo || "V\xEDdeo nuevo"), '</h3><span class="peq sua">').concat(esc(nicho(p.nicho).nombre), " \xB7 encargado hace ").concat(min(p), ' min</span><br><span class="est run">').concat(min(p) > 75 ? "Tarda m\xE1s de lo normal" : "Haci\xE9ndose", "</span>").concat(min(p) > 75 ? '<br><button class="txt" data-a="repetir" data-v="'.concat(esc(p.pedido), '">Volver a encargarlo</button>') : "", "</div></div>");
+  const filaP = (p) => '<div class="fila"><span class="mini" style="background:#FFD23F"></span><div><h3>'.concat(esc(p.titulo || "V\xEDdeo nuevo"), '</h3><span class="peq sua">Encargado hace ').concat(min(p), ' min</span><br><span class="est run">').concat(min(p) > 75 ? "Tarda m\xE1s de lo normal" : "Haci\xE9ndose", "</span>").concat(min(p) > 75 ? '<br><button class="txt" data-a="repetir" data-v="'.concat(esc(p.pedido), '">Volver a encargarlo</button>') : "", "</div></div>");
   const horas = () => {
     const o = [], n = /* @__PURE__ */ new Date();
     for (let d = 0; d < 4; d++) [9, 14, 18, 21].forEach((h) => {
@@ -117,28 +121,43 @@
     });
     return o;
   };
+  const N = {
+    videos(n) {
+      const c = enCurso("crear").filter((p) => p.nicho === n.id), L = D.videos.filter((v) => v.nicho === n.id);
+      return cabN(n, "videos") + malo() + falta() + nuevo(n) + '<div style="margin-top:18px">'.concat(c.map(filaP).join("")).concat(L.map(filaV).join("") || (c.length ? "" : "<p>Este nicho todav\xEDa no tiene v\xEDdeos.</p>"), "</div>");
+    },
+    ideas(n) {
+      const c = enCurso("ideas").some((p) => p.nicho === n.id), L = D.ideas.filter((i) => i.nicho === n.id);
+      return cabN(n, "ideas") + malo() + falta() + "<p>".concat(c ? '<span class="est run">Claude est\xE1 pensando ideas nuevas</span>' : '<button data-a="masideas" data-v="'.concat(esc(n.id), '" ').concat(apag(), ">Pedir ideas nuevas</button>"), "</p>").concat(L.map((i) => '<article class="idea"><h3>'.concat(esc(i.titulo), '</h3><p class="peq">').concat(esc(i.resumen), '</p><div class="cab"><button data-a="usar" data-v="').concat(esc(i.id), '">Hacer este v\xEDdeo</button><button class="txt" data-a="quitaridea" data-v="').concat(esc(i.id), '" ').concat(apag(), ">Quitar</button></div></article>")).join("") || "<p>No quedan ideas. Pide nuevas o apunta la tuya.</p>", '\n<h2>Apuntar una idea m\xEDa</h2><form data-f="idea" data-v="').concat(esc(n.id), '"><label for="i-t">T\xEDtulo</label><input id="i-t" name="titulo" required maxlength="120"><label for="i-r">Qu\xE9 pasa en el v\xEDdeo</label><textarea id="i-r" name="resumen" maxlength="1500"></textarea><button style="margin-top:12px" ').concat(apag(), ">Guardar idea</button></form>");
+    },
+    ajustes(n) {
+      return cabN(n, "ajustes") + malo() + falta() + '<p class="peq">Todos los v\xEDdeos de este nicho seguir\xE1n estos ajustes, para que se parezcan entre s\xED.</p><form data-f="nichoed" data-v="'.concat(esc(n.id), '"><h2>Identidad</h2><label for="e-n">Nombre</label><input id="e-n" name="nombre" value="').concat(esc(n.nombre), '" required maxlength="50"><label for="e-l">Descripci\xF3n corta</label><input id="e-l" name="lema" value="').concat(esc(n.lema), '" maxlength="140"><div class="dos"><div><label for="e-c">Color</label><input id="e-c" name="color" type="color" value="').concat(col(n), '"></div><div><label for="e-f">Foto</label><input id="e-f" name="foto" type="file" accept="image/*"></div></div>\n<h2>Voz y animaci\xF3n</h2><label for="e-v">Voz</label>').concat(opV("e-v", n.voz), '<label for="e-a">Estilo de animaci\xF3n</label><select id="e-a" name="animacion">').concat(ANIM.map((a) => '<option value="'.concat(a[0], '" ').concat(n.animacion === a[0] ? "selected" : "", ">").concat(a[1], "</option>")).join(""), '</select><label for="e-s">Duraci\xF3n habitual</label>').concat(opS("e-s", n.segundos), "\n<h2>Estilo</h2>").concat(TXT.map((k) => '<label for="e-'.concat(k[0], '">').concat(k[1], '</label><textarea id="e-').concat(k[0], '" name="').concat(k[0], '" rows="3" maxlength="1500">').concat(esc(n[k[0]]), "</textarea>")).join(""), '\n<h2>Cuentas</h2><p class="peq">Solo el nombre de usuario. Nunca escribas aqu\xED contrase\xF1as.</p>').concat(REDES.map((k) => '<label for="c-'.concat(k[0], '">').concat(k[1], '</label><input id="c-').concat(k[0], '" name="c-').concat(k[0], '" value="').concat(esc((n.cuentas || {})[k[0]]), '" placeholder="@usuario" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60">')).join(""), '\n<button class="pri ancho" style="margin-top:22px" ').concat(apag(), ">").concat(ocupado ? "Guardando\u2026" : "Guardar ajustes", "</button></form>").concat(D.videos.some((v) => v.nicho === n.id) ? "" : '<p style="margin-top:14px"><button class="txt" data-a="borrarnicho" data-v="'.concat(esc(n.id), '" ').concat(apag(), ">Borrar este nicho</button></p>"));
+    },
+    crear(n) {
+      const L = D.ideas.filter((i) => i.nicho === n.id), propia = form.modo === "propia" || !L.length;
+      return '<p><a href="#n/'.concat(esc(n.id), '/videos">').concat(esc(n.nombre), "</a></p><h1>Nuevo v\xEDdeo</h1>").concat(malo()).concat(falta(), '<form data-f="crear" data-v="').concat(esc(n.id), '">').concat(L.length ? '<div class="tabs" role="group" aria-label="De d\xF3nde sale la idea"><button type="button" data-a="modo" data-v="lista" aria-pressed="'.concat(!propia, '">Elegir una idea</button><button type="button" data-a="modo" data-v="propia" aria-pressed="').concat(propia, '">La m\xEDa propia</button></div>') : "", "\n").concat(propia ? '<label for="f-tema">\xBFQu\xE9 pasa en el v\xEDdeo?</label><textarea id="f-tema" name="tema" rows="5" required maxlength="1500">'.concat(esc(form.tema), "</textarea>") : '<fieldset><legend class="oculto">Ideas</legend>'.concat(L.map((i) => '<label class="opc"><input type="radio" name="idea" value="'.concat(esc(i.id), '" required ').concat(form.idea === i.id ? "checked" : "", "><span><b>").concat(esc(i.titulo), '</b><span class="peq">').concat(esc(i.resumen), "</span></span></label>")).join(""), "</fieldset>"), "\n<details ").concat(form.abierto ? "open" : "", '><summary>Cambiar algo solo en este v\xEDdeo</summary><label for="f-ind">Indicaciones</label><textarea id="f-ind" name="indicaciones" maxlength="1500">').concat(esc(form.indicaciones), '</textarea><label for="f-voz">Voz</label>').concat(opV("f-voz", form.voz || n.voz), '<label for="f-seg">Duraci\xF3n</label>').concat(opS("f-seg", form.segundos || n.segundos), '</details>\n<div class="fijo"><button class="pri ancho" ').concat(apag(), ">").concat(ocupado ? "Encargando\u2026" : "Crear v\xEDdeo", '</button><p class="peq sua">Voz ').concat(esc(vozDe({ voz: form.voz || n.voz })), " \xB7 ").concat(esc(form.segundos || n.segundos || 45), " segundos \xB7 ").concat(esc((ANIM.find((a) => a[0] === n.animacion) || ANIM[0])[1].toLowerCase()), "</p></div></form>");
+    }
+  };
   const V = {
-    crear() {
-      const I = D.ideas.filter((i) => i.nicho === sel);
-      return "<h1>Nuevo v\xEDdeo</h1>".concat(malo()).concat(falta()).concat(fnichos(), '\n<form data-f="crear"><label for="f-idea">Idea</label><select id="f-idea" name="idea"><option value="">Escribir la m\xEDa</option>').concat(I.map((i) => '<option value="'.concat(esc(i.id), '" ').concat(form.idea === i.id ? "selected" : "", ">").concat(esc(i.titulo), "</option>")).join(""), '</select>\n<label for="f-tema">').concat(form.idea ? "T\xEDtulo" : "\xBFSobre qu\xE9 va?", '</label><textarea id="f-tema" name="tema" required maxlength="1500">').concat(esc(form.tema || ""), '</textarea>\n<label for="f-ind">Indicaciones, si quieres alguna</label><textarea id="f-ind" name="indicaciones" maxlength="1500">').concat(esc(form.indicaciones || ""), '</textarea>\n<div class="dos"><div><label for="f-voz">Voz</label><select id="f-voz" name="voz">').concat(VOCES.map((v) => '<option value="'.concat(v[0], '" ').concat((form.voz || nicho(sel).voz) === v[0] ? "selected" : "", ">").concat(v[1], "</option>")).join(""), '</select></div><div><label for="f-seg">Duraci\xF3n</label><select id="f-seg" name="segundos">').concat([30, 45, 60, 75].map((s) => '<option value="'.concat(s, '" ').concat(String(form.segundos || 45) === String(s) ? "selected" : "", ">").concat(s, " s</option>")).join(""), '</select></div></div>\n<button class="pri ancho" ').concat(llave() && !ocupado ? "" : "disabled", ">").concat(ocupado ? "Encargando\u2026" : "Crear v\xEDdeo", '</button></form><p class="peq sua" style="margin-top:12px">Claude escribe el guion y hace el v\xEDdeo en la nube. Puedes cerrar la app y apagar el ordenador.</p>');
+    nichos() {
+      return "<h1>Mis nichos</h1>".concat(malo()).concat(falta()).concat(D.nichos.map((n) => {
+        const v = D.videos.filter((x) => x.nicho === n.id), c = enCurso("crear").filter((x) => x.nicho === n.id).length, l = v.filter((x) => estado(x)[1] === "Listo para publicar").length;
+        return '<a class="tarj" href="#n/'.concat(esc(n.id), '/videos" style="--c:').concat(col(n), '">').concat(cara(n, "foto"), "<div><h3>").concat(esc(n.nombre), '</h3><p class="peq">').concat(esc(n.lema), '</p><span class="peq"><b>').concat(v.length, " ").concat(v.length === 1 ? "v\xEDdeo" : "v\xEDdeos", "</b> \xB7 ").concat(D.ideas.filter((x) => x.nicho === n.id).length, " ideas</span>").concat(c || l ? "<br>".concat(c ? '<span class="est run">'.concat(c, " haci\xE9ndose</span> ") : "").concat(l ? '<span class="est">'.concat(l, " por publicar</span>") : "") : "", "</div></a>");
+      }).join("")).concat(enCurso("nicho").map((p) => '<div class="tarj"><div><h3>'.concat(esc(p.titulo), '</h3><span class="est run">Claude est\xE1 preparando el nicho</span></div></div>')).join(""), '\n<h2>Nicho nuevo</h2><form data-f="nicho"><label for="n-t">\xBFDe qu\xE9 ir\xEDa?</label><textarea id="n-t" name="tema" required maxlength="1500" placeholder="Tema, estilo y alguna cuenta que te guste"></textarea><button style="margin-top:12px" ').concat(apag(), ">Crear nicho</button></form>");
     },
-    videos() {
-      const c = enCurso("crear");
-      return '<div class="cab"><h1>V\xEDdeos</h1><button class="txt" data-a="recargar">Actualizar</button></div>'.concat(malo()).concat(falta()).concat(c.map(filaP).join("")).concat(D.videos.map(filaV).join("") || (c.length ? "" : "<p>Todav\xEDa no hay v\xEDdeos. Encarga el primero en Crear.</p>"));
-    },
-    ideas() {
-      const I = D.ideas.filter((i) => i.nicho === sel), c = enCurso("ideas").filter((p) => p.nicho === sel);
-      return "<h1>Ideas</h1>".concat(malo()).concat(fnichos()).concat(llave() ? '<p style="margin-top:16px">'.concat(c.length ? '<span class="est run">Claude est\xE1 pensando ideas nuevas</span>' : '<button data-a="masideas" '.concat(ocupado ? "disabled" : "", ">Pedir ideas nuevas</button>"), "</p>") : "").concat(I.map((i) => '<div class="idea"><h3>'.concat(esc(i.titulo), '</h3><p class="peq">').concat(esc(i.resumen), '</p><button data-a="usar" data-v="').concat(esc(i.id), '">Usar esta idea</button></div>')).join("") || "<p>No quedan ideas en este nicho. Pide nuevas.</p>", '\n<h2>Otro nicho</h2><form data-f="nicho"><label for="n-t">\xBFDe qu\xE9 ir\xEDa?</label><textarea id="n-t" name="tema" required maxlength="1500" placeholder="Tema, estilo y alguna cuenta que te guste"></textarea><button style="margin-top:10px" ').concat(llave() && !ocupado ? "" : "disabled", ">Crear nicho</button></form>");
+    n(id, t) {
+      const n = D.nichos.find((x) => x.id === id);
+      return n ? (N[t] || N.videos)(n) : sin();
     },
     ajustes() {
       const c = llave(), bien = c && !error && !cambiar;
-      return "<h1>Ajustes</h1>".concat(malo()).concat(bien ? '<div class="caja" style="background:#B4E04E"><h3>Conectada</h3><p class="peq">La llave est\xE1 guardada aqu\xED. No tienes que hacer nada m\xE1s.</p>'.concat(inicio ? "" : '<p class="peq">\xBFVas a usar la app desde el icono de inicio? El iPhone guarda sus datos aparte: copia la llave, abre la app desde el icono y p\xE9gala en Ajustes.</p><p><button data-a="copiallave">Copiar la llave</button></p>', '<button class="txt" data-a="cambiar">Cambiar la llave</button></div>') : '<div class="caja"><h3>Conectar la app</h3>'.concat(inicio ? '<p class="peq">\xBFYa la conectaste en Safari? \xC1brela all\xED, entra en Ajustes, pulsa \xABCopiar la llave\xBB y p\xE9gala abajo. No hace falta crear otra.</p>' : '<p class="peq">Si vas a usarla desde el icono de inicio, con\xE9ctala all\xED: el iPhone guarda sus datos aparte.</p>', '<p class="peq">La llave se guarda solo en este m\xF3vil y \xFAnicamente sirve para este repositorio.</p><ol class="peq"><li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: llave nueva</a>.</li><li>Nombre: <code>centro-nichos</code>. Caducidad: la que prefieras.</li><li>En \xABRepository access\xBB elige \xABOnly select repositories\xBB y marca <code>').concat(esc(repo().split("/")[1]), '</code>.</li><li>En \xABPermissions\xBB a\xF1ade \xABContents\xBB con \xABRead and write\xBB.</li><li>Genera la llave, c\xF3piala y p\xE9gala aqu\xED.</li></ol>\n<form data-f="llave"><label for="a-l">Llave de GitHub</label><input id="a-l" name="llave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" ').concat(c ? 'placeholder="Guardada"' : "required", '><label for="a-r">Repositorio</label><input id="a-r" name="repo" value="').concat(esc(repo()), '" autocapitalize="off" spellcheck="false" required><button class="pri ancho" style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">").concat(ocupado ? "Comprobando\u2026" : "Guardar y comprobar", "</button></form>").concat(c ? '<button class="txt" data-a="olvidar">Quitar la llave de este m\xF3vil</button>' : "", "</div>"), '\n<h2>Publicar solo</h2><p class="peq">Para que Claude publique, conecta tus redes en Buffer y Buffer en los conectores de tu cuenta de Claude. Despu\xE9s marca esta casilla.</p><label class="chk"><input type="checkbox" data-c="buffer" ').concat(LS.get("buffer") ? "checked" : "", ">Ya he conectado Buffer</label>\n").concat(c && D.nichos.length ? '<h2>Cuentas de cada nicho</h2><p class="peq">Solo el nombre de usuario, para que cada v\xEDdeo salga en su cuenta. Nunca escribas aqu\xED contrase\xF1as.</p>'.concat(D.nichos.map((n) => '<form class="caja" data-f="cuentas" data-v="'.concat(esc(n.id), '"><h3>').concat(esc(n.nombre), "</h3>").concat(REDES.map((k) => '<label for="c-'.concat(esc(n.id), "-").concat(k[0], '">').concat(k[1], '</label><input id="c-').concat(esc(n.id), "-").concat(k[0], '" name="').concat(k[0], '" value="').concat(esc((n.cuentas || {})[k[0]]), '" placeholder="@usuario" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="60">')).join(""), '<button style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">Guardar cuentas</button></form>")).join("")) : "", '\n<h2>Ponerla en la pantalla de inicio</h2><p class="peq">En Safari, pulsa Compartir y despu\xE9s \xABA\xF1adir a pantalla de inicio\xBB. Despu\xE9s abre la app desde el icono y con\xE9ctala all\xED.</p>');
+      return "<h1>Ajustes de la app</h1>".concat(malo()).concat(bien ? '<div class="caja" style="background:#B4E04E"><h3>Conectada</h3><p class="peq">La llave est\xE1 guardada aqu\xED. No tienes que hacer nada m\xE1s.</p>'.concat(inicio ? "" : '<p class="peq">\xBFVas a usar la app desde el icono de inicio? El iPhone guarda sus datos aparte: copia la llave, abre la app desde el icono y p\xE9gala en Ajustes.</p><p><button data-a="copiallave">Copiar la llave</button></p>', '<button class="txt" data-a="cambiar">Cambiar la llave</button></div>') : '<div class="caja"><h3>Conectar la app</h3>'.concat(inicio ? '<p class="peq">\xBFYa la conectaste en Safari? \xC1brela all\xED, entra en Ajustes, pulsa \xABCopiar la llave\xBB y p\xE9gala abajo. No hace falta crear otra.</p>' : '<p class="peq">Si vas a usarla desde el icono de inicio, con\xE9ctala all\xED: el iPhone guarda sus datos aparte.</p>', '<p class="peq">La llave se guarda solo en este m\xF3vil y \xFAnicamente sirve para este repositorio.</p><ol class="peq"><li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub: llave nueva</a>.</li><li>Nombre: <code>centro-nichos</code>. Caducidad: la que prefieras.</li><li>En \xABRepository access\xBB elige \xABOnly select repositories\xBB y marca <code>').concat(esc(repo().split("/")[1]), '</code>.</li><li>En \xABPermissions\xBB a\xF1ade \xABContents\xBB con \xABRead and write\xBB.</li><li>Genera la llave, c\xF3piala y p\xE9gala aqu\xED.</li></ol>\n<form data-f="llave"><label for="a-l">Llave de GitHub</label><input id="a-l" name="llave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" ').concat(c ? 'placeholder="Guardada"' : "required", '><label for="a-r">Repositorio</label><input id="a-r" name="repo" value="').concat(esc(repo()), '" autocapitalize="off" spellcheck="false" required><button class="pri ancho" style="margin-top:14px" ').concat(ocupado ? "disabled" : "", ">").concat(ocupado ? "Comprobando\u2026" : "Guardar y comprobar", "</button></form>").concat(c ? '<button class="txt" data-a="olvidar">Quitar la llave de este m\xF3vil</button>' : "", "</div>"), '\n<h2>Publicar solo</h2><p class="peq">Para que Claude publique, conecta tus redes en Buffer y Buffer en los conectores de tu cuenta de Claude. Despu\xE9s marca esta casilla.</p><label class="chk"><input type="checkbox" data-c="buffer" ').concat(LS.get("buffer") ? "checked" : "", '>Ya he conectado Buffer</label>\n<h2>Ponerla en la pantalla de inicio</h2><p class="peq">En Safari, pulsa Compartir y despu\xE9s \xABA\xF1adir a pantalla de inicio\xBB. Despu\xE9s abre la app desde el icono y con\xE9ctala all\xED.</p>');
     },
     v(id) {
       const v = D.videos.find((x) => x.id === id);
-      if (!v) return "<h1>V\xEDdeo</h1>".concat(malo(), '<p>Este v\xEDdeo no est\xE1 en la lista.</p><a class="bot" href="#videos">Ver todos</a>');
+      if (!v) return "<h1>V\xEDdeo</h1>".concat(malo(), '<p>Este v\xEDdeo no est\xE1 en la lista.</p><a class="bot" href="#nichos">Ver nichos</a>');
       const e = estado(v), u = "videos/" + encodeURIComponent(v.id), r = v.publicado || {}, b = LS.get("buffer") && llave(), h = (k) => r[k] && r[k].estado !== "error";
-      return '<p><a href="#videos">V\xEDdeos</a></p><h1>'.concat(esc(v.titulo), "</h1>").concat(malo()).concat(v.estado === "error" ? '<div class="caja"><p>'.concat(esc(v.motivo || "No se ha podido hacer."), '</p><button data-a="rehacer" data-v="').concat(esc(v.id), '">Encargarlo otra vez</button></div>') : '<video src="'.concat(u, '.mp4" poster="').concat(u, '.jpg" controls playsinline preload="none"></video><div class="dos"><a class="bot pri" href="').concat(u, '.mp4" download="').concat(esc(v.id), '.mp4">Descargar</a><button data-a="rehacer" data-v="').concat(esc(v.id), '">Hacer otra versi\xF3n</button></div>'), '\n <p><span class="est ').concat(e[0], '">').concat(e[1], "</span></p>").concat(REDES.filter((k) => r[k[0]]).map((k) => {
+      return '<p><a href="#n/'.concat(esc(v.nicho), '/videos">').concat(esc(nicho(v.nicho).nombre), "</a></p><h1>").concat(esc(v.titulo), "</h1>").concat(malo()).concat(v.estado === "error" ? '<div class="caja"><p>'.concat(esc(v.motivo || "No se ha podido hacer."), '</p><button data-a="rehacer" data-v="').concat(esc(v.id), '">Encargarlo otra vez</button></div>') : '<video src="'.concat(u, '.mp4" poster="').concat(u, '.jpg" controls playsinline preload="none"></video><div class="dos"><a class="bot pri" href="').concat(u, '.mp4" download="').concat(esc(v.id), '.mp4">Descargar</a><button data-a="rehacer" data-v="').concat(esc(v.id), '">Hacer otra versi\xF3n</button></div>'), '\n <p><span class="est ').concat(e[0], '">').concat(e[1], "</span></p>").concat(REDES.filter((k) => r[k[0]]).map((k) => {
         const x = r[k[0]];
         return '<p class="peq">'.concat(k[1], ": ").concat(x.estado === "programado" ? "programado" : x.estado === "ok" ? /^https:\/\//.test(x.url || "") ? '<a href="'.concat(esc(x.url), '" target="_blank" rel="noopener">publicado</a>') : "publicado" : esc(x.motivo || "no ha salido"), "</p>");
       }).join(""), "\n ").concat(v.estado === "error" ? "" : '<h2>Textos</h2><form data-f="publicar" data-v="'.concat(esc(v.id), '">').concat(REDES.map((k) => '<div class="cab"><label for="t-'.concat(k[0], '">').concat(k[1], '</label><button type="button" class="txt" data-a="copiar" data-v="t-').concat(k[0], '">Copiar</button></div><textarea id="t-').concat(k[0], '" name="').concat(k[0], '" rows="4">').concat(esc((v.textos || {})[k[0]]), "</textarea>")).join(""), '<div class="cab"><label for="t-fijado">Comentario fijado</label><button type="button" class="txt" data-a="copiar" data-v="t-fijado">Copiar</button></div><textarea id="t-fijado" rows="2">').concat(esc(v.fijado), "</textarea>\n ").concat(b ? '<h2>Publicar</h2><p class="peq">Se publicar\xE1 en p\xFAblico, con los textos de arriba, en las redes que marques.</p>'.concat(REDES.map((k) => '<label class="chk"><input type="checkbox" name="r-'.concat(k[0], '" ').concat(h(k[0]) ? "disabled" : r.manual ? "" : "checked", ">").concat(k[1]).concat(h(k[0]) ? " (ya publicado)" : "", "</label>")).join(""), '<label for="t-cuando">\xBFCu\xE1ndo?</label><select id="t-cuando" name="cuando"><option value="">Ahora</option>').concat(horas().map((x) => '<option value="'.concat(x[0], '">').concat(x[1], "</option>")).join(""), '</select><button class="pri ancho" style="margin-top:14px" ').concat(ocupado || e[1] === "Publicando" ? "disabled" : "", ">").concat(e[1] === "Publicando" ? "Publicando\u2026" : "Publicar", "</button>") : "", "</form>"), "\n ").concat(llave() ? '<h2>Gestionar</h2><div class="dos"><button data-a="marcar" data-v="'.concat(esc(v.id), '" ').concat(ocupado ? "disabled" : "", ">").concat(r.manual ? "Quitar marca de publicado" : "Marcar publicado", '</button><button data-a="borrar" data-v="').concat(esc(v.id), '" ').concat(ocupado ? "disabled" : "", ">Borrar v\xEDdeo</button></div>") : "", "\n ").concat(v.guion ? '<h2>Guion</h2><p class="guion peq">'.concat(esc(v.guion), "</p>") : "").concat((v.fuentes || []).length ? "<h2>Fuentes</h2>".concat(v.fuentes.map((f) => '<p class="peq">'.concat(esc(f.claim || f.dato), " ").concat(/^https:\/\//.test(f.url) ? '<a href="'.concat(esc(f.url), '" target="_blank" rel="noopener">Ver fuente</a>') : "", "</p>")).join("")) : "");
@@ -146,19 +165,22 @@
   };
   const ruta = () => {
     const h = decodeURIComponent(location.hash.slice(1)).split("/");
-    return V[h[0]] ? h : ["crear"];
+    return V[h[0]] ? h : ["nichos"];
   };
   function pintar() {
-    if (!D.nichos.some((n) => n.id === sel)) sel = (D.nichos[0] || {}).id || "";
     const h = ruta();
-    app.innerHTML = V[h[0]](h[1]);
-    $("#nav").innerHTML = [["crear", "Crear"], ["videos", "V\xEDdeos"], ["ideas", "Ideas"], ["ajustes", "Ajustes"]].map((k) => '<a href="#'.concat(k[0], '" ').concat(h[0] === k[0] || h[0] === "v" && k[0] === "videos" ? 'aria-current="page"' : "", ">").concat(k[1], "</a>")).join("");
+    app.innerHTML = V[h[0]](h[1], h[2]);
+    $("#nav").innerHTML = [["nichos", "Nichos"], ["ajustes", "Ajustes de la app"]].map((k) => '<a href="#'.concat(k[0], '" ').concat(h[0] === k[0] || h[0] !== "ajustes" && k[0] === "nichos" ? 'aria-current="page"' : "", ">").concat(k[1], "</a>")).join("");
   }
   const leeForm = () => {
     const f = $("form[data-f=crear]");
-    if (f) ["idea", "tema", "indicaciones", "voz", "segundos"].forEach((k) => {
-      form[k] = f.elements[k].value;
+    if (!f) return;
+    ["tema", "indicaciones", "voz", "segundos"].forEach((k) => {
+      if (f.elements[k]) form[k] = f.elements[k].value;
     });
+    const r = f.querySelector("[name=idea]:checked");
+    if (r) form.idea = r.value;
+    form.abierto = f.querySelector("details").open;
   };
   async function con(fn) {
     if (ocupado) return;
@@ -180,21 +202,40 @@
       pintar();
       if (!error) di("Actualizado.");
     },
-    nicho(v) {
+    modo(v) {
       leeForm();
-      sel = v;
-      form = { tema: form.idea ? "" : form.tema, indicaciones: form.indicaciones };
+      form.modo = v;
       pintar();
     },
     usar(v) {
       const i = D.ideas.find((x) => x.id === v);
-      sel = i.nicho;
-      form = { idea: v, tema: i.titulo };
-      location.hash = "crear";
-      scrollTo(0, 0);
+      form = { idea: v, modo: "lista", de: i.nicho };
+      location.hash = "n/" + i.nicho + "/crear";
     },
-    masideas: () => con(async () => {
-      await pedir({ tipo: "ideas", nicho: sel, titulo: nicho(sel).nombre });
+    quitaridea(v) {
+      if (!confirm("\xBFQuitar esta idea?")) return;
+      con(async () => {
+        await editar("nichos.json", "Quitar idea", (d) => {
+          d.ideas = d.ideas.filter((x) => x.id !== v);
+        });
+        await cargar();
+        di("Idea quitada.");
+      });
+    },
+    borrarnicho(v) {
+      if (!confirm("\xBFBorrar este nicho y sus ideas?")) return;
+      con(async () => {
+        await editar("nichos.json", "Borrar nicho", (d) => {
+          d.nichos = d.nichos.filter((x) => x.id !== v);
+          d.ideas = d.ideas.filter((x) => x.nicho !== v);
+        });
+        await cargar();
+        location.hash = "nichos";
+        di("Nicho borrado.");
+      });
+    },
+    masideas: (v) => con(async () => {
+      await pedir({ tipo: "ideas", nicho: v, titulo: nicho(v).nombre });
       di("Hecho. Las ideas aparecer\xE1n aqu\xED.");
     }),
     repetir: (v) => con(async () => {
@@ -211,7 +252,7 @@
       con(async () => {
         await versionDe(x, { indicaciones: t, version_de: x.id });
         di("Encargado.");
-        location.hash = "videos";
+        location.hash = "n/" + x.nicho + "/videos";
       });
     },
     copiar(v) {
@@ -249,8 +290,9 @@
           await gh(p, { method: "DELETE", body: { message: "Borrar " + v, sha: q.sha, branch: "main" } });
         } catch (e) {
         }
+        const nn = nicho((D.videos.find((y) => y.id === v) || {}).nicho).id;
         await cargar();
-        location.hash = "videos";
+        location.hash = "n/" + nn + "/videos";
         di("Borrado.");
       });
     },
@@ -281,28 +323,66 @@
       cargar().then(pintar);
     }
   };
+  const reducir = (f) => new Promise((ok, no) => {
+    const u = URL.createObjectURL(f), m = new Image();
+    m.onload = () => {
+      const c = document.createElement("canvas"), l = Math.min(m.width, m.height);
+      c.width = c.height = 240;
+      c.getContext("2d").drawImage(m, (m.width - l) / 2, (m.height - l) / 2, l, l, 0, 0, 240, 240);
+      URL.revokeObjectURL(u);
+      ok(c.toDataURL("image/jpeg", 0.86).split(",")[1]);
+    };
+    m.onerror = () => no(new Error());
+    m.src = u;
+  });
   const F = {
-    cuentas: (f) => {
-      const id = f.dataset.v, c = {};
-      REDES.forEach((k) => {
-        c[k[0]] = f.elements[k[0]].value.trim().slice(0, 60);
+    nichoed: (f) => {
+      const id = f.dataset.v, g = (k) => f.elements[k].value.trim(), x = { color: g("color"), voz: g("voz"), segundos: +g("segundos"), animacion: g("animacion"), nombre: g("nombre"), lema: g("lema"), cuentas: {} }, foto = f.elements.foto.files[0];
+      TXT.forEach((k) => {
+        x[k[0]] = g(k[0]);
       });
+      REDES.forEach((k) => {
+        x.cuentas[k[0]] = g("c-" + k[0]);
+      });
+      Object.assign(nicho(id), x);
       con(async () => {
-        await editar("nichos.json", "Cuentas", (d) => {
+        if (foto) {
+          let b;
+          try {
+            b = await reducir(foto);
+          } catch (e) {
+            return di("Esa foto no se puede abrir. Prueba con otra.");
+          }
+          const n = "n-" + id + "-" + Date.now().toString(36) + ".jpg";
+          await gh("/contents/" + n, { method: "PUT", body: { message: "Foto de nicho", branch: "main", content: b } });
+          x.foto = n;
+        }
+        await editar("nichos.json", "Ajustes de " + x.nombre, (d) => {
           const n = d.nichos.find((y) => y.id === id);
-          if (n) n.cuentas = c;
+          if (n) Object.assign(n, x);
         });
         await cargar();
-        di("Cuentas guardadas.");
+        di(foto ? "Guardado. La foto tarda un par de minutos en verse." : "Ajustes guardados.");
+      });
+    },
+    idea: (f) => {
+      const n = f.dataset.v, t = f.elements.titulo.value.trim(), x = f.elements.resumen.value.trim();
+      con(async () => {
+        await editar("nichos.json", "Idea nueva", (d) => {
+          d.ideas.unshift({ id: "m" + Date.now().toString(36), nicho: n, titulo: t, resumen: x, debate: "" });
+        });
+        await cargar();
+        di("Idea guardada.");
       });
     },
     crear: (f) => {
       leeForm();
-      const i = D.ideas.find((x) => x.id === form.idea), d = Object.assign({}, form);
+      const n = nicho(f.dataset.v), d = Object.assign({}, form), i = f.elements.tema ? null : D.ideas.find((x) => x.id === d.idea);
+      if (!i && !(d.tema || "").trim()) return di("Elige una idea o escribe la tuya.");
       con(async () => {
-        await pedir({ tipo: "crear", nicho: sel, idea: i ? i.id : "", titulo: d.tema.trim().split("\n")[0].slice(0, 110), tema: i ? [d.tema, i.resumen, i.debate].join("\n") : d.tema, indicaciones: d.indicaciones, voz: d.voz, segundos: +d.segundos });
+        await pedir({ tipo: "crear", nicho: n.id, idea: i ? i.id : "", titulo: i ? i.titulo : d.tema.trim().split("\n")[0].slice(0, 110), tema: i ? [i.titulo, i.resumen, i.debate].filter(Boolean).join("\n") : d.tema, indicaciones: d.indicaciones || "", voz: String(d.voz || n.voz || "10"), segundos: +(d.segundos || n.segundos || 45), animacion: n.animacion || "plana" });
         form = {};
-        location.hash = "videos";
+        location.hash = "n/" + n.id + "/videos";
         di("Encargado. Claude ya se pone con \xE9l.");
       });
     },
@@ -323,7 +403,7 @@
         if (!error) {
           cambiar = false;
           di("Conectada.");
-          location.hash = "crear";
+          location.hash = "nichos";
         }
       });
     },
@@ -352,19 +432,16 @@
     F[e.target.dataset.f](e.target);
   });
   document.addEventListener("change", (e) => {
-    if (e.target.id === "f-idea") {
-      leeForm();
-      const i = D.ideas.find((x) => x.id === form.idea);
-      form.tema = i ? i.titulo : "";
-      pintar();
-    }
     if (e.target.dataset.c === "buffer") LS.set("buffer", e.target.checked ? "1" : "");
   });
   addEventListener("hashchange", () => {
+    const h = ruta();
+    if (h[2] !== "crear") form = {};
+    else if (form.de && form.de !== h[1]) form = {};
     pintar();
     scrollTo(0, 0);
   });
-  const quieto = () => !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "") && ["videos", "ideas"].indexOf(ruta()[0]) >= 0;
+  const quieto = () => !/INPUT|TEXTAREA|SELECT/.test((document.activeElement || {}).tagName || "") && ["nichos", "n"].indexOf(ruta()[0]) >= 0 && ["crear", "ajustes"].indexOf(ruta()[2]) < 0;
   setInterval(async () => {
     if (document.hidden || !llave() || ocupado || !quieto()) return;
     await cargar();
