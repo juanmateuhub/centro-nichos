@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "id": "y-si-los-perros-hablaran-pero-solo-dijer-i5le",
+   "nicho": "animales",
+   "titulo": "¿Y si los perros hablaran, pero solo dijeran la verdad?",
+   "estado": "listo",
+   "fecha": "2026-12-30T11:52:02.000Z",
+   "segundos": 57,
+   "voz": "1",
+   "guion": "¿Y si los perros hablaran, pero solo dijeran la verdad?\nDía uno. Estás cenando con tu pareja, y tu perro abre la boca.\nLas galletas no se acabaron. Se las come él. En el baño.\nY ojo, que se entera de mucho. Según sus dueños, un perro responde a unas ochenta y nueve palabras y frases.\nDía dos. Videollamada con tu jefe. Dices que había atasco.\nNo había atasco. Había siesta.\nDía tres. Viene tu suegra, y pregunta si la echabais de menos.\nÉl te llama la inspectora.\nY engañarlo no es fácil. En un experimento, si alguien les señalaba el bote vacío, muchos dejaban de hacerle caso.\nSemana dos. Ya declaran en los juicios.\nFue él. Y huele a croqueta robada.\nMes uno. En el Congreso votan prohibir los perros. Por unanimidad.\nEsa noche te sientas con él. Venga, suelta la última.\nCuando te vas, nunca sé si vuelves. Y te espero igual.\n¿Y tú qué harías? ¿Que hable, o que se calle?",
+   "textos": {
+    "tiktok": "Tu perro lo ha visto todo. Y hoy ha decidido hablar 🐶 #ysi #perros #humor #curiosidades",
+    "instagram": "Lo de las galletas. Lo del atasco. Lo de tu suegra. Tu perro lo sabe todo y no sabe mentir. Quédate hasta la última verdad 🐶\n\n¿Lo dejarías hablar o mejor que se calle?\n\n#ysi #perros #humor #curiosidades #animales #perrosdeinstagram",
+    "youtube": "¿Y si los perros hablaran, pero solo dijeran la verdad? 🐶\n\n¿Que hable, o que se calle? Te leo en comentarios. #Shorts #perros #curiosidades"
+   },
+   "fijado": "El mío contaría quién se come de verdad su premio de la noche. ¿Qué contaría el tuyo?",
+   "fuentes": [
+    {
+     "claim": "Según sus dueños, los perros responden de media a 89 palabras y frases (encuesta sobre 165 perros).",
+     "url": "https://www.dal.ca/news/2021/12/17/fido-may-know-more-than-you-think--dalhousie-researchers-discove.html"
+    },
+    {
+     "claim": "Muchos perros dejan de seguir a quien les ha señalado un recipiente vacío.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25348065/"
+    }
+   ],
+   "publicado": {}
+  },
+  {
    "id": "pulpos",
    "nicho": "animales",
    "titulo": "¿Y si los pulpos vivieran 80 años?",
@@ -129,5 +156,7 @@
    }
   }
  ],
- "hechos": []
+ "hechos": [
+  "mya2i5le"
+ ]
 }
