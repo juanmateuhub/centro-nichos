@@ -9,7 +9,7 @@ Al acabar cualquier encargo, bien o mal, añade su `pedido` a la lista `hechos` 
 ## Cómo se cuentan las historias de un nicho
 Vale para vídeos e ideas. Además de `tono`, `inicio`, `estructura` y `final`, el nicho puede traer:
 - `historia`: lo que el dueño ha elegido en la app: `narrador`, `ritmo`, `numero` (cuántos giros) y `tipos` (tipos de giro que le gustan). Si algo choca con los textos, manda `historia`. Lo vacío se deja a los textos. Con varios `tipos`, usa uno o dos por historia y ve alternando.
-- `giros`: cómo quiere los giros. Cada giro cambia lo que se creía, se apoya en una pista que ya se ha visto y no se adivina antes.
+- `giros`: cómo quiere los giros. Cada giro cambia lo que se creía, no se adivina antes y se entiende a la primera. Deja pistas a la vista solo si el nicho lo pide. En un nicho de historias, lo primero es que la historia tenga sentido y enganche.
 - `gustos`: qué ideas le gustan y cuáles no. Síguelo a rajatabla al proponer ideas.
 
 ## tipo «crear»
