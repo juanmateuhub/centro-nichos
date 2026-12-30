@@ -2,9 +2,9 @@
  "nichos": [
   {
    "id": "animales",
-   "nombre": "¿Y si… animales?",
+   "nombre": "Animaladas",
    "lema": "Animales vivos o extintos en situaciones imposibles.",
-   "color": "#FF8236",
+   "color": "#ff8236",
    "foto": "n-animales.jpg",
    "voz": "10",
    "animacion": "plana",
@@ -15,7 +15,12 @@
    "final": "Pregunta al público con dos bandos para elegir.",
    "aspecto": "Dibujo plano y colorido: un color fuerte por escena, rayos de fondo, contornos limpios. El mismo chico de sudadera morada y un marcador arriba de humanos contra animales.",
    "musica": "Alegre y con ritmo, con efectos cómicos en cada acción.",
-   "evitar": "Datos dudosos, personajes o marcas conocidas, sangre."
+   "evitar": "Datos dudosos, personajes o marcas conocidas, sangre.",
+   "cuentas": {
+    "tiktok": "",
+    "instagram": "",
+    "youtube": ""
+   }
   },
   {
    "id": "torcidilla",
