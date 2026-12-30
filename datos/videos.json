@@ -1,6 +1,24 @@
 {
  "videos": [
   {
+   "id": "el-supermercado-donde-se-paga-con-recuer-ahse",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El supermercado donde se paga con recuerdos",
+   "estado": "listo",
+   "fecha": "2026-12-30T17:03:07.000Z",
+   "segundos": 56,
+   "voz": "12",
+   "guion": "Estás en un supermercado, de madrugada. Y nada tiene precio.\nEn la leche pone: el olor de tu abuela.\nEn el pan: tu primer verano.\nAquí se paga con recuerdos. Y nadie sale sin pagar.\nCoges lo más barato. Un chicle: una tarde cualquiera.\nDetrás de ti, las luces se van apagando.\nPor megafonía avisan: una niña espera en la caja.\nLlegas. No hay ninguna niña.\nSolo la cajera, con la cara en blanco. ¿Lo de siempre?, te dice.\nEl tique es larguísimo. Ya has comprado aquí seis veces.\nDos cepillos de dientes. La litera de arriba. ¿De quién?\nY ese abrigo rojo de tu carro no es tuyo.\nSueltas todo y corres a la puerta. Se abre.\nY detrás está el mismo pasillo.\nMiras la última línea del tique.\nTu hermana.\nTú no tienes hermana.\nAbajo, en rojo: se admiten devoluciones hasta hoy.\nOpción A. Pagas el chicle y sales, sin saber quién era.\nOpción B. Lo devuelves todo y la recuerdas, pero te quedas dentro.\n¿Qué puerta eliges? ¿La A, o la B?",
+   "textos": {
+    "tiktok": "Aquí nada tiene precio, y nadie sale sin pagar 🛒 Mira bien el carro desde el primer segundo. ¿A o B? #misterio #terrorpsicologico #historias #animacion",
+    "instagram": "Un supermercado abierto de madrugada. En las etiquetas no hay precios: hay recuerdos. Y solo hay una regla: nadie sale sin pagar. 🛒\n\nLa pista está a la vista desde el primer plano. ¿Cuándo la viste? Dime qué puerta eliges: ¿A o B?\n\n#misterio #terrorpsicologico #historias #animacion #suspense #reels #salaequivocada",
+    "youtube": "El supermercado donde se paga con recuerdos 🛒 ¿A o B?\n\nNada tiene precio y nadie sale sin pagar. La pista está a la vista desde el primer plano. #Shorts #misterio #terrorpsicologico #animacion"
+   },
+   "fijado": "A: pagas el chicle y sales, sin saber quién era. B: lo devuelves todo y la recuerdas, pero te quedas dentro. ¿A o B? Yo llevo un rato en la caja y no me decido.",
+   "fuentes": [],
+   "publicado": {}
+  },
+  {
    "id": "en-mi-pueblo-vivimos-con-un-rodillo-von--2he2",
    "nicho": "torcidilla",
    "titulo": "En mi pueblo nos persigue un rodillo gigante con pinchos",
@@ -197,6 +215,7 @@
   "mya84isi",
   "myab2he2",
   "myaco6ry",
-  "myad5dm2"
+  "myad5dm2",
+  "myadahse"
  ]
 }
