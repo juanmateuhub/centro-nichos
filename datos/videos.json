@@ -1,6 +1,29 @@
 {
  "videos": [
   {
+   "id": "el-nino-de-la-estacion-d7my",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El niño de la estación",
+   "estado": "listo",
+   "fecha": "2026-12-30T18:23:39.000Z",
+   "segundos": 61,
+   "voz": "12",
+   "guion": "Hoy vuelves al día en que desapareció tu hermano.\nFue hace veinte años, en esta estación.\nUn desconocido, con chubasquero, lo asustó. Echó a correr.\nY nadie volvió a verlo.\nSolo puedes viajar una vez. Y has llegado antes que él.\nBuscas por todos los andenes. El desconocido no está.\nPero tu hermano sí. Solo, junto a la máquina de chicles.\nLo llamas por su nombre. Y él te mira.\nNo te conoce. Eres un adulto que sabe cómo se llama.\nDa un paso atrás. Y echa a correr.\nEntonces te ves en un cristal. Llevas chubasquero.\nEl desconocido eras tú.\nCorres detrás, para explicárselo. Y eso lo asusta más.\nSe sube a un tren. Y se cierran las puertas.\nVuelves a esta mañana, antes de salir. Y rompes el billete.\nSi no viajas, no habrá desconocido.\nPero en tu mesa sigue el retrato robot.\nLo dibujaste tú, de niño. Y hasta hoy no se parecía a nadie.\nEs tu cara. La de ahora.\nYa fuiste. Ya estuviste allí.\nEs la paradoja de la predestinación.\nIntentar evitarlo fue lo que lo causó.\nY tu hermano sigue en aquel tren, huyendo de ti.\nSi tu viaje fue la causa, ¿es culpa tuya? ¿Sí, o no?",
+   "textos": {
+    "tiktok": "Vuelves al día en que desapareció tu hermano. Solo tienes un viaje 🚉 ¿Es culpa tuya, sí o no? #misterio #paradoja #terrorpsicologico #historias #animacion",
+    "instagram": "Tu hermano pequeño desapareció en una estación hace veinte años. Hoy puedes volver a ese día, una sola vez, y llegar antes que el desconocido del chubasquero. 🚉\n\nQuédate hasta el final y contesta con una sola palabra: ¿es culpa tuya, sí o no?\n\n#misterio #paradoja #viajeseneltiempo #terrorpsicologico #historias #animacion #reels #salaequivocada",
+    "youtube": "El niño de la estación: vuelves al día en que desapareció 🚉\n\nHace veinte años, un desconocido asustó a tu hermano. Hoy puedes volver, una sola vez. ¿Es culpa tuya, sí o no? #Shorts #misterio #paradoja #animacion"
+   },
+   "fijado": "Yo digo que NO: nadie tiene la culpa de algo que ya había pasado antes de que pudiera decidirlo. Si no podías elegir otra cosa, no es culpa, es mala suerte. ¿Quién me lleva la contraria?",
+   "fuentes": [
+    {
+     "claim": "Paradoja de la predestinación (bucle causal): el viaje al pasado para evitar un suceso acaba siendo su causa",
+     "url": "https://en.wikipedia.org/wiki/Causal_loop"
+    }
+   ],
+   "publicado": {}
+  },
+  {
    "id": "una-noche-de-hotel-gijp",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
    "titulo": "Una noche de hotel",
@@ -235,6 +258,7 @@
   "myaco6ry",
   "myad5dm2",
   "myadahse",
-  "myafgijp"
+  "myafgijp",
+  "myagd7my"
  ]
 }
