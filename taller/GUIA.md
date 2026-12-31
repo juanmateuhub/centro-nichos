@@ -16,7 +16,7 @@ Produce un vídeo vertical (1080x1920, 30 fps, 30-60 s) con voz, subtítulos por
    - `C`: por línea, índices de palabra donde empieza cada subtítulo (2-4 palabras cada uno).
    - `SRC`: `[desde, hasta, 'Fuente: …']` si hay datos reales; `[]` si no.
    - Opcional: `hud(t)` (marcador o contador que evoluciona con la historia, muy recomendable) y `CORTE`.
-   Reutiliza `man`, `ant`, `gen`, `stamp`, `rays`, `bg`, `rr`, `ci`, `el`, `ln`, `tx`, `g`; dibuja personajes nuevos y originales para el tema. Nada de personajes ni marcas conocidas, ni personas reales.
+   Reutiliza `man`, `ant`, `gen`, `stamp`, `rays`, `bg`, `rr`, `ci`, `el`, `ln`, `tx`, `g`; dibuja personajes nuevos y originales para el tema. No dibujes personajes ni marcas conocidas, ni personas reales (si el nicho habla de uno, mira «Personajes conocidos» en `TAREA.md`).
 4. `python3 -c "import json;open('t.js','w').write('const T='+open('t.json').read())"` y `python3 render.py s 1 5 9 …` saca fotogramas s00.jpg… Míralos y corrige: texto cortado, cosas tapadas, ropa del mismo color que el fondo.
 5. Copia `sonido.ejemplo.py` a `sonido.py`, ajústalo a los tiempos nuevos y ejecútalo: deja `mix.wav`.
 6. `bash montar.sh salida.mp4`. Mira `repaso.jpg`. El archivo debe pesar menos de 32 MB. También sale `ligero.mp4` (menos de 3,7 MB), que es el que se publica: súbelo con upload_asset junto a los otros y guarda su opaque_id en el campo `light` del vídeo, en el mismo update que `asset` y `poster`.

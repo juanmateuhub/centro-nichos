@@ -12,6 +12,9 @@ Vale para vídeos e ideas. Además de `tono`, `inicio`, `estructura` y `final`, 
 - `giros`: cómo quiere los giros. Cada giro cambia lo que se creía, no se adivina antes y se entiende a la primera. Deja pistas a la vista solo si el nicho lo pide. En un nicho de historias, lo primero es que la historia tenga sentido y enganche.
 - `gustos`: qué ideas le gustan y cuáles no. Síguelo a rajatabla al proponer ideas.
 
+## Personajes conocidos
+Si el nicho o la idea hablan de un personaje con derechos de autor (superhéroes, villanos de cine o cómic), se puede nombrar y comentar en la voz, los subtítulos y los textos, como haría cualquier reseña. Nunca se dibuja: ni él, ni su silueta, traje, colores, símbolo o armas, ni una versión parecida. Se cuenta con el reparto propio del nicho y con lo que el personaje provoca. Los de dominio público (mitos, novelas antiguas) sí se dibujan, con diseño propio. Los puntos débiles y datos del personaje se comprueban en la web y llevan fuente.
+
 ## tipo «crear»
 1. Lee el nicho (`nicho`) en `datos/nichos.json`. Sus ajustes mandan y hacen que todos sus vídeos se parezcan: `animacion` (plana = dibujo plano; mundo = pueblo 3D con personajes 2D), `aspecto`, `tono`, `inicio`, `estructura`, `final`, `giros`, `historia`, `musica` y `evitar`. Lo que diga `indicaciones` vale solo para este vídeo.
    Si el nicho trae `base`: con «nuevo», su aspecto se acaba de rehacer, así que NO copies personajes, colores, marcador ni escenarios de sus vídeos anteriores; usa `taller/nichos/<nicho>/` solo como ejemplo técnico y dibuja el estilo que describe `aspecto`. Antes de guardar en el paso 3, mueve lo que había a `taller/nichos/<nicho>-anterior/` (sustituye). Con «anterior», parte de `taller/nichos/<nicho>-anterior/` si existe. En los dos casos, al entregar el vídeo quita el campo `base` del nicho.
