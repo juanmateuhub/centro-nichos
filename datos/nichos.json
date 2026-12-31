@@ -147,24 +147,24 @@
   {
    "id": "como-vencer-a",
    "nombre": "Cómo vencer a…",
-   "lema": "El plan más listo contra los más fuertes. Sin fuerza bruta.",
+   "lema": "Mitos, monstruos y leyendas. Tú contra ellos, y sin fuerza bruta.",
    "color": "#d9331f",
    "foto": "n-como-vencer-a.jpg",
    "voz": "11",
    "segundos": 60,
    "animacion": "plana",
    "base": "nuevo",
-   "tono": "Locutor de noticiario de los años 50: solemne, rápido y con humor seco. Se toma el plan totalmente en serio. Español de España.",
-   "inicio": "Empieza siempre con «Cómo vencer a…», el nombre, y una frase que rompe lo que todos piensan («…sin pegarle ni una vez»). Se entiende en 3 segundos y ya promete algo raro.",
-   "estructura": "1) Por qué nadie puede con él: su poder en una imagen. 2) El plan que se le ocurre a todo el mundo y por qué sale mal (rápido y gracioso). 3) El dato: un punto débil REAL del personaje, sacado de sus cómics, su novela o su mito. Suele ser de carácter: orgullo, miedo, costumbre, una norma que no puede saltarse. 4) El plan en tres pasos numerados, cada uno consecuencia del anterior, con objetos corrientes. 5) Algo se tuerce, y estaba previsto. 6) Giro: el verdadero golpe no era el que parecía. 7) Victoria. El plan tiene que convencer a un fan del personaje: si depende de la suerte, de que el rival sea tonto o de un objeto mágico que lo arregla todo, no vale.",
+   "tono": "Locutor de noticiario de los años 50 que te habla directamente a ti: solemne, rápido y con humor seco. Siempre de tú y en presente («Entras», «No corras»), sin dar por hecho si eres hombre o mujer. Se toma el plan totalmente en serio. Español de España.",
+   "inicio": "Empieza siempre con «Cómo vencer a…», el nombre, y una frase que rompe lo que todos piensan («…sin tocarle el ojo»). Justo después estás delante de él: «Lo tienes a tres metros». Se entiende en 3 segundos.",
+   "estructura": "El héroe eres TÚ, el espectador. 1) Estás frente al rival, y se ve por qué nadie puede con él. 2) Lo que haría todo el mundo y por qué te saldría mal (rápido y gracioso). 3) El dato: un punto débil REAL, sacado del mito, el cuento o la novela original. Suele ser de carácter o de cómo es: orgullo, costumbre, un solo ojo, una norma que no puede saltarse. 4) Tu plan en tres pasos numerados, cada uno consecuencia del anterior, con objetos corrientes. 5) Algo se tuerce, y estaba previsto. 6) Giro: el golpe definitivo no era el que parecía. 7) Le has vencido. El plan tiene que convencer a quien conoce la historia: si depende de la suerte, de que el rival sea tonto o de un objeto mágico, no vale.",
    "giros": "El giro es descubrir que su mayor poder era justo lo que lo hacía perder, o que el plan ya estaba en marcha desde el primer paso. Sorprende, pero al oírlo se piensa «claro, es verdad». Nada absurdo ni sacado de la manga.",
-   "final": "Sello de «VENCIDO» y una última frase con gracia. Después, una pregunta que pique a los fans: ¿funcionaría o no? El comentario fijado defiende el plan con un argumento y reta a encontrarle el fallo, y pide el siguiente rival.",
-   "gustos": "Sí: planes ingeniosos y originales que salen de cómo es el personaje. No: los puntos débiles que ya sabe todo el mundo (kriptonita, ajo, estaca, espejo) salvo para descartarlos, trucos tontos, ganar por fuerza bruta ni «llamar a otro más fuerte».",
-   "evitar": "Dibujar personajes con derechos de autor: ni ellos, ni su silueta, traje, colores, máscara, símbolo, armas o una versión parecida con otro nombre. Tampoco logotipos, títulos ni portadas de editoriales. Datos inventados sobre el personaje. Sangre, muertes, armas de fuego e instrucciones peligrosas de verdad. Repetir el mismo truco en dos vídeos.",
-   "aspecto": "Cómic de los años 50: papel amarillento, tinta negra gruesa con pincel, trama de puntos de imprenta y color un poco descuadrado. Solo rojo #D9331F, amarillo #F6C62D, azul #2B6CB0, crema #F4E6C3 y negro. La pantalla es una página de viñetas que se van abriendo; cajas amarillas de texto, bocadillos y onomatopeyas propias. Reparto fijo y original: la profesora Ventura (unos 50 años, moño alto con un lápiz clavado, gafas de ojo de gato, bata blanca sobre vestido de lunares, siempre con puntero) y Tuerca, su ayudante, un robot bajito hecho con una lata de galletas y un embudo, que prueba los planes y acaba chamuscado. Los planos del plan se dibujan en papel azul con flechas y números. RIVAL CON DERECHOS DE AUTOR (superhéroes y villanos de cómic o cine): nunca sale; es el «enemigo fuera de plano», y esa es la gracia. Se ve lo que provoca (un cráter, una puerta arrancada, el susto de Tuerca) y una ficha de archivo con «FOTO CENSURADA». Su nombre solo lo dice la voz y sale en los subtítulos y los textos. RIVAL DE DOMINIO PÚBLICO (mitos y novelas antiguas): sí se dibuja, con un diseño propio a partir del texto original, sin parecerse a ninguna película.",
+   "final": "Sello de «VENCIDO» y una última frase con gracia. Después, una pregunta directa al espectador que divida: ¿te funcionaría o no?, ¿qué harías tú? El comentario fijado defiende el plan con un argumento, reta a encontrarle el fallo y pide el siguiente rival.",
+   "gustos": "Sí: planes ingeniosos y originales que salen de cómo es el personaje, contados como si los hicieras tú. Solo personajes sin derechos de autor: mitos, leyendas, cuentos populares y novelas cuyo autor murió hace más de 80 años. No: superhéroes ni villanos de cómic o cine, los puntos débiles que ya sabe todo el mundo (ajo, estaca, talón, espejo) salvo para descartarlos, trucos tontos, fuerza bruta ni «llamar a otro más fuerte».",
+   "evitar": "Presentadores, ayudantes, mascotas o cualquier personaje propio fijo. Personajes con derechos de autor, y diseños que recuerden a una película, serie, videojuego o dibujo animado. Figuras de religiones que hoy se practican. Datos inventados sobre el personaje. Sangre, muertes, armas de fuego e instrucciones peligrosas de verdad. Repetir el mismo truco en dos vídeos.",
+   "aspecto": "Cómic de los años 50: papel amarillento, tinta negra gruesa con pincel, trama de puntos de imprenta y color un poco descuadrado. Solo rojo #D9331F, amarillo #F6C62D, azul #2B6CB0, crema #F4E6C3 y negro. La pantalla es una página de viñetas que se van abriendo; cajas amarillas de texto, bocadillos y onomatopeyas propias. TODO SE VE DESDE TUS OJOS: el protagonista es el espectador y nunca se le ve la cara; solo tus manos en primer plano (sin nada que diga quién eres), tu sombra o lo que llevas encima. El rival es quien llena la pantalla: mira a cámara, se acerca y reacciona a lo que haces. Cada rival tiene un diseño propio, hecho a partir de cómo lo describe el texto original, sin parecerse a ninguna película. No hay presentadores ni personajes fijos; solo salen los que pide la historia. El plan aparece como una hoja azul que tienes en las manos, con flechas y tres casillas que se van marcando.",
    "musica": "Big band de los 50 con contrabajo, escobillas y metales con sordina, compuesta para el vídeo. Golpe de metales en cada paso del plan, ruido de rotativa al cambiar de página y campana de ring al vencer. Silencio de medio segundo antes del giro.",
    "historia": {
-    "narrador": "Una voz que lo cuenta desde fuera",
+    "narrador": "Te lo cuenta a ti: «Estás en…»",
     "ritmo": "Muy rápido: algo nuevo cada 2 segundos",
     "numero": "Un giro al final",
     "tipos": []
@@ -173,6 +173,97 @@
     "tiktok": "",
     "instagram": "",
     "youtube": ""
+   },
+   "anterior": {
+    "fecha": "2026-12-31T09:41:44.359781Z",
+    "partes": [
+     "historia",
+     "animacion",
+     "ideas"
+    ],
+    "datos": {
+     "nombre": "Cómo vencer a…",
+     "lema": "El plan más listo contra los más fuertes. Sin fuerza bruta.",
+     "color": "#d9331f",
+     "foto": "n-como-vencer-a.jpg",
+     "voz": "11",
+     "segundos": 60,
+     "animacion": "plana",
+     "base": "nuevo",
+     "historia": {
+      "narrador": "Una voz que lo cuenta desde fuera",
+      "ritmo": "Muy rápido: algo nuevo cada 2 segundos",
+      "numero": "Un giro al final",
+      "tipos": []
+     },
+     "aspecto": "Cómic de los años 50: papel amarillento, tinta negra gruesa con pincel, trama de puntos de imprenta y color un poco descuadrado. Solo rojo #D9331F, amarillo #F6C62D, azul #2B6CB0, crema #F4E6C3 y negro. La pantalla es una página de viñetas que se van abriendo; cajas amarillas de texto, bocadillos y onomatopeyas propias. Reparto fijo y original: la profesora Ventura (unos 50 años, moño alto con un lápiz clavado, gafas de ojo de gato, bata blanca sobre vestido de lunares, siempre con puntero) y Tuerca, su ayudante, un robot bajito hecho con una lata de galletas y un embudo, que prueba los planes y acaba chamuscado. Los planos del plan se dibujan en papel azul con flechas y números. RIVAL CON DERECHOS DE AUTOR (superhéroes y villanos de cómic o cine): nunca sale; es el «enemigo fuera de plano», y esa es la gracia. Se ve lo que provoca (un cráter, una puerta arrancada, el susto de Tuerca) y una ficha de archivo con «FOTO CENSURADA». Su nombre solo lo dice la voz y sale en los subtítulos y los textos. RIVAL DE DOMINIO PÚBLICO (mitos y novelas antiguas): sí se dibuja, con un diseño propio a partir del texto original, sin parecerse a ninguna película.",
+     "musica": "Big band de los 50 con contrabajo, escobillas y metales con sordina, compuesta para el vídeo. Golpe de metales en cada paso del plan, ruido de rotativa al cambiar de página y campana de ring al vencer. Silencio de medio segundo antes del giro.",
+     "inicio": "Empieza siempre con «Cómo vencer a…», el nombre, y una frase que rompe lo que todos piensan («…sin pegarle ni una vez»). Se entiende en 3 segundos y ya promete algo raro.",
+     "estructura": "1) Por qué nadie puede con él: su poder en una imagen. 2) El plan que se le ocurre a todo el mundo y por qué sale mal (rápido y gracioso). 3) El dato: un punto débil REAL del personaje, sacado de sus cómics, su novela o su mito. Suele ser de carácter: orgullo, miedo, costumbre, una norma que no puede saltarse. 4) El plan en tres pasos numerados, cada uno consecuencia del anterior, con objetos corrientes. 5) Algo se tuerce, y estaba previsto. 6) Giro: el verdadero golpe no era el que parecía. 7) Victoria. El plan tiene que convencer a un fan del personaje: si depende de la suerte, de que el rival sea tonto o de un objeto mágico que lo arregla todo, no vale.",
+     "giros": "El giro es descubrir que su mayor poder era justo lo que lo hacía perder, o que el plan ya estaba en marcha desde el primer paso. Sorprende, pero al oírlo se piensa «claro, es verdad». Nada absurdo ni sacado de la manga.",
+     "final": "Sello de «VENCIDO» y una última frase con gracia. Después, una pregunta que pique a los fans: ¿funcionaría o no? El comentario fijado defiende el plan con un argumento y reta a encontrarle el fallo, y pide el siguiente rival.",
+     "tono": "Locutor de noticiario de los años 50: solemne, rápido y con humor seco. Se toma el plan totalmente en serio. Español de España.",
+     "gustos": "Sí: planes ingeniosos y originales que salen de cómo es el personaje. No: los puntos débiles que ya sabe todo el mundo (kriptonita, ajo, estaca, espejo) salvo para descartarlos, trucos tontos, ganar por fuerza bruta ni «llamar a otro más fuerte».",
+     "evitar": "Dibujar personajes con derechos de autor: ni ellos, ni su silueta, traje, colores, máscara, símbolo, armas o una versión parecida con otro nombre. Tampoco logotipos, títulos ni portadas de editoriales. Datos inventados sobre el personaje. Sangre, muertes, armas de fuego e instrucciones peligrosas de verdad. Repetir el mismo truco en dos vídeos."
+    },
+    "ideas": [
+     {
+      "id": "cv1",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Hulk sin pegarle ni una vez",
+      "resumen": "Cuanto más le pegas, más se enfada, y cuanto más se enfada, más fuerte es. Atacarlo es darle de comer. Tuerca lo prueba y vuelve hecho un acordeón. El punto débil: debajo está Bruce Banner, y vuelve cuando se le pasa la rabia. Paso uno: evacuar el barrio y dejarlo sin nada que romper. Paso dos: silencio total, sin sirenas ni helicópteros. Paso tres: pedirle ayuda con algo muy pequeño, un gatito en un árbol, porque para cogerlo sin hacerle daño tiene que ir despacio. Se calma. Todos lo celebran, y ahí es cuando siempre se pierde: Banner despierta solo, descalzo y asustado, y el susto lo trae de vuelta. Giro: el golpe definitivo no es el gatito. Es una manta, unos zapatos y un desayuno caliente esperándolo.",
+      "debate": "¿Funcionaría, o se enfadaría con el gato?"
+     },
+     {
+      "id": "cv2",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer al Duende Verde robándole la fama",
+      "resumen": "Vuela, lanza bombas y tiene más dinero que tú. Perseguirlo es lo que quiere. El punto débil: debajo está Norman Osborn, un empresario con un orgullo enorme y un secreto que proteger. Paso uno: no lo nombres. Que ningún periódico hable de él. Paso dos: contratas a un actor malísimo que da una rueda de prensa y dice que el villano es él. Paso tres: el actor cuenta los mejores golpes, pero mal, y dice que el planeador lo compró de segunda mano. Osborn aguanta un día. Dos. Al tercero irrumpe en directo para corregirlo, con detalles que solo podía saber el culpable. Giro: no hacía falta quitarle la máscara. La sala estaba llena de accionistas de su empresa, y también estaba su hijo. Se la ha quitado él.",
+      "debate": "¿Aguantaría callado o picaría?"
+     },
+     {
+      "id": "cv3",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Thanos dejándole ganar",
+      "resumen": "Con el Guantelete puede borrar a medio universo con un chasquido. No hay ejército que valga. El dato está en los propios cómics: cada vez que consigue el poder absoluto, acaba perdiéndolo él solo, porque en el fondo no cree merecerlo. Paso uno: dejar de pelear, porque la pelea le demuestra que tiene razón. Paso dos: darle un trono, un aplauso y ningún enemigo. Paso tres: hacerle cada mañana la misma pregunta: «¿Y ahora qué?». Sin nadie a quien vencer, empieza a dudar. Se quita el guante un momento, solo para pensar. Giro: Tuerca no se lo roba. Le pone delante un formulario de devolución, y él lo firma. Llevaba toda la vida buscando a alguien que se lo pidiera.",
+      "debate": "¿Soltaría el guantelete, sí o no?"
+     },
+     {
+      "id": "cv4",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Superman sin kriptonita",
+      "resumen": "Rápido, invencible y lo oye todo. La kriptonita está muy vista y él ya cuenta con ella. El punto débil no está en su cuerpo: no sabe decir que no. Paso uno: no lo ataques, abre un teléfono de ayuda. Paso dos: pídele cosas buenas y pequeñas, siempre de noche y siempre lejos, porque su fuerza viene del sol y así casi no lo ve. Un puente, un pozo, un gato. Paso tres: que no pare. Lo ayudas a ayudar. Cada favor lo cansa un poco, y dejar uno sin hacer le duele más que un golpe. Giro: el plan se vuelve contra ti. Ha ayudado a tanta gente que, el día que por fin se sienta agotado, toda la ciudad baja a ponerse delante de él. Para vencerlo tendrías que ser peor que tú mismo.",
+      "debate": "¿El plan funciona, o Superman gana igual?"
+     },
+     {
+      "id": "cv5",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Drácula cambiándole la cama",
+      "resumen": "Es rápido, viejísimo y se convierte en niebla. Todo el mundo corre a por el ajo y la estaca. El dato está en la novela de 1897: para descansar necesita tierra de su país, y por eso viaja con cincuenta cajas llenas. Paso uno: no entres en su castillo, entra en la empresa de mudanzas. Paso dos: cambia la tierra de cada caja por tierra de una maceta del barrio. Paso tres: devuélvelas bien cerradas, con lacito. Esa noche vuelve cansado y no puede dormir. Prueba otra caja. Y otra. Giro: no hay que enfrentarse a él. Queda una sola caja buena, y va en un barco de vuelta a su casa. Se factura él solo, y paga el envío.",
+      "debate": "¿Se daría cuenta por el olor, sí o no?"
+     },
+     {
+      "id": "cv6",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer al Hombre Invisible invitándolo a cenar",
+      "resumen": "No puedes pegar a lo que no ves. Tuerca lo intenta y noquea un perchero. El dato está en la novela de H. G. Wells: la comida que acaba de tragar se ve dentro de él hasta que la digiere. Por eso casi no come, y además pasa frío, porque la ropa lo delata. Está muerto de hambre. Paso uno: una noche de invierno, deja una ventana abierta. Paso dos: sirve la cena que mejor huela de la ciudad. Paso tres: no lo vigiles, vete a dormir. Por la mañana falta un plato entero de sopa de remolacha, y por la calle flota una mancha roja con forma de estómago. Giro: no hay que perseguirla. Basta con dejar el postre en la mesa y sentarse a esperar: la mancha vuelve sola.",
+      "debate": "¿Tú habrías aguantado sin cenar?"
+     },
+     {
+      "id": "cv7",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Medusa sin espejo",
+      "resumen": "Quien la mira se convierte en piedra. Todos conocen el truco del escudo que hace de espejo, y ella también. Tuerca va con los ojos vendados y choca con trescientas estatuas. El dato: nadie ha hablado con ella, porque todos llegan con una espada. Paso uno: no mandes a un héroe, manda a un músico ciego. Paso dos: que llame a la puerta. Paso tres: que le pregunte qué canción le gusta. Ella espera el truco toda la noche, y no llega. Es la primera persona en siglos que no se convierte en piedra. Giro: por la mañana, Medusa se venda los ojos ella misma para poder salir a pasear con él. La isla ya no tiene monstruo. Nunca había hecho falta una espada.",
+      "debate": "¿Era un monstruo o la convirtieron en uno?"
+     },
+     {
+      "id": "cv8",
+      "nicho": "como-vencer-a",
+      "titulo": "Cómo vencer a Loki con un contrato",
+      "resumen": "El dios de las mentiras siempre tiene una salida. En el mito se jugó la cabeza con un enano, perdió, y se libró con una frase: la cabeza sí, pero el cuello no entraba en el trato. El punto débil: no puede resistirse a una trampa bien hecha. Paso uno: no escribas tú el contrato, porque le encontrará el agujero. Paso dos: págale para que escriba el contrato perfecto, uno del que no pueda escapar ni él. Paso tres: apuéstale a que no es capaz. Tarda nueve noches, tapa todos los agujeros y presume de su obra. Giro: le pides que firme el recibo. El recibo era la última página. Lo ha atado el único rival que estaba a su altura.",
+      "debate": "¿Encontraría la salida? ¿Cuál?"
+     }
+    ]
    }
   }
  ],
@@ -325,60 +416,67 @@
    "debate": "¿Pulsarías el botón?"
   },
   {
-   "id": "cv1",
+   "id": "cw1",
    "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer a Hulk sin pegarle ni una vez",
-   "resumen": "Cuanto más le pegas, más se enfada, y cuanto más se enfada, más fuerte es. Atacarlo es darle de comer. Tuerca lo prueba y vuelve hecho un acordeón. El punto débil: debajo está Bruce Banner, y vuelve cuando se le pasa la rabia. Paso uno: evacuar el barrio y dejarlo sin nada que romper. Paso dos: silencio total, sin sirenas ni helicópteros. Paso tres: pedirle ayuda con algo muy pequeño, un gatito en un árbol, porque para cogerlo sin hacerle daño tiene que ir despacio. Se calma. Todos lo celebran, y ahí es cuando siempre se pierde: Banner despierta solo, descalzo y asustado, y el susto lo trae de vuelta. Giro: el golpe definitivo no es el gatito. Es una manta, unos zapatos y un desayuno caliente esperándolo.",
-   "debate": "¿Funcionaría, o se enfadaría con el gato?"
+   "titulo": "Cómo vencer al Cíclope sin tocarle el ojo",
+   "resumen": "Estás en su cueva. Mide como una casa y ha tapado la salida con una roca que tú no puedes mover. Todo el mundo iría a por el ojo, como Ulises. Pero si lo dejas ciego, te quedas dentro con un gigante furioso. El dato: con un solo ojo se calculan mucho peor las distancias; se guía por el tamaño de las cosas. Paso uno: con ramas, haces árboles de un palmo. Paso dos: con barro, casitas del tamaño de un zapato. Paso tres: esperas a que se apague el fuego y te plantas en medio, con la luz a tu espalda. Se despierta y ve un pueblo entero que te llega por el tobillo. No ve a una persona cerca: ve a un gigante lejos. Giro: el que tiene miedo es él. Y es el único capaz de quitar la roca, así que la aparta y sale corriendo. Te ha abierto la puerta.",
+   "debate": "¿Te lo creerías tú con un ojo tapado, sí o no?"
   },
   {
-   "id": "cv2",
+   "id": "cw2",
    "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer al Duende Verde robándole la fama",
-   "resumen": "Vuela, lanza bombas y tiene más dinero que tú. Perseguirlo es lo que quiere. El punto débil: debajo está Norman Osborn, un empresario con un orgullo enorme y un secreto que proteger. Paso uno: no lo nombres. Que ningún periódico hable de él. Paso dos: contratas a un actor malísimo que da una rueda de prensa y dice que el villano es él. Paso tres: el actor cuenta los mejores golpes, pero mal, y dice que el planeador lo compró de segunda mano. Osborn aguanta un día. Dos. Al tercero irrumpe en directo para corregirlo, con detalles que solo podía saber el culpable. Giro: no hacía falta quitarle la máscara. La sala estaba llena de accionistas de su empresa, y también estaba su hijo. Se la ha quitado él.",
-   "debate": "¿Aguantaría callado o picaría?"
+   "titulo": "Cómo vencer a un genio con un solo deseo",
+   "resumen": "Frotas la lámpara y sale. Tres deseos, dice, y sonríe demasiado. Pides dinero y te cae encima. Pides fama y sales en todos los periódicos, detenido. El dato: tiene que cumplir tus palabras, pero nadie le obliga a cumplir lo que querías decir. Ahí te gana siempre. Puedes pasarte la vida escribiendo el deseo perfecto, y él siempre encontrará el hueco. Paso uno: no pidas nada para ti. Paso dos: no intentes cerrar el hueco, cambia a quien lo busca. Paso tres: «Deseo que quieras para mí lo mismo que quiero yo». Se queda quieto. Se le borra la sonrisa. Giro: ya no necesitas más deseos, porque ahora tienes al genio de tu parte. Lo primero que hace es quitarte la lámpara de las manos. Sabe que con el siguiente deseo ibas a meter la pata.",
+   "debate": "¿Cuál sería tu deseo? A ver quién lo escribe sin que se pueda torcer."
   },
   {
-   "id": "cv3",
+   "id": "cw3",
    "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer a Thanos dejándole ganar",
-   "resumen": "Con el Guantelete puede borrar a medio universo con un chasquido. No hay ejército que valga. El dato está en los propios cómics: cada vez que consigue el poder absoluto, acaba perdiéndolo él solo, porque en el fondo no cree merecerlo. Paso uno: dejar de pelear, porque la pelea le demuestra que tiene razón. Paso dos: darle un trono, un aplauso y ningún enemigo. Paso tres: hacerle cada mañana la misma pregunta: «¿Y ahora qué?». Sin nadie a quien vencer, empieza a dudar. Se quita el guante un momento, solo para pensar. Giro: Tuerca no se lo roba. Le pone delante un formulario de devolución, y él lo firma. Llevaba toda la vida buscando a alguien que se lo pidiera.",
-   "debate": "¿Soltaría el guantelete, sí o no?"
+   "titulo": "Cómo vencer a Aquiles sin apuntar al talón",
+   "resumen": "Lo tienes delante, y no hay guerrero que le aguante un minuto. Todos te gritan: ¡al talón! Mala idea: tendrías que acercarte, agacharte y acertar. Además, en la Ilíada nadie habla de su talón. El dato sí está ahí, desde la primera línea: su enfado. Cuando su jefe le quita su recompensa delante de todos, Aquiles deja la guerra y se encierra en su tienda. Paso uno: no luches con él, averigua quién manda en su equipo. Paso dos: consigue que ese jefe se lleve su premio y sus aplausos. Paso tres: siéntate a esperar. Aquiles tira el casco y se va. Giro: le has ganado sin tocarlo, pero solo mientras nadie le haga daño a su mejor amigo. Si pasa eso, volverá, y entonces no habrá plan que te salve.",
+   "debate": "¿Qué es peor punto débil: el talón o el orgullo?"
   },
   {
-   "id": "cv4",
-   "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer a Superman sin kriptonita",
-   "resumen": "Rápido, invencible y lo oye todo. La kriptonita está muy vista y él ya cuenta con ella. El punto débil no está en su cuerpo: no sabe decir que no. Paso uno: no lo ataques, abre un teléfono de ayuda. Paso dos: pídele cosas buenas y pequeñas, siempre de noche y siempre lejos, porque su fuerza viene del sol y así casi no lo ve. Un puente, un pozo, un gato. Paso tres: que no pare. Lo ayudas a ayudar. Cada favor lo cansa un poco, y dejar uno sin hacer le duele más que un golpe. Giro: el plan se vuelve contra ti. Ha ayudado a tanta gente que, el día que por fin se sienta agotado, toda la ciudad baja a ponerse delante de él. Para vencerlo tendrías que ser peor que tú mismo.",
-   "debate": "¿El plan funciona, o Superman gana igual?"
-  },
-  {
-   "id": "cv5",
+   "id": "cw4",
    "nicho": "como-vencer-a",
    "titulo": "Cómo vencer a Drácula cambiándole la cama",
-   "resumen": "Es rápido, viejísimo y se convierte en niebla. Todo el mundo corre a por el ajo y la estaca. El dato está en la novela de 1897: para descansar necesita tierra de su país, y por eso viaja con cincuenta cajas llenas. Paso uno: no entres en su castillo, entra en la empresa de mudanzas. Paso dos: cambia la tierra de cada caja por tierra de una maceta del barrio. Paso tres: devuélvelas bien cerradas, con lacito. Esa noche vuelve cansado y no puede dormir. Prueba otra caja. Y otra. Giro: no hay que enfrentarse a él. Queda una sola caja buena, y va en un barco de vuelta a su casa. Se factura él solo, y paga el envío.",
-   "debate": "¿Se daría cuenta por el olor, sí o no?"
+   "resumen": "Está al fondo del pasillo y no se refleja en el espejo. Buscas el ajo y la estaca, como todo el mundo, y él ya cuenta con eso. El dato está en la novela de 1897: para descansar necesita tierra de su país, y por eso viaja con cincuenta cajas llenas. Paso uno: no entras en su casa, entras a trabajar en la empresa de mudanzas. Paso dos: cambias la tierra de cada caja por la de tus macetas. Paso tres: las devuelves bien cerradas. Al amanecer llega cansado y no puede dormir. Prueba otra caja. Y otra. Se le hace de día. Giro: no tienes que enfrentarte a él. Has dejado una sola caja buena, y va en un barco de vuelta a su país. Se mete dentro, cierra la tapa y se envía él solo.",
+   "debate": "¿Notaría el cambio por el olor, sí o no?"
   },
   {
-   "id": "cv6",
+   "id": "cw5",
    "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer al Hombre Invisible invitándolo a cenar",
-   "resumen": "No puedes pegar a lo que no ves. Tuerca lo intenta y noquea un perchero. El dato está en la novela de H. G. Wells: la comida que acaba de tragar se ve dentro de él hasta que la digiere. Por eso casi no come, y además pasa frío, porque la ropa lo delata. Está muerto de hambre. Paso uno: una noche de invierno, deja una ventana abierta. Paso dos: sirve la cena que mejor huela de la ciudad. Paso tres: no lo vigiles, vete a dormir. Por la mañana falta un plato entero de sopa de remolacha, y por la calle flota una mancha roja con forma de estómago. Giro: no hay que perseguirla. Basta con dejar el postre en la mesa y sentarse a esperar: la mancha vuelve sola.",
-   "debate": "¿Tú habrías aguantado sin cenar?"
+   "titulo": "Cómo vencer al Minotauro sin entrar en el laberinto",
+   "resumen": "Estás en la puerta. Dentro se oye respirar. Todos los héroes entran con una espada, y tú llevas un ovillo de hilo. Entrar es el error: él conoce el laberinto y tú no. El dato: el laberinto no se construyó para protegerlo, sino para encerrarlo. No es el guardián, es el preso. Nunca ha encontrado la salida. Paso uno: atas el hilo a la puerta, por fuera. Paso dos: haces rodar el ovillo hacia dentro. Paso tres: dejas la puerta abierta y te apartas. El hilo se tensa. Alguien lo está siguiendo. Sale, te mira, mira el cielo y pasa de largo. Giro: ahora hay un laberinto vacío y un rey que cada año mandaba gente dentro. El rey baja corriendo a ver qué ha pasado, entra, y tú recoges el hilo.",
+   "debate": "¿Quién era el monstruo: el Minotauro o el rey?"
   },
   {
-   "id": "cv7",
+   "id": "cw6",
    "nicho": "como-vencer-a",
-   "titulo": "Cómo vencer a Medusa sin espejo",
-   "resumen": "Quien la mira se convierte en piedra. Todos conocen el truco del escudo que hace de espejo, y ella también. Tuerca va con los ojos vendados y choca con trescientas estatuas. El dato: nadie ha hablado con ella, porque todos llegan con una espada. Paso uno: no mandes a un héroe, manda a un músico ciego. Paso dos: que llame a la puerta. Paso tres: que le pregunte qué canción le gusta. Ella espera el truco toda la noche, y no llega. Es la primera persona en siglos que no se convierte en piedra. Giro: por la mañana, Medusa se venda los ojos ella misma para poder salir a pasear con él. La isla ya no tiene monstruo. Nunca había hecho falta una espada.",
-   "debate": "¿Era un monstruo o la convirtieron en uno?"
+   "titulo": "Cómo vencer a Medusa sin espada",
+   "resumen": "Está justo detrás de ti. Oyes las serpientes. Si te giras, eres una estatua más. El truco del escudo que hace de espejo lo conoce todo el mundo, y ella también. El dato: mirarla convierte en piedra, pero oírla no. Y nadie le ha hablado nunca, porque todos llegan con una espada. Paso uno: cierras los ojos. Paso dos: dejas el arma en el suelo, y que suene. Paso tres: le preguntas cómo se llama. Hay un silencio larguísimo. Espera la trampa y la trampa no llega. Se acerca tanto que notas las serpientes en el cuello. Giro: el que se tapa los ojos no eres tú. Es ella quien se los venda, para que puedas mirarla. Lleva siglos esperando a alguien que no viniera a por su cabeza.",
+   "debate": "¿Tú abrirías los ojos, sí o no?"
   },
   {
-   "id": "cv8",
+   "id": "cw7",
+   "nicho": "como-vencer-a",
+   "titulo": "Cómo vencer a Mister Hyde organizando una fiesta",
+   "resumen": "Te sigue por un callejón de Londres. Es más bajo que tú y da muchísimo más miedo. Correr no sirve: siempre desaparece y nadie sabe dónde vive. El dato está en la novela: se esconde dentro del doctor Jekyll, y para volver a ser él necesita una bebida que guarda en su laboratorio. Paso uno: no persigas a Hyde, hazte amigo de Jekyll. Paso dos: organízale una fiesta sorpresa esta noche, en su casa, con toda la calle invitada. Paso tres: espera a que Hyde quiera volver. Hay gente en la puerta, en la escalera y en el laboratorio. No puede entrar a esconderse. Amanece y sigue siendo Hyde. Giro: te manda una nota suplicando que eches a los invitados. La comparas con la invitación. Es la letra del doctor. Se ha descubierto él solo, y con buena caligrafía.",
+   "debate": "¿Jekyll tiene la culpa de lo que hace Hyde, sí o no?"
+  },
+  {
+   "id": "cw8",
    "nicho": "como-vencer-a",
    "titulo": "Cómo vencer a Loki con un contrato",
-   "resumen": "El dios de las mentiras siempre tiene una salida. En el mito se jugó la cabeza con un enano, perdió, y se libró con una frase: la cabeza sí, pero el cuello no entraba en el trato. El punto débil: no puede resistirse a una trampa bien hecha. Paso uno: no escribas tú el contrato, porque le encontrará el agujero. Paso dos: págale para que escriba el contrato perfecto, uno del que no pueda escapar ni él. Paso tres: apuéstale a que no es capaz. Tarda nueve noches, tapa todos los agujeros y presume de su obra. Giro: le pides que firme el recibo. El recibo era la última página. Lo ha atado el único rival que estaba a su altura.",
-   "debate": "¿Encontraría la salida? ¿Cuál?"
+   "resumen": "Te tiende la mano y sabes que miente. El dios nórdico de los engaños siempre tiene una salida: se jugó la cabeza, perdió, y se libró diciendo que el cuello no entraba en el trato. Si escribes tú el contrato, le encontrará el agujero. El dato: no puede resistirse a presumir de listo. Paso uno: no le pidas que cumpla nada. Paso dos: apuéstale a que no es capaz de escribir un contrato del que no pueda escapar ni él mismo. Paso tres: déjale trabajar. Tarda nueve noches, tapa todos los agujeros y te lo enseña con orgullo. Lo lees despacio y pones cara de no estar convencido. Giro: «Si es tan bueno, fírmalo», le dices. Lo firma para demostrarte que tiene razón. Y la tiene. Lo ha atrapado el único rival que estaba a su altura.",
+   "debate": "¿Encontraría la salida? Busca el fallo del plan."
+  },
+  {
+   "id": "cw9",
+   "nicho": "como-vencer-a",
+   "titulo": "Cómo vencer al Lobo Feroz con una casa sin puertas",
+   "resumen": "Está fuera y ya ha tumbado la casa de paja y la de madera. Tu idea es la de siempre: ladrillos. Funciona, pero te quedas encerrado y él se queda en la puerta. El dato: su soplido no es magia, es viento, y el viento solo tira lo que se le pone delante. Paso uno: quitas la puerta. Paso dos: abres las ventanas de detrás. Paso tres: te sientas en el salón, a la vista. Sopla, y el aire entra por delante y sale por detrás. Se mueven las cortinas. Sopla más. Se te vuela una servilleta. Se pone rojo, morado, y acaba sentado en el suelo, mareado. Giro: detrás de la casa has puesto un molino. Lleva una hora moliendo tu trigo. Le das las gracias y le preguntas si puede venir mañana.",
+   "debate": "¿Casa de ladrillo o casa abierta: cuál elegirías tú?"
   }
  ]
 }
