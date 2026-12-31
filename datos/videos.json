@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "id": "el-aviso-que-llego-del-espacio-kqor",
+   "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
+   "titulo": "El aviso que llegó del espacio",
+   "estado": "listo",
+   "fecha": "2026-12-31T00:30:18.000Z",
+   "segundos": 58,
+   "voz": "12",
+   "guion": "Esta noche, el espacio te ha pedido que te calles.\nTrabajas aquí, escuchando las estrellas.\nCon tantos planetas, alguien tendría que contestar.\nPero en sesenta años, nadie ha oído nada.\nHasta hoy. Callaos. Os van a oír.\nDespiertas a todo el mundo. Y el mundo obedece.\nSe apagan las antenas. Se apagan ciudades enteras.\nY a oscuras, alguien propone preguntar quién nos avisa.\nSolo una pregunta. Y la envías tú.\nContestan en un segundo.\nDesde otra estrella tardarían años. Esto está aquí al lado.\nBuscas esa señal en los archivos. Llevaba años ahí, entre el ruido.\nEl mismo aviso, enviado a miles de mundos.\nY siempre, alguien contesta.\nY después, ese mundo se apaga.\nNo era un aviso. Era el cebo.\nNo sabían si había alguien. Se lo has dicho tú.\nPor eso el cielo está en silencio. Todos preguntaron.\nEs la paradoja de Fermi.\nSi hay tantos mundos, ¿dónde está todo el mundo?\nY en tu pantalla, aparece otra frase. Gracias. Ya os vemos.\nSi un día llega un mensaje, ¿contestamos? ¿Sí, o no?",
+   "textos": {
+    "tiktok": "Sesenta años escuchando el espacio. Y el primer mensaje es: «Callaos» 📡 ¿Contestamos, sí o no? #misterio #paradoja #espacio #historias #animacion",
+    "instagram": "Trabajas de noche, escuchando las estrellas. En sesenta años, nadie ha oído nada. Hasta hoy: «Callaos. Os van a oír». El mundo entero se apaga, y alguien propone hacer solo una pregunta. 📡\n\nQuédate hasta el final y contesta con una sola palabra: si llega un mensaje, ¿contestamos, sí o no?\n\n#misterio #paradoja #espacio #terrorpsicologico #historias #animacion #reels #salaequivocada",
+    "youtube": "El aviso que llegó del espacio: «Callaos. Os van a oír» 📡\n\nSesenta años de silencio y, esta noche, el primer mensaje. Quédate hasta el final: ¿contestamos, sí o no? #Shorts #misterio #paradoja #espacio"
+   },
+   "fijado": "Yo digo que SÍ: llevamos un siglo soltando radio y televisión al espacio. Si hay alguien escuchando, callarse ahora no nos esconde, solo nos deja sin saber quién es. ¿Quién me lleva la contraria?",
+   "fuentes": [
+    {
+     "claim": "Paradoja de Fermi: con tantos planetas debería haber otras civilizaciones, y no hemos encontrado ninguna. (Que el silencio se deba a un cebo es invención de la historia.)",
+     "url": "https://www.planetary.org/articles/the-fermi-paradox-where-are-all-the-aliens"
+    },
+    {
+     "claim": "La búsqueda de señales de otros mundos empezó en 1960, con el Proyecto Ozma",
+     "url": "https://archive.seti.org/project-ozma"
+    }
+   ],
+   "publicado": {}
+  },
+  {
    "id": "casa-encantada-bwvt",
    "nicho": "estilo-tetrico-e-inquietante-de-miedo-an-5dm2",
    "titulo": "La casa encantada",
@@ -283,6 +310,7 @@
   "myadahse",
   "myafgijp",
   "myagd7my",
-  "myahbwvt"
+  "myahbwvt",
+  "myatkqor"
  ]
 }
